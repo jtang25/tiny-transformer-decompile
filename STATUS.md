@@ -121,3 +121,9 @@ All heads zero 7.610637, all MLPs zero 11.429045, both 11.857228.
 Head share of combined loss increase 22.88% (two-group Shapley).
 
 Next run `python experiment.py 14 fit`, commit programs, then test.
+
+## Freeze 14M rules before held-out replacement scoring
+
+24 routing fits, 24 designated heads. No test scoring of programs yet.
+
+Next run `python experiment.py 14 test && python report.py 14`.
