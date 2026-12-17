@@ -127,3 +127,7 @@ Next run `python experiment.py 14 fit`, commit programs, then test.
 24 routing fits, 24 designated heads. No test scoring of programs yet.
 
 Next run `python experiment.py 14 test && python report.py 14`.
+
+14M joint dev mean CE 6.169790. Uniform vs mean recovery is −58.5%
+[−63.3, −54.1] despite +23.25% against zero. Chosen MLP layer 0.
+14M test now running. Next build and verify its summary, then 70M census.
