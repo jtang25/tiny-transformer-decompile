@@ -276,3 +276,16 @@ Next run `python experiment.py 160 fit`, commit programs, then test.
 144 routing fits, 12 designated heads. No test scoring of programs yet.
 
 Next run `python experiment.py 160 test && python report.py 160`.
+
+## 160M designated results and KL audit
+
+All 144 heads zero-tested, 12 selected for rules. Joint vs dev mean strict
+−37.7% [−68.3, −20.3], routing −25.5% [−63.6, −0.4]. 0/12 strict passes.
+A check caught five negative KLs. Recomputed the teacher entropy term
+through 160M with the same dot-product reduction as cross entropy.
+Applied the batchwise difference to each stored KL. Directly recomputed
+all five from log-ratios, within 0.000001 nat. See kl_audit.json. Verified
+all previously committed raw records differ only in KL. From now on the
+replay computes matching reductions directly. No score or rule changes.
+Next supplemental/cumulative runs queued for 31M, 70M and 160M. Forecast
+410M before any of its measurements.

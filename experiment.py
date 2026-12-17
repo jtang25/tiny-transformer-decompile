@@ -73,6 +73,12 @@ def repeat_mask(rows):
     return (pairs[:, :, None] == pairs[:, None, :]).all(-1).tril(-1).any(-1)
 
 
+def expected_nll(prob, logp):
+    # Use the same dot-product reduction for entropy and cross entropy.
+    return -torch.bmm(prob.flatten(0, 1).unsqueeze(1),
+                      logp.flatten(0, 1).unsqueeze(2)).view(prob.shape[:2])
+
+
 def teacher_batches(model, rows):
     for batch in rows.split(2):
         ids, labels = batch[:, :-1], batch[:, 1:]
@@ -81,7 +87,7 @@ def teacher_batches(model, rows):
         loss = -logp.gather(-1, labels.unsqueeze(-1)).squeeze(-1)
         best = logp.max(-1).indices
         prob = logp.exp()
-        entropy = -(prob * logp).sum(-1)
+        entropy = expected_nll(prob, logp)
         del logits, logp
         yield ids, labels, cache, loss, best, prob, entropy, repeat_mask(batch)
 
@@ -112,7 +118,7 @@ def spend(model, batches, sites, mode, specs, means, scratch):
         nll = -p.gather(-1, labels.unsqueeze(-1)).squeeze(-1)
         losses.extend(nll.mean(-1).tolist())
         hit_nll.extend((nll * hits).sum(-1).tolist())
-        ce = -torch.bmm(prob.flatten(0, 1).unsqueeze(1), p.flatten(0, 1).unsqueeze(2))
+        ce = expected_nll(prob, p)
         kl.append(float((ce.view_as(entropy) - entropy).mean()))
         same.append(float((best == p.max(-1).indices).float().mean()))
         del logits, p

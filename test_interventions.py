@@ -37,6 +37,13 @@ class Synthetic(unittest.TestCase):
         self.rows = {part: np.random.default_rng(i).integers(0,32,(2,129))
                      for i, part in enumerate(['fit','dev','test'])}
 
+    def test_entropy_and_cross_entropy_use_same_reduction(self):
+        from experiment import expected_nll, teacher_batches
+        ids, _, _, _, _, prob, entropy, _ = next(teacher_batches(
+            self.model, torch.from_numpy(self.rows['test'])))
+        cross = expected_nll(prob, self.model.run(ids).log_softmax(-1))
+        torch.testing.assert_close(entropy, cross, rtol=0, atol=0)
+
     def test_order_and_stopping(self):
         from composition import consecutive, rank
         from prefix_report import run_lengths
