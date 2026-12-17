@@ -502,3 +502,9 @@ Next run `python transfer.py 31`.
 Exploratory site 3.0, strict -6.13%, routing 98.02% vs mean.
 
 Next run `python transfer.py 70`.
+
+## Check fixed previous plus recent rule on new 70M text
+
+Exploratory site 2.1, strict -3.76%, routing 93.65% vs mean.
+
+Next run `python transfer.py 160`.
