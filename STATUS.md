@@ -514,3 +514,9 @@ Next run `python transfer.py 160`.
 Exploratory site 3.2, strict -7.35%, routing 87.35% vs mean.
 
 Next run `python transfer.py 410`.
+
+## Check fixed previous plus recent rule on new 410M text
+
+Exploratory site 5.2, strict -12.97%, routing 95.14% vs mean.
+
+Next finish tables, checks and report.
