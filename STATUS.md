@@ -17,3 +17,14 @@ Timing varies substantially. Under an hour now unlikely.
 Next run the baselines for 14–160M, save before fitting at each size.
 Every scoring invocation must run neox.preflight first. Freeze programs
 before testing and commit a written forecast before any 410M inference.
+
+## Baseline job
+
+experiment.py now gates every invocation on an exact comparison and
+checkpoints each arm. Currently running the four smaller baselines,
+14M first. No fit. To resume on a new machine run
+`for m in 14 70 31 160; do python experiment.py "$m" baseline || break; done`
+(skip completed outputs). The first few 14M arms ran before a readout buffer
+reuse optimization. The gate checks that both paths match exactly.
+Next commit each results/<size>/baseline.json, then fit using only fit
+and dev. Do not inspect intervention rankings for program design.

@@ -94,16 +94,21 @@ class NeoX:
     def embed(self, ids):
         return self.params['embed_in.weight'][ids]
 
-    def readout(self, x):
-        return F.linear(self.norm(x, 'final_layer_norm'), self.params['embed_out.weight'])
+    def readout(self, x, out=None):
+        normalized = self.norm(x, 'final_layer_norm')
+        w = self.params['embed_out.weight']
+        if out is None:
+            return F.linear(normalized, w)
+        torch.mm(normalized.flatten(0, 1), w.T, out=out.flatten(0, 1))
+        return out
 
-    def run(self, ids, patch=None, cache=None, start=0):
+    def run(self, ids, patch=None, cache=None, start=0, out=None):
         """Reuse only an unaffected prefix, including the first changed layer's inputs."""
         x = self.embed(ids) if start == 0 else cache[start].x
         for i in range(start, self.layers):
             trace = cache[i] if i == start and cache is not None else self.trace(i, x)
             x = self.add(i, trace, patch(i, trace.x) if patch else None)
-        return self.readout(x)
+        return self.readout(x, out)
 
     def teacher(self, ids):
         cache = []
@@ -128,6 +133,9 @@ def preflight(size):
         start = time.perf_counter()
         model.run(ids).log_softmax(-1)
         times.append(time.perf_counter() - start)
+    reused = model.run(ids, out=torch.empty_like(logits))
+    torch.testing.assert_close(logits, reused, atol=0, rtol=0)
+    del reused
     result = dict(tokens=ids.numel(), seconds=round(sorted(times)[1], 4), peak_MiB=rss())
     print(size, result, flush=True)
     # Independent implementation, loaded from exactly the same parameters.
