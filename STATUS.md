@@ -91,3 +91,10 @@ Teacher 4.294117, joint zero 8.645344, uniform routing 5.968667 nats.
 Exact HF gate passed on 2 × 128.
 
 Next finish the running 31M baseline.
+
+## Freeze 31M designated baselines
+
+Teacher 4.516012, joint zero 7.489896, uniform routing 6.107714 nats.
+Exact HF gate passed on 2 × 128.
+
+Next finish the running 160M baseline.
