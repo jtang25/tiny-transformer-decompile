@@ -227,3 +227,10 @@ cutoffs agree with the test runs. Fixed-cutoff all-head contribution
 strict 0.86% [0.45, 1.40], routing 35.48% [30.80, 41.56]. 70M test in
 progress. Next 31M and 160M, then supplemental and cumulative comparisons
 on those three, then forecast. 410M remains untouched.
+
+## Record held-out 70M interventions and paired intervals
+
+Joint recovery strict -364.20%, routing 11.51%, above uniform 39.54%.
+Passes strict 0/48, routing 6/48. See results/70/summary.json and components.csv.
+
+Next run `python experiment.py 31 census`, commit it then fit.
