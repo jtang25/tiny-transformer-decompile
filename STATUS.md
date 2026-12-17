@@ -1,12 +1,11 @@
 # Resume here
 
-GitHub main is the source of truth. Initial push with the original prompt
-verified at 1cf9d1d. The old preflight Drive backup is superseded.
-Three vCPUs visible, two CPU equivalents by quota, 8 GiB RAM. CPU PyTorch
-2.8.0 and the pinned corpus download work. PRIOR.md covers direct precedent.
-PROTOCOL.md, data.py and splits.json lock test sets, ablations and scoring
-before training. No scores or model inspection yet.
+Work on main. The Pythia brief in README supersedes the toy project.
+Read PRIOR.md. Old PROTOCOL.md and splits.json remain historical.
+Verified the original data.py split hashes, 2 CPU quota and 8 GiB limit.
+No fitting or model evaluations yet. Preparing Python 3.12 .venv and checking
+availability of public checkpoints. work/ is disposable.
 
-Next step is to implement the pre-norm decoder and atomic resumable training
-for copy, xor and text per PROTOCOL.md. Run with Python 3.12 and requirements.txt.
-Verify the split lock with `python data.py | diff - splits.json`.
+Next step is to lock Pythia token windows, ablations, sampling and metrics
+before any fit. Benchmark each checkpoint before the experiment. Commit
+a forecast based on smaller sizes before even benchmarking 410M.

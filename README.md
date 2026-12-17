@@ -2,7 +2,44 @@
 
 See [the research log](STATUS.md) and [prior work](PRIOR.md).
 
-## Full original prompt
+## Current research brief
+
+```text
+I want to measure how much of a real language model's computation can be rewritten as readable code, and how that changes with model size.\
+\
+Goal: write human-readable Python that replaces components of pretrained transformers (attention heads first, MLPs if time allows) while preserving the model's loss on held-out text. The score is loss recovered, compared against ablating the same component, with the held-out set and baselines frozen before any fitting. Run this across the Pythia suite (14M, 31M, 70M, 160M, 410M), inference only, at short context lengths, to produce a scaling curve: at each size, what fraction of heads and what fraction of total loss readable code can replace.\
+\
+Ambitions. Aim at these even though most probably won't be fully reached:\
+\- Decompile the whole of Pythia 14M into one readable Python file that runs on its own, with no weights, and matches the model's loss within 10%.\
+\- Every head in every model ends up with either a program or a documented reason it resists one. Nothing is left unexamined.\
+\- Find head types that appear at every size and explain each with a single program that works unchanged from 14M to 410M.\
+\- Predict 410M's numbers within a few points before running it.\
+\- Turn every claim in the write-up into an automated check that reruns and fails if the claim stops being true.\
+\- Find at least one mechanism no published paper has described, and prove it with an intervention.\
+\- Make the full pipeline reproduce from scratch in under an hour on this 2-core machine.\
+\
+Report honestly how far you got on each. A measured miss is worth more than an inflated hit.\
+\
+What counts:\
+\- A replacement must be code a person can read. Embedding learned weight matrices, calling the network, or memorizing lookup tables goes against the purpose. If something lands in a gray area, report it as a separately labeled result.\
+\- Full replacement (what a head writes, not just where it attends) is the headline result. Routing-only replacement is reported alongside it as the comparison with prior work, and the gap between them is a key finding.\
+\- Before measuring 410M, commit a written prediction of its numbers based on the smaller sizes, then report the prediction error.\
+\- Partial success is a real result. A clear account of what can't be decompiled matters as much as what can.\
+\
+Prior work is already surveyed. Read the notes in the repo rather than searching again. The closest papers are Hayes, Li & Andreas, "Explaining Attention with Program Synthesis" (routing-only, pretrained LMs); Huang et al., "Discovering Interpretable Algorithms by Decompiling Transformers to RASP" (algorithmic tasks); and Paulo & Belrose, "Partially Rewriting a Transformer in Natural Language" (no better than zero ablation). Don't claim a first.\
+\
+Constraints:\
+\- CPU only: 2 cores, 8 GiB RAM. Measure memory and time per evaluation before committing to a model size.\
+\- My token budget is limited. Write one program per head type (previous-token, induction, duplicate-token, positional, and so on), then refit and score it at every size rather than writing new code per model. Prefer scripts that print compact summaries. Reuse whatever in the repo still works.\
+\- At 160M and 410M, decompile a sample of heads chosen by a rule fixed in advance.\
+\- If time runs short, a solid curve over fewer sizes (14M, 70M, 410M) beats a partial curve over all of them.\
+\
+Repo: https://github.com/jtang25/tiny-transformer-decompile is the source of truth. Put this prompt in README.md. I'll run out of usage partway and resume in a new session, so keep STATUS.md current after every meaningful step (what's done, the numbers so far, what was in progress, the exact next step) and push after each one.\
+\
+Deliverables: one-command reproduction of every number; a results table by model size; and a short write-up for someone who knows mechanistic interpretability, covering what was decompiled, what resisted, how that changes with size, and the limitations, without overclaiming.
+```
+
+## Earlier prompt (superseded)
 
 ```text
 I want to turn a small trained transformer into a readable program, and use how well that program reproduces the model as the measure of how well we understand it.\
