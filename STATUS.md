@@ -206,3 +206,9 @@ intervals. 14M supplement in progress, then order, push, prefix and verify.
 Used the frozen rules and development means. Matched data ready for paired scoring.
 
 Next run `python composition.py 14 order` then freeze order before prefix scoring.
+
+## Lock 14M dev prefix order and cutoffs before cumulative test
+
+Strict dev cutoff 1/12, routing 11/12.
+
+Next run `python composition.py 14 prefix && python report.py 14`.
