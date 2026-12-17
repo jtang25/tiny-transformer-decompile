@@ -481,3 +481,12 @@ losses. Full invocation still reruns inference. Final audit validation is
 pending the last 410M prefixes, fresh transfer tests and full tables.
 Both 410M development cutoffs were 12/12. Prefix run in progress, followed
 by the five transfer tests.
+
+## Verify 410M cumulative replacement and group results
+
+Matched 12-head recovery strict -2.91%, routing 38.37%.
+All heads uniform vs mean -43.80%. Mean group head share -36.05%.
+strict uninterrupted wins 11/12, all-head contribution 0.05%.
+route uninterrupted wins 12/12, all-head contribution 0.73%.
+
+Next generate tables, check claims and finish the write-up.
