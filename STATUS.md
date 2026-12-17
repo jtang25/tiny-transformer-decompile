@@ -49,3 +49,9 @@ Next finish baselines and run `python experiment.py 14 census`, then
 `python experiment.py 14 fit` and push programs before test. No scores
 used to select rules. Repeat the stages for each other size, with forecast
 before 410M.
+
+## 14M designated baselines complete
+
+On 8192 targets, teacher 4.817861 nats, all 24 heads zero 7.610637,
+uniform routes 6.961228. Designated baselines progressing on 70M then
+31M and 160M. Next supplemental 14M census, then fit and commit.
