@@ -168,3 +168,29 @@ fit-mean control. Keep zero as the registered primary denominator. The
 unsampled-head individual census is zero-only. A dense mean is a diagnostic,
 never a readable rule. This tests sensitivity to baseline choice and does
 not determine whether activations are in distribution.
+
+## Primary baseline and matched comparison amendment
+
+At user request after seeing the four designated zero/uniform baselines
+and 14M joint development-mean loss, during the first 14M program run,
+make **fraction of development-mean ablation loss recovered** primary:
+(M−P)/(M−T). Keep zero recovery alongside. Apply the same omission,
+weakness, pass and interval criteria using M. Routing must still beat
+uniform. The input decomposition and total-benefit numerator now start at
+M. Include group lesions using development means for all heads and all
+MLPs in addition to the original zero accounting. Original predictions in
+PREDICTIONS.md remain on their original zero scale. No trend interpretation
+before reporting 31M and 70M uniform vs mean.
+
+Do not connect all-head with sampled-head results. For a matched analysis
+at all five sizes, flatten heads in layer-major order into 12 equal strata,
+uniformly draw one layer then one of its heads within each stratum, seeded
+71 + size. The two largest selections must equal the original samples exactly.
+At small sizes this is one head in each half of each of six layers.
+Use the same first 16 held-out windows for every point on this curve, and
+show the all-head series separately through 70M. See matched_samples.json.
+This additional comparison was requested **after** the 14M rule freeze.
+The same deterministic lesion definitions and existing frozen coefficients
+apply without any refitting or reranking. Compute the additional joint
+baselines before scoring these interventions. This is a secondary design
+change, not a pre-fit five-size preregistration.

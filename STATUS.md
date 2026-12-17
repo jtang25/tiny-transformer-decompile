@@ -131,3 +131,13 @@ Next run `python experiment.py 14 test && python report.py 14`.
 14M joint dev mean CE 6.169790. Uniform vs mean recovery is −58.5%
 [−63.3, −54.1] despite +23.25% against zero. Chosen MLP layer 0.
 14M test now running. Next build and verify its summary, then 70M census.
+
+## Mean-primary and sampling amendment
+
+User changed the headline denominator to development mean during 14M
+test. No trend claim before reporting 31M and 70M uniform vs mean.
+sampling.py verifies the same 12-stratum rule exactly recovers the locked
+160M and 410M coordinates. Additional matched sample locked at smaller
+sizes. Next finish the 14M test, switch reporting to mean-primary with zero
+secondary and run separate matched comparisons on 16 common windows.
+The original PREDICTIONS.md numeric priors remain on their zero scale.
