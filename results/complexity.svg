@@ -4,118 +4,287 @@
 <text x="32" y="65" font-size="15" fill="#14293c" text-anchor="start" font-weight="normal">Individual development-mean lesions of at least 0.01 nat. Dots show tested rules and black bars show medians.</text>
 <circle cx="42.00" cy="94.00" r="5" fill="#2455a6" opacity=".8"><title>14</title></circle>
 <text x="54" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">14M</text>
+<circle cx="132.00" cy="94.00" r="5" fill="#008678" opacity=".8"><title>31</title></circle>
+<text x="144" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">31M</text>
+<circle cx="222.00" cy="94.00" r="5" fill="#a45302" opacity=".8"><title>70</title></circle>
+<text x="234" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">70M</text>
+<circle cx="312.00" cy="94.00" r="5" fill="#a3396b" opacity=".8"><title>160</title></circle>
+<text x="324" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">160M</text>
 <text x="1025" y="99" font-size="14" fill="#14293c" text-anchor="end" font-weight="bold">Percent of ablation loss recovered</text>
-<text x="70" y="485.7295142753418" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-500</text>
-<text x="70" y="421.5079101628883" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-200</text>
-<text x="70" y="375.229290869273" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100</text>
-<text x="70" y="335.26366317144607" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50</text>
-<text x="70" y="272.6155460158627" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0</text>
-<text x="70" y="209.96742886027926" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50</text>
-<text x="70" y="170.00180116245235" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100</text>
+<text x="70" y="494.9895785639795" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-1000</text>
+<text x="70" y="451.0941082579533" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-500</text>
+<text x="70" y="393.7223321892691" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-200</text>
+<text x="70" y="352.37975565953826" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100</text>
+<text x="70" y="316.676831785055" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50</text>
+<text x="70" y="260.7107157366106" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0</text>
+<text x="70" y="204.74459968816626" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50</text>
+<text x="70" y="169.04167581368296" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100</text>
 <text x="231" y="136" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">Full write</text>
-<line x1="85" y1="480.7295142753418" x2="377" y2="480.7295142753418" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="85" y1="416.5079101628883" x2="377" y2="416.5079101628883" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="85" y1="370.229290869273" x2="377" y2="370.229290869273" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="85" y1="330.26366317144607" x2="377" y2="330.26366317144607" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="85" y1="267.6155460158627" x2="377" y2="267.6155460158627" stroke="#748799" stroke-width="1"/>
-<line x1="85" y1="204.96742886027926" x2="377" y2="204.96742886027926" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="85" y1="165.00180116245235" x2="377" y2="165.00180116245235" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="489.9895785639795" x2="377" y2="489.9895785639795" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="446.0941082579533" x2="377" y2="446.0941082579533" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="388.7223321892691" x2="377" y2="388.7223321892691" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="347.37975565953826" x2="377" y2="347.37975565953826" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="311.676831785055" x2="377" y2="311.676831785055" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="255.7107157366106" x2="377" y2="255.7107157366106" stroke="#748799" stroke-width="1"/>
+<line x1="85" y1="199.74459968816626" x2="377" y2="199.74459968816626" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="85" y1="164.04167581368296" x2="377" y2="164.04167581368296" stroke="#d7dfe2" stroke-width="1"/>
 <text x="133.66666666666666" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">1</text>
-<text x="133.66666666666666" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 2</text>
-<circle cx="102.87" cy="259.82" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · 5.49%</title></circle>
-<circle cx="135.43" cy="321.96" r="4" fill="#2455a6" opacity=".8"><title>14M 0.mlp · -42.06%</title></circle>
-<line x1="101.66666666666666" y1="293.0603074214122" x2="165.66666666666666" y2="293.0603074214122" stroke="#0d1b27" stroke-width="3"/>
+<text x="133.66666666666666" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 6</text>
+<circle cx="102.87" cy="248.75" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · 5.49%</title></circle>
+<circle cx="135.43" cy="304.26" r="4" fill="#2455a6" opacity=".8"><title>14M 0.mlp · -42.06%</title></circle>
+<circle cx="105.51" cy="261.93" r="4" fill="#008678" opacity=".8"><title>31M 0.4 · -4.91%</title></circle>
+<circle cx="138.07" cy="306.08" r="4" fill="#008678" opacity=".8"><title>31M 4.1 · -43.96%</title></circle>
+<circle cx="108.15" cy="286.15" r="4" fill="#a45302" opacity=".8"><title>70M 2.7 · -24.90%</title></circle>
+<circle cx="140.71" cy="277.93" r="4" fill="#a3396b" opacity=".8"><title>160M 5.1 · -17.85%</title></circle>
+<line x1="101.66666666666666" y1="282.090927371555" x2="165.66666666666666" y2="282.090927371555" stroke="#0d1b27" stroke-width="3"/>
 <text x="231.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">2</text>
 <text x="231.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 0</text>
 <text x="328.33333333333337" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">3</text>
-<text x="328.33333333333337" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 18</text>
-<circle cx="297.53" cy="355.11" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · -78.31%</title></circle>
-<circle cx="330.09" cy="278.36" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · -7.58%</title></circle>
-<circle cx="300.17" cy="260.07" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · 5.31%</title></circle>
-<circle cx="332.73" cy="272.36" r="4" fill="#2455a6" opacity=".8"><title>14M 1.0 · -3.34%</title></circle>
-<circle cx="302.81" cy="291.73" r="4" fill="#2455a6" opacity=".8"><title>14M 1.1 · -17.29%</title></circle>
-<circle cx="335.37" cy="280.76" r="4" fill="#2455a6" opacity=".8"><title>14M 1.2 · -9.30%</title></circle>
-<circle cx="305.45" cy="266.34" r="4" fill="#2455a6" opacity=".8"><title>14M 1.3 · 0.90%</title></circle>
-<circle cx="338.01" cy="321.75" r="4" fill="#2455a6" opacity=".8"><title>14M 2.0 · -41.87%</title></circle>
-<circle cx="308.09" cy="330.03" r="4" fill="#2455a6" opacity=".8"><title>14M 2.1 · -49.77%</title></circle>
-<circle cx="340.65" cy="272.74" r="4" fill="#2455a6" opacity=".8"><title>14M 2.2 · -3.61%</title></circle>
-<circle cx="310.73" cy="286.36" r="4" fill="#2455a6" opacity=".8"><title>14M 3.1 · -13.34%</title></circle>
-<circle cx="343.29" cy="371.47" r="4" fill="#2455a6" opacity=".8"><title>14M 3.2 · -101.97%</title></circle>
-<circle cx="313.37" cy="291.36" r="4" fill="#2455a6" opacity=".8"><title>14M 3.3 · -17.01%</title></circle>
-<circle cx="345.93" cy="396.58" r="4" fill="#2455a6" opacity=".8"><title>14M 4.0 · -149.35%</title></circle>
-<circle cx="316.01" cy="482.93" r="4" fill="#2455a6" opacity=".8"><title>14M 4.1 · -515.79%</title></circle>
-<circle cx="348.57" cy="521.60" r="4" fill="#2455a6" opacity=".8"><title>14M 4.3 · -890.10%</title></circle>
-<circle cx="318.65" cy="344.93" r="4" fill="#2455a6" opacity=".8"><title>14M 5.0 · -65.76%</title></circle>
-<circle cx="351.21" cy="405.54" r="4" fill="#2455a6" opacity=".8"><title>14M 5.1 · -170.44%</title></circle>
-<line x1="296.33333333333337" y1="307.534004775521" x2="360.33333333333337" y2="307.534004775521" stroke="#0d1b27" stroke-width="3"/>
+<text x="328.33333333333337" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 67</text>
+<circle cx="297.53" cy="333.88" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · -78.31%</title></circle>
+<circle cx="330.09" cy="265.31" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · -7.58%</title></circle>
+<circle cx="300.17" cy="248.97" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · 5.31%</title></circle>
+<circle cx="332.73" cy="259.95" r="4" fill="#2455a6" opacity=".8"><title>14M 1.0 · -3.34%</title></circle>
+<circle cx="302.81" cy="277.26" r="4" fill="#2455a6" opacity=".8"><title>14M 1.1 · -17.29%</title></circle>
+<circle cx="335.37" cy="267.45" r="4" fill="#2455a6" opacity=".8"><title>14M 1.2 · -9.30%</title></circle>
+<circle cx="305.45" cy="254.57" r="4" fill="#2455a6" opacity=".8"><title>14M 1.3 · 0.90%</title></circle>
+<circle cx="338.01" cy="304.07" r="4" fill="#2455a6" opacity=".8"><title>14M 2.0 · -41.87%</title></circle>
+<circle cx="308.09" cy="311.47" r="4" fill="#2455a6" opacity=".8"><title>14M 2.1 · -49.77%</title></circle>
+<circle cx="340.65" cy="260.29" r="4" fill="#2455a6" opacity=".8"><title>14M 2.2 · -3.61%</title></circle>
+<circle cx="310.73" cy="272.46" r="4" fill="#2455a6" opacity=".8"><title>14M 3.1 · -13.34%</title></circle>
+<circle cx="343.29" cy="348.49" r="4" fill="#2455a6" opacity=".8"><title>14M 3.2 · -101.97%</title></circle>
+<circle cx="313.37" cy="276.92" r="4" fill="#2455a6" opacity=".8"><title>14M 3.3 · -17.01%</title></circle>
+<circle cx="345.93" cy="370.92" r="4" fill="#2455a6" opacity=".8"><title>14M 4.0 · -149.35%</title></circle>
+<circle cx="316.01" cy="448.06" r="4" fill="#2455a6" opacity=".8"><title>14M 4.1 · -515.79%</title></circle>
+<circle cx="348.57" cy="482.61" r="4" fill="#2455a6" opacity=".8"><title>14M 4.3 · -890.10%</title></circle>
+<circle cx="318.65" cy="324.78" r="4" fill="#2455a6" opacity=".8"><title>14M 5.0 · -65.76%</title></circle>
+<circle cx="351.21" cy="378.92" r="4" fill="#2455a6" opacity=".8"><title>14M 5.1 · -170.44%</title></circle>
+<circle cx="321.29" cy="408.60" r="4" fill="#008678" opacity=".8"><title>31M 0.0 · -275.49%</title></circle>
+<circle cx="353.85" cy="275.84" r="4" fill="#008678" opacity=".8"><title>31M 0.1 · -16.12%</title></circle>
+<circle cx="323.93" cy="264.54" r="4" fill="#008678" opacity=".8"><title>31M 0.2 · -6.98%</title></circle>
+<circle cx="356.49" cy="250.85" r="4" fill="#008678" opacity=".8"><title>31M 0.3 · 3.83%</title></circle>
+<circle cx="326.57" cy="284.30" r="4" fill="#008678" opacity=".8"><title>31M 0.5 · -23.28%</title></circle>
+<circle cx="359.13" cy="375.05" r="4" fill="#008678" opacity=".8"><title>31M 0.7 · -159.92%</title></circle>
+<circle cx="329.21" cy="235.80" r="4" fill="#008678" opacity=".8"><title>31M 1.0 · 15.94%</title></circle>
+<circle cx="299.29" cy="263.28" r="4" fill="#008678" opacity=".8"><title>31M 1.2 · -5.97%</title></circle>
+<circle cx="331.85" cy="288.26" r="4" fill="#008678" opacity=".8"><title>31M 1.3 · -26.77%</title></circle>
+<circle cx="301.93" cy="257.63" r="4" fill="#008678" opacity=".8"><title>31M 1.4 · -1.51%</title></circle>
+<circle cx="334.49" cy="252.56" r="4" fill="#008678" opacity=".8"><title>31M 1.5 · 2.48%</title></circle>
+<circle cx="304.57" cy="250.19" r="4" fill="#008678" opacity=".8"><title>31M 1.6 · 4.36%</title></circle>
+<circle cx="337.13" cy="251.87" r="4" fill="#008678" opacity=".8"><title>31M 2.2 · 3.03%</title></circle>
+<circle cx="307.21" cy="277.42" r="4" fill="#008678" opacity=".8"><title>31M 2.4 · -17.43%</title></circle>
+<circle cx="339.77" cy="271.72" r="4" fill="#008678" opacity=".8"><title>31M 2.5 · -12.74%</title></circle>
+<circle cx="309.85" cy="253.72" r="4" fill="#008678" opacity=".8"><title>31M 2.6 · 1.57%</title></circle>
+<circle cx="342.41" cy="262.06" r="4" fill="#008678" opacity=".8"><title>31M 3.0 · -5.01%</title></circle>
+<circle cx="312.49" cy="283.07" r="4" fill="#008678" opacity=".8"><title>31M 3.3 · -22.21%</title></circle>
+<circle cx="345.05" cy="286.42" r="4" fill="#008678" opacity=".8"><title>31M 3.4 · -25.14%</title></circle>
+<circle cx="315.13" cy="258.05" r="4" fill="#008678" opacity=".8"><title>31M 3.5 · -1.84%</title></circle>
+<circle cx="347.69" cy="348.26" r="4" fill="#008678" opacity=".8"><title>31M 3.6 · -101.56%</title></circle>
+<circle cx="317.77" cy="309.28" r="4" fill="#008678" opacity=".8"><title>31M 3.7 · -47.36%</title></circle>
+<circle cx="350.33" cy="521.81" r="4" fill="#008678" opacity=".8"><title>31M 4.0 · -1651.17%</title></circle>
+<circle cx="320.41" cy="298.20" r="4" fill="#008678" opacity=".8"><title>31M 4.3 · -36.01%</title></circle>
+<circle cx="352.97" cy="282.37" r="4" fill="#008678" opacity=".8"><title>31M 4.4 · -21.62%</title></circle>
+<circle cx="323.05" cy="258.15" r="4" fill="#008678" opacity=".8"><title>31M 4.6 · -1.92%</title></circle>
+<circle cx="355.61" cy="289.37" r="4" fill="#008678" opacity=".8"><title>31M 4.7 · -27.76%</title></circle>
+<circle cx="325.69" cy="346.93" r="4" fill="#008678" opacity=".8"><title>31M 5.2 · -99.21%</title></circle>
+<circle cx="358.25" cy="298.78" r="4" fill="#a45302" opacity=".8"><title>70M 0.0 · -36.57%</title></circle>
+<circle cx="328.33" cy="262.80" r="4" fill="#a45302" opacity=".8"><title>70M 0.1 · -5.60%</title></circle>
+<circle cx="298.41" cy="451.30" r="4" fill="#a45302" opacity=".8"><title>70M 0.2 · -542.96%</title></circle>
+<circle cx="330.97" cy="317.90" r="4" fill="#a45302" opacity=".8"><title>70M 0.3 · -57.18%</title></circle>
+<circle cx="301.05" cy="309.93" r="4" fill="#a45302" opacity=".8"><title>70M 0.4 · -48.07%</title></circle>
+<circle cx="333.61" cy="281.33" r="4" fill="#a45302" opacity=".8"><title>70M 0.5 · -20.73%</title></circle>
+<circle cx="303.69" cy="335.48" r="4" fill="#a45302" opacity=".8"><title>70M 0.6 · -80.68%</title></circle>
+<circle cx="336.25" cy="270.67" r="4" fill="#a45302" opacity=".8"><title>70M 0.7 · -11.89%</title></circle>
+<circle cx="306.33" cy="250.27" r="4" fill="#a45302" opacity=".8"><title>70M 1.0 · 4.29%</title></circle>
+<circle cx="338.89" cy="284.28" r="4" fill="#a45302" opacity=".8"><title>70M 1.1 · -23.26%</title></circle>
+<circle cx="308.97" cy="262.13" r="4" fill="#a45302" opacity=".8"><title>70M 1.2 · -5.07%</title></circle>
+<circle cx="341.53" cy="319.79" r="4" fill="#a45302" opacity=".8"><title>70M 1.3 · -59.47%</title></circle>
+<circle cx="311.61" cy="263.22" r="4" fill="#a45302" opacity=".8"><title>70M 1.5 · -5.92%</title></circle>
+<circle cx="344.17" cy="257.35" r="4" fill="#a45302" opacity=".8"><title>70M 2.1 · -1.29%</title></circle>
+<circle cx="314.25" cy="280.05" r="4" fill="#a45302" opacity=".8"><title>70M 2.4 · -19.64%</title></circle>
+<circle cx="346.81" cy="325.90" r="4" fill="#a45302" opacity=".8"><title>70M 3.0 · -67.23%</title></circle>
+<circle cx="316.89" cy="444.27" r="4" fill="#a45302" opacity=".8"><title>70M 3.3 · -485.75%</title></circle>
+<circle cx="349.45" cy="337.38" r="4" fill="#a45302" opacity=".8"><title>70M 3.4 · -83.57%</title></circle>
+<circle cx="319.53" cy="369.52" r="4" fill="#a45302" opacity=".8"><title>70M 3.7 · -145.91%</title></circle>
+<circle cx="352.09" cy="278.12" r="4" fill="#a3396b" opacity=".8"><title>160M 0.2 · -18.01%</title></circle>
+<circle cx="322.17" cy="280.88" r="4" fill="#a3396b" opacity=".8"><title>160M 4.5 · -20.34%</title></circle>
+<line x1="296.33333333333337" y1="281.3345830622549" x2="360.33333333333337" y2="281.3345830622549" stroke="#0d1b27" stroke-width="3"/>
 <text x="552" y="136" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">Routing only</text>
-<line x1="406" y1="480.7295142753418" x2="698" y2="480.7295142753418" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="406" y1="416.5079101628883" x2="698" y2="416.5079101628883" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="406" y1="370.229290869273" x2="698" y2="370.229290869273" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="406" y1="330.26366317144607" x2="698" y2="330.26366317144607" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="406" y1="267.6155460158627" x2="698" y2="267.6155460158627" stroke="#748799" stroke-width="1"/>
-<line x1="406" y1="204.96742886027926" x2="698" y2="204.96742886027926" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="406" y1="165.00180116245235" x2="698" y2="165.00180116245235" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="489.9895785639795" x2="698" y2="489.9895785639795" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="446.0941082579533" x2="698" y2="446.0941082579533" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="388.7223321892691" x2="698" y2="388.7223321892691" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="347.37975565953826" x2="698" y2="347.37975565953826" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="311.676831785055" x2="698" y2="311.676831785055" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="255.7107157366106" x2="698" y2="255.7107157366106" stroke="#748799" stroke-width="1"/>
+<line x1="406" y1="199.74459968816626" x2="698" y2="199.74459968816626" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="406" y1="164.04167581368296" x2="698" y2="164.04167581368296" stroke="#d7dfe2" stroke-width="1"/>
 <text x="479.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">0</text>
 <text x="479.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 0</text>
 <text x="625.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">1</text>
-<text x="625.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 19</text>
-<circle cx="594.20" cy="195.00" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · 60.44%</title></circle>
-<circle cx="626.76" cy="199.76" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · 55.32%</title></circle>
-<circle cx="596.84" cy="358.12" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · -82.32%</title></circle>
-<circle cx="629.40" cy="346.04" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · -67.06%</title></circle>
-<circle cx="599.48" cy="175.24" r="4" fill="#2455a6" opacity=".8"><title>14M 1.0 · 84.88%</title></circle>
-<circle cx="632.04" cy="207.61" r="4" fill="#2455a6" opacity=".8"><title>14M 1.1 · 47.41%</title></circle>
-<circle cx="602.12" cy="178.56" r="4" fill="#2455a6" opacity=".8"><title>14M 1.2 · 80.36%</title></circle>
-<circle cx="634.68" cy="196.19" r="4" fill="#2455a6" opacity=".8"><title>14M 1.3 · 59.14%</title></circle>
-<circle cx="604.76" cy="194.72" r="4" fill="#2455a6" opacity=".8"><title>14M 2.0 · 60.75%</title></circle>
-<circle cx="637.32" cy="184.56" r="4" fill="#2455a6" opacity=".8"><title>14M 2.1 · 72.66%</title></circle>
-<circle cx="607.40" cy="167.15" r="4" fill="#2455a6" opacity=".8"><title>14M 2.2 · 96.66%</title></circle>
-<circle cx="639.96" cy="333.22" r="4" fill="#2455a6" opacity=".8"><title>14M 3.1 · -52.99%</title></circle>
-<circle cx="610.04" cy="242.73" r="4" fill="#2455a6" opacity=".8"><title>14M 3.2 · 17.86%</title></circle>
-<circle cx="642.60" cy="408.10" r="4" fill="#2455a6" opacity=".8"><title>14M 3.3 · -176.96%</title></circle>
-<circle cx="612.68" cy="371.93" r="4" fill="#2455a6" opacity=".8"><title>14M 4.0 · -102.70%</title></circle>
-<circle cx="645.24" cy="349.62" r="4" fill="#2455a6" opacity=".8"><title>14M 4.1 · -71.36%</title></circle>
-<circle cx="615.32" cy="265.76" r="4" fill="#2455a6" opacity=".8"><title>14M 4.3 · 1.30%</title></circle>
-<circle cx="647.88" cy="176.87" r="4" fill="#2455a6" opacity=".8"><title>14M 5.0 · 82.64%</title></circle>
-<circle cx="617.96" cy="223.35" r="4" fill="#2455a6" opacity=".8"><title>14M 5.1 · 33.19%</title></circle>
-<line x1="593.0" y1="207.60918754405526" x2="657.0" y2="207.60918754405526" stroke="#0d1b27" stroke-width="3"/>
+<text x="625.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 72</text>
+<circle cx="594.20" cy="190.84" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · 60.44%</title></circle>
+<circle cx="626.76" cy="195.09" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · 55.32%</title></circle>
+<circle cx="596.84" cy="336.56" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · -82.32%</title></circle>
+<circle cx="629.40" cy="325.77" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · -67.06%</title></circle>
+<circle cx="599.48" cy="173.19" r="4" fill="#2455a6" opacity=".8"><title>14M 1.0 · 84.88%</title></circle>
+<circle cx="632.04" cy="202.10" r="4" fill="#2455a6" opacity=".8"><title>14M 1.1 · 47.41%</title></circle>
+<circle cx="602.12" cy="176.16" r="4" fill="#2455a6" opacity=".8"><title>14M 1.2 · 80.36%</title></circle>
+<circle cx="634.68" cy="191.90" r="4" fill="#2455a6" opacity=".8"><title>14M 1.3 · 59.14%</title></circle>
+<circle cx="604.76" cy="190.59" r="4" fill="#2455a6" opacity=".8"><title>14M 2.0 · 60.75%</title></circle>
+<circle cx="637.32" cy="181.51" r="4" fill="#2455a6" opacity=".8"><title>14M 2.1 · 72.66%</title></circle>
+<circle cx="607.40" cy="165.96" r="4" fill="#2455a6" opacity=".8"><title>14M 2.2 · 96.66%</title></circle>
+<circle cx="639.96" cy="314.32" r="4" fill="#2455a6" opacity=".8"><title>14M 3.1 · -52.99%</title></circle>
+<circle cx="610.04" cy="233.48" r="4" fill="#2455a6" opacity=".8"><title>14M 3.2 · 17.86%</title></circle>
+<circle cx="642.60" cy="381.21" r="4" fill="#2455a6" opacity=".8"><title>14M 3.3 · -176.96%</title></circle>
+<circle cx="612.68" cy="348.90" r="4" fill="#2455a6" opacity=".8"><title>14M 4.0 · -102.70%</title></circle>
+<circle cx="645.24" cy="328.97" r="4" fill="#2455a6" opacity=".8"><title>14M 4.1 · -71.36%</title></circle>
+<circle cx="615.32" cy="254.05" r="4" fill="#2455a6" opacity=".8"><title>14M 4.3 · 1.30%</title></circle>
+<circle cx="647.88" cy="174.65" r="4" fill="#2455a6" opacity=".8"><title>14M 5.0 · 82.64%</title></circle>
+<circle cx="617.96" cy="216.16" r="4" fill="#2455a6" opacity=".8"><title>14M 5.1 · 33.19%</title></circle>
+<circle cx="650.52" cy="292.73" r="4" fill="#008678" opacity=".8"><title>31M 0.0 · -30.82%</title></circle>
+<circle cx="620.60" cy="183.21" r="4" fill="#008678" opacity=".8"><title>31M 0.1 · 70.33%</title></circle>
+<circle cx="653.16" cy="186.71" r="4" fill="#008678" opacity=".8"><title>31M 0.2 · 65.67%</title></circle>
+<circle cx="623.24" cy="302.37" r="4" fill="#008678" opacity=".8"><title>31M 0.3 · -40.14%</title></circle>
+<circle cx="655.80" cy="187.80" r="4" fill="#008678" opacity=".8"><title>31M 0.4 · 64.27%</title></circle>
+<circle cx="625.88" cy="191.30" r="4" fill="#008678" opacity=".8"><title>31M 0.5 · 59.87%</title></circle>
+<circle cx="595.96" cy="378.17" r="4" fill="#008678" opacity=".8"><title>31M 0.7 · -168.36%</title></circle>
+<circle cx="628.52" cy="210.50" r="4" fill="#008678" opacity=".8"><title>31M 1.0 · 38.69%</title></circle>
+<circle cx="598.60" cy="254.78" r="4" fill="#008678" opacity=".8"><title>31M 1.2 · 0.74%</title></circle>
+<circle cx="631.16" cy="197.46" r="4" fill="#008678" opacity=".8"><title>31M 1.3 · 52.58%</title></circle>
+<circle cx="601.24" cy="167.25" r="4" fill="#008678" opacity=".8"><title>31M 1.4 · 94.48%</title></circle>
+<circle cx="633.80" cy="269.75" r="4" fill="#008678" opacity=".8"><title>31M 1.5 · -11.15%</title></circle>
+<circle cx="603.88" cy="337.69" r="4" fill="#008678" opacity=".8"><title>31M 1.6 · -84.04%</title></circle>
+<circle cx="636.44" cy="189.00" r="4" fill="#008678" opacity=".8"><title>31M 2.2 · 62.74%</title></circle>
+<circle cx="606.52" cy="196.46" r="4" fill="#008678" opacity=".8"><title>31M 2.4 · 53.72%</title></circle>
+<circle cx="639.08" cy="176.32" r="4" fill="#008678" opacity=".8"><title>31M 2.5 · 80.12%</title></circle>
+<circle cx="609.16" cy="206.95" r="4" fill="#008678" opacity=".8"><title>31M 2.6 · 42.28%</title></circle>
+<circle cx="641.72" cy="166.81" r="4" fill="#008678" opacity=".8"><title>31M 3.0 · 95.22%</title></circle>
+<circle cx="611.80" cy="185.62" r="4" fill="#008678" opacity=".8"><title>31M 3.3 · 67.09%</title></circle>
+<circle cx="644.36" cy="247.57" r="4" fill="#008678" opacity=".8"><title>31M 3.4 · 6.43%</title></circle>
+<circle cx="614.44" cy="164.20" r="4" fill="#008678" opacity=".8"><title>31M 3.5 · 99.73%</title></circle>
+<circle cx="647.00" cy="188.78" r="4" fill="#008678" opacity=".8"><title>31M 3.6 · 63.01%</title></circle>
+<circle cx="617.08" cy="284.76" r="4" fill="#008678" opacity=".8"><title>31M 3.7 · -23.68%</title></circle>
+<circle cx="649.64" cy="427.69" r="4" fill="#008678" opacity=".8"><title>31M 4.0 · -373.45%</title></circle>
+<circle cx="619.72" cy="258.30" r="4" fill="#008678" opacity=".8"><title>31M 4.1 · -2.04%</title></circle>
+<circle cx="652.28" cy="190.02" r="4" fill="#008678" opacity=".8"><title>31M 4.3 · 61.45%</title></circle>
+<circle cx="622.36" cy="201.06" r="4" fill="#008678" opacity=".8"><title>31M 4.4 · 48.55%</title></circle>
+<circle cx="654.92" cy="223.08" r="4" fill="#008678" opacity=".8"><title>31M 4.6 · 26.84%</title></circle>
+<circle cx="625.00" cy="206.55" r="4" fill="#008678" opacity=".8"><title>31M 4.7 · 42.70%</title></circle>
+<circle cx="595.08" cy="251.20" r="4" fill="#008678" opacity=".8"><title>31M 5.2 · 3.55%</title></circle>
+<circle cx="627.64" cy="203.69" r="4" fill="#a45302" opacity=".8"><title>70M 0.0 · 45.70%</title></circle>
+<circle cx="597.72" cy="174.05" r="4" fill="#a45302" opacity=".8"><title>70M 0.1 · 83.56%</title></circle>
+<circle cx="630.28" cy="252.31" r="4" fill="#a45302" opacity=".8"><title>70M 0.2 · 2.68%</title></circle>
+<circle cx="600.36" cy="405.24" r="4" fill="#a45302" opacity=".8"><title>70M 0.3 · -261.04%</title></circle>
+<circle cx="632.92" cy="297.28" r="4" fill="#a45302" opacity=".8"><title>70M 0.4 · -35.12%</title></circle>
+<circle cx="603.00" cy="316.18" r="4" fill="#a45302" opacity=".8"><title>70M 0.5 · -55.15%</title></circle>
+<circle cx="635.56" cy="175.94" r="4" fill="#a45302" opacity=".8"><title>70M 0.6 · 80.68%</title></circle>
+<circle cx="605.64" cy="225.74" r="4" fill="#a45302" opacity=".8"><title>70M 0.7 · 24.49%</title></circle>
+<circle cx="638.20" cy="215.82" r="4" fill="#a45302" opacity=".8"><title>70M 1.0 · 33.52%</title></circle>
+<circle cx="608.28" cy="211.05" r="4" fill="#a45302" opacity=".8"><title>70M 1.1 · 38.13%</title></circle>
+<circle cx="640.84" cy="213.34" r="4" fill="#a45302" opacity=".8"><title>70M 1.2 · 35.90%</title></circle>
+<circle cx="610.92" cy="190.25" r="4" fill="#a45302" opacity=".8"><title>70M 1.3 · 61.17%</title></circle>
+<circle cx="643.48" cy="207.09" r="4" fill="#a45302" opacity=".8"><title>70M 1.5 · 42.14%</title></circle>
+<circle cx="613.56" cy="167.55" r="4" fill="#a45302" opacity=".8"><title>70M 2.1 · 93.96%</title></circle>
+<circle cx="646.12" cy="190.86" r="4" fill="#a45302" opacity=".8"><title>70M 2.4 · 60.42%</title></circle>
+<circle cx="616.20" cy="172.25" r="4" fill="#a45302" opacity=".8"><title>70M 2.7 · 86.35%</title></circle>
+<circle cx="648.76" cy="285.39" r="4" fill="#a45302" opacity=".8"><title>70M 3.0 · -24.23%</title></circle>
+<circle cx="618.84" cy="403.02" r="4" fill="#a45302" opacity=".8"><title>70M 3.3 · -251.91%</title></circle>
+<circle cx="651.40" cy="204.57" r="4" fill="#a45302" opacity=".8"><title>70M 3.4 · 44.77%</title></circle>
+<circle cx="621.48" cy="352.54" r="4" fill="#a45302" opacity=".8"><title>70M 3.7 · -109.42%</title></circle>
+<circle cx="654.04" cy="239.53" r="4" fill="#a3396b" opacity=".8"><title>160M 0.2 · 12.88%</title></circle>
+<circle cx="624.12" cy="232.92" r="4" fill="#a3396b" opacity=".8"><title>160M 4.5 · 18.33%</title></circle>
+<circle cx="594.20" cy="207.53" r="4" fill="#a3396b" opacity=".8"><title>160M 5.1 · 41.69%</title></circle>
+<line x1="593.0" y1="207.3081697812757" x2="657.0" y2="207.3081697812757" stroke="#0d1b27" stroke-width="3"/>
 <text x="873" y="136" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">Write + gray offsets</text>
-<line x1="727" y1="480.7295142753418" x2="1019" y2="480.7295142753418" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="727" y1="416.5079101628883" x2="1019" y2="416.5079101628883" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="727" y1="370.229290869273" x2="1019" y2="370.229290869273" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="727" y1="330.26366317144607" x2="1019" y2="330.26366317144607" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="727" y1="267.6155460158627" x2="1019" y2="267.6155460158627" stroke="#748799" stroke-width="1"/>
-<line x1="727" y1="204.96742886027926" x2="1019" y2="204.96742886027926" stroke="#d7dfe2" stroke-width="1"/>
-<line x1="727" y1="165.00180116245235" x2="1019" y2="165.00180116245235" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="489.9895785639795" x2="1019" y2="489.9895785639795" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="446.0941082579533" x2="1019" y2="446.0941082579533" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="388.7223321892691" x2="1019" y2="388.7223321892691" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="347.37975565953826" x2="1019" y2="347.37975565953826" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="311.676831785055" x2="1019" y2="311.676831785055" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="255.7107157366106" x2="1019" y2="255.7107157366106" stroke="#748799" stroke-width="1"/>
+<line x1="727" y1="199.74459968816626" x2="1019" y2="199.74459968816626" stroke="#d7dfe2" stroke-width="1"/>
+<line x1="727" y1="164.04167581368296" x2="1019" y2="164.04167581368296" stroke="#d7dfe2" stroke-width="1"/>
 <text x="775.6666666666666" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">9</text>
-<text x="775.6666666666666" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 2</text>
-<circle cx="744.87" cy="258.37" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · 6.52%</title></circle>
-<circle cx="777.43" cy="287.70" r="4" fill="#2455a6" opacity=".8"><title>14M 0.mlp · -14.32%</title></circle>
-<line x1="743.6666666666666" y1="273.150940012653" x2="807.6666666666666" y2="273.150940012653" stroke="#0d1b27" stroke-width="3"/>
+<text x="775.6666666666666" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 6</text>
+<circle cx="744.87" cy="247.45" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · 6.52%</title></circle>
+<circle cx="777.43" cy="273.65" r="4" fill="#2455a6" opacity=".8"><title>14M 0.mlp · -14.32%</title></circle>
+<circle cx="747.51" cy="271.65" r="4" fill="#008678" opacity=".8"><title>31M 0.4 · -12.68%</title></circle>
+<circle cx="780.07" cy="276.04" r="4" fill="#008678" opacity=".8"><title>31M 4.1 · -16.28%</title></circle>
+<circle cx="750.15" cy="260.77" r="4" fill="#a45302" opacity=".8"><title>70M 2.7 · -3.99%</title></circle>
+<circle cx="782.71" cy="276.86" r="4" fill="#a3396b" opacity=".8"><title>160M 5.1 · -16.96%</title></circle>
+<line x1="743.6666666666666" y1="272.65455909128843" x2="807.6666666666666" y2="272.65455909128843" stroke="#0d1b27" stroke-width="3"/>
 <text x="873.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">10</text>
 <text x="873.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 0</text>
 <text x="970.3333333333334" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">11</text>
-<text x="970.3333333333334" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 18</text>
-<circle cx="939.53" cy="340.94" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · -61.23%</title></circle>
-<circle cx="972.09" cy="276.38" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · -6.18%</title></circle>
-<circle cx="942.17" cy="264.53" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · 2.17%</title></circle>
-<circle cx="974.73" cy="268.19" r="4" fill="#2455a6" opacity=".8"><title>14M 1.0 · -0.41%</title></circle>
-<circle cx="944.81" cy="285.57" r="4" fill="#2455a6" opacity=".8"><title>14M 1.1 · -12.77%</title></circle>
-<circle cx="977.37" cy="277.59" r="4" fill="#2455a6" opacity=".8"><title>14M 1.2 · -7.04%</title></circle>
-<circle cx="947.45" cy="260.01" r="4" fill="#2455a6" opacity=".8"><title>14M 1.3 · 5.36%</title></circle>
-<circle cx="980.01" cy="319.11" r="4" fill="#2455a6" opacity=".8"><title>14M 2.0 · -39.47%</title></circle>
-<circle cx="950.09" cy="387.54" r="4" fill="#2455a6" opacity=".8"><title>14M 2.1 · -130.48%</title></circle>
-<circle cx="982.65" cy="277.14" r="4" fill="#2455a6" opacity=".8"><title>14M 2.2 · -6.72%</title></circle>
-<circle cx="952.73" cy="289.07" r="4" fill="#2455a6" opacity=".8"><title>14M 3.1 · -15.32%</title></circle>
-<circle cx="985.29" cy="353.18" r="4" fill="#2455a6" opacity=".8"><title>14M 3.2 · -75.82%</title></circle>
-<circle cx="955.37" cy="286.36" r="4" fill="#2455a6" opacity=".8"><title>14M 3.3 · -13.34%</title></circle>
-<circle cx="987.93" cy="380.19" r="4" fill="#2455a6" opacity=".8"><title>14M 4.0 · -116.71%</title></circle>
-<circle cx="958.01" cy="471.49" r="4" fill="#2455a6" opacity=".8"><title>14M 4.1 · -438.70%</title></circle>
-<circle cx="990.57" cy="491.70" r="4" fill="#2455a6" opacity=".8"><title>14M 4.3 · -583.83%</title></circle>
-<circle cx="960.65" cy="329.22" r="4" fill="#2455a6" opacity=".8"><title>14M 5.0 · -48.97%</title></circle>
-<circle cx="993.21" cy="376.94" r="4" fill="#2455a6" opacity=".8"><title>14M 5.1 · -111.02%</title></circle>
-<line x1="938.3333333333334" y1="304.83910229621927" x2="1002.3333333333334" y2="304.83910229621927" stroke="#0d1b27" stroke-width="3"/>
+<text x="970.3333333333334" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 67</text>
+<circle cx="939.53" cy="321.22" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · -61.23%</title></circle>
+<circle cx="972.09" cy="263.54" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · -6.18%</title></circle>
+<circle cx="942.17" cy="252.96" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · 2.17%</title></circle>
+<circle cx="974.73" cy="256.23" r="4" fill="#2455a6" opacity=".8"><title>14M 1.0 · -0.41%</title></circle>
+<circle cx="944.81" cy="271.75" r="4" fill="#2455a6" opacity=".8"><title>14M 1.1 · -12.77%</title></circle>
+<circle cx="977.37" cy="264.62" r="4" fill="#2455a6" opacity=".8"><title>14M 1.2 · -7.04%</title></circle>
+<circle cx="947.45" cy="248.91" r="4" fill="#2455a6" opacity=".8"><title>14M 1.3 · 5.36%</title></circle>
+<circle cx="980.01" cy="301.71" r="4" fill="#2455a6" opacity=".8"><title>14M 2.0 · -39.47%</title></circle>
+<circle cx="950.09" cy="362.85" r="4" fill="#2455a6" opacity=".8"><title>14M 2.1 · -130.48%</title></circle>
+<circle cx="982.65" cy="264.22" r="4" fill="#2455a6" opacity=".8"><title>14M 2.2 · -6.72%</title></circle>
+<circle cx="952.73" cy="274.88" r="4" fill="#2455a6" opacity=".8"><title>14M 3.1 · -15.32%</title></circle>
+<circle cx="985.29" cy="332.15" r="4" fill="#2455a6" opacity=".8"><title>14M 3.2 · -75.82%</title></circle>
+<circle cx="955.37" cy="272.45" r="4" fill="#2455a6" opacity=".8"><title>14M 3.3 · -13.34%</title></circle>
+<circle cx="987.93" cy="356.28" r="4" fill="#2455a6" opacity=".8"><title>14M 4.0 · -116.71%</title></circle>
+<circle cx="958.01" cy="437.84" r="4" fill="#2455a6" opacity=".8"><title>14M 4.1 · -438.70%</title></circle>
+<circle cx="990.57" cy="455.89" r="4" fill="#2455a6" opacity=".8"><title>14M 4.3 · -583.83%</title></circle>
+<circle cx="960.65" cy="310.75" r="4" fill="#2455a6" opacity=".8"><title>14M 5.0 · -48.97%</title></circle>
+<circle cx="993.21" cy="353.38" r="4" fill="#2455a6" opacity=".8"><title>14M 5.1 · -111.02%</title></circle>
+<circle cx="963.29" cy="404.47" r="4" fill="#008678" opacity=".8"><title>31M 0.0 · -257.85%</title></circle>
+<circle cx="995.85" cy="267.96" r="4" fill="#008678" opacity=".8"><title>31M 0.1 · -9.70%</title></circle>
+<circle cx="965.93" cy="269.24" r="4" fill="#008678" opacity=".8"><title>31M 0.2 · -10.73%</title></circle>
+<circle cx="998.49" cy="242.09" r="4" fill="#008678" opacity=".8"><title>31M 0.3 · 10.81%</title></circle>
+<circle cx="968.57" cy="287.43" r="4" fill="#008678" opacity=".8"><title>31M 0.5 · -26.03%</title></circle>
+<circle cx="1001.13" cy="393.98" r="4" fill="#008678" opacity=".8"><title>31M 0.7 · -217.77%</title></circle>
+<circle cx="971.21" cy="229.99" r="4" fill="#008678" opacity=".8"><title>31M 1.0 · 20.81%</title></circle>
+<circle cx="941.29" cy="270.97" r="4" fill="#008678" opacity=".8"><title>31M 1.2 · -12.13%</title></circle>
+<circle cx="973.85" cy="281.27" r="4" fill="#008678" opacity=".8"><title>31M 1.3 · -20.68%</title></circle>
+<circle cx="943.93" cy="257.45" r="4" fill="#008678" opacity=".8"><title>31M 1.4 · -1.37%</title></circle>
+<circle cx="976.49" cy="259.11" r="4" fill="#008678" opacity=".8"><title>31M 1.5 · -2.68%</title></circle>
+<circle cx="946.57" cy="261.69" r="4" fill="#008678" opacity=".8"><title>31M 1.6 · -4.72%</title></circle>
+<circle cx="979.13" cy="244.37" r="4" fill="#008678" opacity=".8"><title>31M 2.2 · 8.98%</title></circle>
+<circle cx="949.21" cy="284.31" r="4" fill="#008678" opacity=".8"><title>31M 2.4 · -23.29%</title></circle>
+<circle cx="981.77" cy="275.70" r="4" fill="#008678" opacity=".8"><title>31M 2.5 · -16.01%</title></circle>
+<circle cx="951.85" cy="255.40" r="4" fill="#008678" opacity=".8"><title>31M 2.6 · 0.24%</title></circle>
+<circle cx="984.41" cy="259.46" r="4" fill="#008678" opacity=".8"><title>31M 3.0 · -2.96%</title></circle>
+<circle cx="954.49" cy="286.38" r="4" fill="#008678" opacity=".8"><title>31M 3.3 · -25.10%</title></circle>
+<circle cx="987.05" cy="283.63" r="4" fill="#008678" opacity=".8"><title>31M 3.4 · -22.70%</title></circle>
+<circle cx="957.13" cy="251.66" r="4" fill="#008678" opacity=".8"><title>31M 3.5 · 3.19%</title></circle>
+<circle cx="989.69" cy="338.32" r="4" fill="#008678" opacity=".8"><title>31M 3.6 · -85.02%</title></circle>
+<circle cx="959.77" cy="306.95" r="4" fill="#008678" opacity=".8"><title>31M 3.7 · -44.87%</title></circle>
+<circle cx="992.33" cy="504.05" r="4" fill="#008678" opacity=".8"><title>31M 4.0 · -1248.09%</title></circle>
+<circle cx="962.41" cy="297.58" r="4" fill="#008678" opacity=".8"><title>31M 4.3 · -35.41%</title></circle>
+<circle cx="994.97" cy="286.37" r="4" fill="#008678" opacity=".8"><title>31M 4.4 · -25.09%</title></circle>
+<circle cx="965.05" cy="259.46" r="4" fill="#008678" opacity=".8"><title>31M 4.6 · -2.95%</title></circle>
+<circle cx="997.61" cy="278.07" r="4" fill="#008678" opacity=".8"><title>31M 4.7 · -17.97%</title></circle>
+<circle cx="967.69" cy="329.03" r="4" fill="#008678" opacity=".8"><title>31M 5.2 · -71.44%</title></circle>
+<circle cx="1000.25" cy="301.81" r="4" fill="#a45302" opacity=".8"><title>70M 0.0 · -39.57%</title></circle>
+<circle cx="970.33" cy="263.09" r="4" fill="#a45302" opacity=".8"><title>70M 0.1 · -5.83%</title></circle>
+<circle cx="940.41" cy="425.86" r="4" fill="#a45302" opacity=".8"><title>70M 0.2 · -362.78%</title></circle>
+<circle cx="972.97" cy="317.62" r="4" fill="#a45302" opacity=".8"><title>70M 0.3 · -56.85%</title></circle>
+<circle cx="943.05" cy="297.73" r="4" fill="#a45302" opacity=".8"><title>70M 0.4 · -35.55%</title></circle>
+<circle cx="975.61" cy="292.44" r="4" fill="#a45302" opacity=".8"><title>70M 0.5 · -30.56%</title></circle>
+<circle cx="945.69" cy="329.53" r="4" fill="#a45302" opacity=".8"><title>70M 0.6 · -72.14%</title></circle>
+<circle cx="978.25" cy="266.53" r="4" fill="#a45302" opacity=".8"><title>70M 0.7 · -8.56%</title></circle>
+<circle cx="948.33" cy="253.08" r="4" fill="#a45302" opacity=".8"><title>70M 1.0 · 2.07%</title></circle>
+<circle cx="980.89" cy="280.46" r="4" fill="#a45302" opacity=".8"><title>70M 1.1 · -19.98%</title></circle>
+<circle cx="950.97" cy="260.92" r="4" fill="#a45302" opacity=".8"><title>70M 1.2 · -4.10%</title></circle>
+<circle cx="983.53" cy="321.09" r="4" fill="#a45302" opacity=".8"><title>70M 1.3 · -61.07%</title></circle>
+<circle cx="953.61" cy="242.76" r="4" fill="#a45302" opacity=".8"><title>70M 1.5 · 10.27%</title></circle>
+<circle cx="986.17" cy="258.83" r="4" fill="#a45302" opacity=".8"><title>70M 2.1 · -2.46%</title></circle>
+<circle cx="956.25" cy="281.51" r="4" fill="#a45302" opacity=".8"><title>70M 2.4 · -20.87%</title></circle>
+<circle cx="988.81" cy="310.01" r="4" fill="#a45302" opacity=".8"><title>70M 3.0 · -48.16%</title></circle>
+<circle cx="958.89" cy="438.45" r="4" fill="#a45302" opacity=".8"><title>70M 3.3 · -442.97%</title></circle>
+<circle cx="991.45" cy="335.74" r="4" fill="#a45302" opacity=".8"><title>70M 3.4 · -81.08%</title></circle>
+<circle cx="961.53" cy="366.82" r="4" fill="#a45302" opacity=".8"><title>70M 3.7 · -139.48%</title></circle>
+<circle cx="994.09" cy="278.25" r="4" fill="#a3396b" opacity=".8"><title>160M 0.2 · -18.12%</title></circle>
+<circle cx="964.17" cy="280.76" r="4" fill="#a3396b" opacity=".8"><title>160M 4.5 · -20.24%</title></circle>
+<line x1="938.3333333333334" y1="281.27428445195983" x2="1002.3333333333334" y2="281.27428445195983" stroke="#0d1b27" stroke-width="3"/>
 <text x="535" y="596" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">Fitted numeric constants per rule</text>
 <text x="32" y="623" font-size="13" fill="#14293c" text-anchor="start" font-weight="normal">Vertical axis uses asinh(percent / 50). Horizontal jitter separates points. Choices of rule type are counted separately.</text>
 </svg>

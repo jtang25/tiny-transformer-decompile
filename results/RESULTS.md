@@ -7,6 +7,9 @@
 | Size | Dev mean CE | Zero CE | Uniform CE | vs mean % | vs zero % |
 |---|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 6.170 | 7.611 | 6.961 | -58.5 [-63.3, -54.1] | 23.3 [21.5, 25.1] |
+| [31M](31/components.csv) | 5.908 | 7.490 | 6.108 | -14.4 [-18.4, -10.3] | 46.5 [44.3, 48.6] |
+| [70M](70/components.csv) | 5.438 | 8.645 | 5.969 | -46.4 [-54.4, -37.8] | 61.5 [59.7, 63.2] |
+| [160M](160/components.csv) | 5.643 | 7.388 | 6.198 | -32.8 [-41.1, -24.1] | 34.6 [30.4, 38.5] |
 
 Every head together, including those outside the 12-head samples.
 
@@ -19,6 +22,9 @@ Every head together, including those outside the 12-head samples.
 | Size | All-head gap | Test run | All-head share % | Local % | vs zero % | Dev k | Dev k share % |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 1/12 | 0.86 [0.04, 2.82] | 4.3 | 0.2 | 1 | 0.86 [0.45, 1.40] |
+| [31M](31/prefixes.csv) | 1.376 [1.264, 1.521] | 0/12 | 0.00 [0.00, 0.89] | — | — | 3 | -2.49 [-4.18, -0.79] |
+| [70M](70/prefixes.csv) | 1.134 [0.979, 1.335] | 0/12 | 0.00 [0.00, 0.00] | — | — | 0 | 0.00 [0.00, 0.00] |
+| [160M](160/prefixes.csv) | 1.690 [1.508, 1.928] | 0/12 | 0.00 [0.00, 0.17] | — | — | 5 | -0.02 [-0.30, 0.22] |
 
 All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
 
@@ -27,6 +33,9 @@ All-head share = net gain over the same-prefix mean lesion divided by all-head m
 | Size | All-head gap | Test run | All-head share % | Local % | vs zero % | Dev k | Dev k share % |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 11/12 | 35.48 [30.80, 41.56] | 53.3 | 70.0 | 11 | 35.48 [30.80, 41.56] |
+| [31M](31/prefixes.csv) | 1.376 [1.264, 1.521] | 12/12 | 10.06 [7.10, 12.89] | 32.5 | 67.5 | 12 | 10.06 [7.10, 12.89] |
+| [70M](70/prefixes.csv) | 1.134 [0.979, 1.335] | 12/12 | 45.82 [32.63, 59.50] | 70.6 | 81.0 | 12 | 45.82 [32.98, 59.56] |
+| [160M](160/prefixes.csv) | 1.690 [1.508, 1.928] | 10/12 | 0.68 [0.00, 1.61] | 12.2 | 36.0 | 10 | 0.68 [-0.41, 1.88] |
 
 All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
 
@@ -35,6 +44,9 @@ All-head share = net gain over the same-prefix mean lesion divided by all-head m
 | Size | Mean gap | Strict % | vs zero % | Routing % | vs zero % | Routing less strict (pp) | Above uniform % |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 1.0058 [0.9015, 1.1510] | -45.6 [-55.4, -35.8] | 0.2 [-0.8, 1.0] | -89.8 [-109.1, -72.0] | -30.2 [-37.6, -22.6] | -44.2 [-56.9, -32.3] | 3.6 [0.6, 7.0] |
+| [31M](31/components.csv) | 0.4257 [0.3650, 0.4985] | -101.3 [-119.5, -86.2] | 3.0 [1.6, 4.2] | 32.5 [24.7, 39.2] | 67.5 [63.9, 71.1] | 133.9 [118.0, 150.4] | 45.9 [42.4, 49.5] |
+| [70M](70/components.csv) | 0.7359 [0.5747, 0.8833] | -53.1 [-71.9, -41.0] | 0.9 [-0.0, 1.9] | 70.6 [64.5, 76.1] | 81.0 [76.6, 84.7] | 123.7 [110.5, 141.8] | 57.6 [51.0, 63.9] |
+| [160M](160/components.csv) | 0.0967 [0.0576, 0.1395] | -37.7 [-68.3, -20.3] | 4.0 [2.1, 7.3] | -25.5 [-63.6, -0.4] | 12.6 [-4.8, 30.8] | 12.3 [-14.2, 42.7] | 41.3 [34.9, 49.0] |
 
 Common 2,048 targets. The two series have different joint lesions.
 
@@ -45,6 +57,8 @@ Common 2,048 targets. The two series have different joint lesions.
 | Size | Mean gap | Strict % | vs zero % | Routing % | vs zero % | Routing less strict (pp) | Above uniform % |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 1.3399 [1.2420, 1.4424] | -113.3 [-122.2, -106.0] | -4.0 [-5.1, -2.9] | -53.5 [-60.6, -46.6] | 25.2 [21.9, 28.2] | 59.8 [52.2, 67.9] | 4.1 [2.0, 5.9] |
+| [31M](31/components.csv) | 1.3763 [1.2641, 1.5214] | -129.7 [-144.9, -114.5] | -6.1 [-7.1, -5.0] | 28.1 [23.9, 32.7] | 66.8 [65.7, 67.7] | 157.8 [146.4, 169.3] | 36.8 [34.4, 39.0] |
+| [70M](70/components.csv) | 1.1336 [0.9793, 1.3353] | -369.8 [-434.5, -308.4] | -22.3 [-23.4, -21.4] | 10.6 [2.7, 18.5] | 76.7 [74.7, 78.8] | 380.5 [325.4, 439.0] | 38.5 [35.3, 41.5] |
 
 Common 2,048 targets. The two series have different joint lesions.
 
@@ -55,6 +69,9 @@ Common 2,048 targets. The two series have different joint lesions.
 | Size | Strict % | Constants / LOC | vs zero % | Routing % | Constants / LOC | vs zero % | Routing less strict (pp) | Targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | -114.3 [-123.6, -106.9] | 66 / 350 | -3.8 [-4.2, -3.3] | -51.1 [-56.0, -46.8] | 24 / 315 | 26.9 [25.3, 28.6] | 63.2 [58.4, 68.8] | 8192 |
+| [31M](31/components.csv) | -127.0 [-139.0, -114.7] | 136 / 725 | -6.2 [-7.0, -5.4] | 30.1 [26.2, 33.9] | 48 / 630 | 67.3 [66.0, 68.7] | 157.1 [147.1, 167.1] | 4096 |
+| [70M](70/components.csv) | -364.2 [-402.2, -325.7] | 134 / 719 | -22.1 [-22.9, -21.3] | 11.5 [6.1, 16.9] | 48 / 637 | 76.7 [75.6, 77.9] | 375.7 [341.6, 408.7] | 4096 |
+| [160M](160/components.csv) | -37.7 [-68.3, -20.3] | 32 / 168 | 4.0 [2.1, 7.3] | -25.5 [-63.6, -0.4] | 12 / 154 | 12.6 [-4.8, 30.8] | 12.3 [-14.2, 42.7] | 2048 |
 
 All heads through 70M. The 160M and 410M interventions replace 12 preselected heads, keeping the others intact. Complexity sums specialized functions across these heads without deduplication. See [per-rule results](rules.csv) for recovery, counts, discrete choices and intervals. Size links give individual lesions, including MLPs, per-arm CE, KL, agreement and outcome.
 
@@ -63,6 +80,9 @@ All heads through 70M. The 160M and 410M interventions replace 12 preselected he
 | Size | Uniform vs mean % | Uniform vs zero % | Routing vs uniform % | U−R nats | R < U | Lower bound > 0 |
 |---|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | -58.5 [-63.3, -54.1] | 23.3 [21.5, 25.1] | 4.7 [3.7, 5.7] | 0.1006 [0.0786, 0.1254] | 22 | 20 |
+| [31M](31/components.csv) | -14.4 [-18.4, -10.3] | 46.5 [44.3, 48.6] | 38.9 [37.0, 40.7] | 0.6186 [0.5732, 0.6766] | 42 | 35 |
+| [70M](70/components.csv) | -46.4 [-54.4, -37.8] | 61.5 [59.7, 63.2] | 39.5 [37.6, 41.6] | 0.6621 [0.6145, 0.7159] | 39 | 31 |
+| [160M](160/components.csv) | -113.9 [-184.1, -72.4] | -49.0 [-73.6, -28.1] | 41.3 [34.9, 49.0] | 0.0855 [0.0669, 0.1030] | 8 | 4 |
 
 The last two columns count individual sites. A lower loss than uniform is required for a routing pass.
 
@@ -71,6 +91,9 @@ The last two columns count individual sites. A lower loss than uniform is requir
 | Size | Teacher | Dev mean | Zero | Strict | Uniform | Routing | Strict excess over teacher % | Restored share of total benefit % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 4.818 | 6.170 | 7.611 | 7.715 | 6.961 | 6.861 | 60.1 [57.0, 63.3] | -25.7 [-26.8, -24.8] |
+| [31M](31/components.csv) | 4.516 | 5.908 | 7.490 | 7.675 | 6.108 | 5.489 | 70.0 [65.4, 74.9] | -28.0 [-29.6, -26.3] |
+| [70M](70/components.csv) | 4.294 | 5.438 | 8.645 | 9.605 | 5.969 | 5.307 | 123.7 [117.3, 130.4] | -63.8 [-66.9, -60.7] |
+| [160M](160/components.csv) | 3.954 | 4.050 | 4.092 | 4.087 | 4.160 | 4.075 | 3.4 [2.4, 4.4] | -0.5 [-0.7, -0.4] |
 
 Nats per target. Total benefit is log(50304) minus teacher loss. The numerator is joint development mean minus strict loss.
 
@@ -79,6 +102,9 @@ Nats per target. Total benefit is log(50304) minus teacher loss. The numerator i
 | Size | Current residual only % | Add position/history (pp) | Add true IDs (pp) | Full % |
 |---|---:|---:|---:|---:|
 | [14M](14/components.csv) | -118.1 [-128.0, -110.5] | 3.7 [2.9, 4.6] | 0.1 [0.1, 0.1] | -114.3 [-123.6, -106.9] |
+| [31M](31/components.csv) | -123.5 [-135.5, -111.1] | -3.4 [-4.5, -2.3] | -0.1 [-0.2, 0.1] | -127.0 [-139.0, -114.7] |
+| [70M](70/components.csv) | -545.3 [-603.3, -485.2] | 183.6 [162.4, 206.1] | -2.5 [-4.4, -0.7] | -364.2 [-402.2, -325.7] |
+| [160M](160/components.csv) | -36.2 [-65.9, -19.1] | -1.4 [-4.9, 1.4] | -0.1 [-0.8, 0.8] | -37.7 [-68.3, -20.3] |
 
 Signed increments at fixed gains. The current residual already carries upstream context. With the residual set to zero these rules write zero for every ID and position.
 
@@ -87,6 +113,9 @@ Signed increments at fixed gains. The current residual already carries upstream 
 | Size | Gray % | Constants / LOC | vs zero % | Fit mean % | vs zero % | Gray CE | Fit mean CE |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | -80.7 [-87.4, -75.4] | 258 / 446 | 12.5 [11.6, 13.4] | 1.2 [0.5, 1.9] | 52.2 [50.6, 54.0] | 7.261 | 6.153 |
+| [31M](31/components.csv) | -105.7 [-116.3, -95.5] | 520 / 917 | 3.7 [2.2, 5.1] | 1.4 [0.4, 2.1] | 53.8 [51.4, 56.0] | 7.380 | 5.889 |
+| [70M](70/components.csv) | -318.2 [-350.6, -285.4] | 518 / 911 | -10.0 [-10.8, -9.1] | -0.0 [-1.3, 1.1] | 73.7 [71.6, 75.5] | 9.079 | 5.439 |
+| [160M](160/components.csv) | -36.1 [-64.9, -19.3] | 128 / 216 | 5.2 [2.4, 9.5] | -1.0 [-5.1, 2.4] | 29.6 [18.1, 44.5] | 4.085 | 4.051 |
 
 Gray adds four fitted coordinate offsets per head. Mean stores a dense vector per head. Neither enters the strict count.
 
@@ -97,6 +126,15 @@ Gray adds four fitted coordinate offsets per head. Mean stores a dense vector pe
 | [14M](14/components.csv) | strict | -38.8 [-43.1, -35.2] | 0.4 [0.2, 0.6] | -114.3 [-123.6, -106.9] | -3.8 [-4.2, -3.3] |
 | [14M](14/components.csv) | route | 13.9 [7.9, 19.3] | 38.2 [35.0, 41.3] | -51.1 [-56.0, -46.8] | 26.9 [25.3, 28.6] |
 | [14M](14/components.csv) | gray | -30.1 [-33.5, -27.1] | 6.6 [5.9, 7.4] | -80.7 [-87.4, -75.4] | 12.5 [11.6, 13.4] |
+| [31M](31/components.csv) | strict | -66.3 [-74.6, -58.4] | -1.0 [-1.4, -0.6] | -127.0 [-139.0, -114.7] | -6.2 [-7.0, -5.4] |
+| [31M](31/components.csv) | route | 22.9 [14.2, 30.9] | 53.2 [49.3, 56.7] | 30.1 [26.2, 33.9] | 67.3 [66.0, 68.7] |
+| [31M](31/components.csv) | gray | -59.3 [-66.8, -52.0] | 3.2 [2.5, 4.1] | -105.7 [-116.3, -95.5] | 3.7 [2.2, 5.1] |
+| [70M](70/components.csv) | strict | -81.2 [-96.9, -68.5] | 0.1 [-0.5, 0.7] | -364.2 [-402.2, -325.7] | -22.1 [-22.9, -21.3] |
+| [70M](70/components.csv) | route | 36.9 [30.6, 42.8] | 65.2 [62.1, 68.4] | 11.5 [6.1, 16.9] | 76.7 [75.6, 77.9] |
+| [70M](70/components.csv) | gray | -72.0 [-86.0, -60.2] | 5.2 [4.2, 6.1] | -318.2 [-350.6, -285.4] | -10.0 [-10.8, -9.1] |
+| [160M](160/components.csv) | strict | -72.7 [-206.2, -37.2] | 3.4 [1.2, 7.1] | -37.7 [-68.3, -20.3] | 4.0 [2.1, 7.3] |
+| [160M](160/components.csv) | route | -24.4 [-111.8, 13.6] | 30.4 [8.9, 58.2] | -25.5 [-63.6, -0.4] | 12.6 [-4.8, 30.8] |
+| [160M](160/components.csv) | gray | -71.2 [-200.9, -36.8] | 4.2 [0.7, 9.0] | -36.1 [-64.9, -19.3] | 5.2 [2.4, 9.5] |
 
 For the single-site diagnostic, first average the CE of separate interventions over the designated heads, then form the ratio. This describes one uniformly drawn head. Joint replaces the whole set in a single forward pass.
 
@@ -109,6 +147,20 @@ For the single-site diagnostic, first average the CE of separate interventions o
 | [14M](14/components.csv) | recent | 2 | 0 (0) | 2 (2) | 0 (0) |
 | [14M](14/components.csv) | self | 1 | 0 (0) | 1 (1) | 0 (0) |
 | [14M](14/components.csv) | uniform | 9 | 1 (1) | 0 (0) | 1 (1) |
+| [31M](31/components.csv) | long_tail | 19 | 3 (0) | 9 (6) | 1 (0) |
+| [31M](31/components.csv) | newline | 3 | 1 (0) | 1 (1) | 0 (0) |
+| [31M](31/components.csv) | previous | 1 | 0 (0) | 1 (1) | 0 (0) |
+| [31M](31/components.csv) | recent | 6 | 0 (0) | 6 (6) | 0 (0) |
+| [31M](31/components.csv) | self | 1 | 0 (0) | 1 (1) | 1 (0) |
+| [31M](31/components.csv) | uniform | 18 | 3 (0) | 9 (5) | 4 (0) |
+| [70M](70/components.csv) | long_tail | 21 | 2 (0) | 13 (9) | 2 (0) |
+| [70M](70/components.csv) | newline | 9 | 0 (0) | 0 (0) | 0 (0) |
+| [70M](70/components.csv) | previous | 1 | 0 (0) | 1 (1) | 0 (0) |
+| [70M](70/components.csv) | recent | 2 | 0 (0) | 1 (0) | 0 (0) |
+| [70M](70/components.csv) | uniform | 15 | 1 (0) | 3 (2) | 0 (0) |
+| [160M](160/components.csv) | long_tail | 6 | 1 (0) | 3 (1) | 1 (0) |
+| [160M](160/components.csv) | newline | 4 | 0 (0) | 1 (0) | 0 (0) |
+| [160M](160/components.csv) | uniform | 2 | 0 (0) | 0 (0) | 0 (0) |
 
 Individual wins in CE. Parentheses give counts where the paired gain interval excludes zero. These are descriptive, without multiplicity correction. The ≥50% pass criterion below is stricter.
 
@@ -117,6 +169,9 @@ Individual wins in CE. Parentheses give counts where the paired gain interval ex
 | Size | Tested / total | Strong | Strict passes | Routing passes | Strict lower >50% | Routing lower >50% |
 |---|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 24/24 | 19 | 0/24 (0.0%) | 9/24 (37.5%) | 0 | 6 |
+| [31M](31/components.csv) | 48/48 | 30 | 0/48 (0.0%) | 14/48 (29.2%) | 0 | 8 |
+| [70M](70/components.csv) | 48/48 | 20 | 0/48 (0.0%) | 6/48 (12.5%) | 0 | 5 |
+| [160M](160/components.csv) | 12/144 | 3 | 0/12 (0.0%) | 0/12 (0.0%) | 0 | 0 |
 
 Pass = individual development-mean gap ≥0.01 nat and ≥50% recovered, plus R < U for routing. The final columns require a pass and a recovery interval lying above 50%. No multiplicity correction.
 
@@ -125,6 +180,9 @@ Pass = individual development-mean gap ≥0.01 nat and ≥50% recovered, plus R 
 | Size | All heads | All MLPs | Both | Interaction | Head share % | MLP share % |
 |---|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 6.170 | 10.271 | 8.145 | -3.478 | -11.6 [-13.7, -9.6] | 111.6 [109.6, 113.7] |
+| [31M](31/components.csv) | 5.908 | 8.450 | 7.537 | -2.305 | 7.9 [6.5, 9.5] | 92.1 [90.5, 93.5] |
+| [70M](70/components.csv) | 5.438 | 7.788 | 7.315 | -1.617 | 11.1 [9.7, 12.5] | 88.9 [87.5, 90.3] |
+| [160M](160/components.csv) | 5.643 | 8.302 | 7.999 | -1.993 | 17.1 [15.8, 18.4] | 82.9 [81.6, 84.2] |
 
 Full census. Nats, then two-group Shapley shares of the combined loss increase, splitting the interaction evenly. Negative shares are possible. The shared output biases remain.
 
@@ -133,6 +191,9 @@ Full census. Nats, then two-group Shapley shares of the combined loss increase, 
 | Size | All heads | All MLPs | Both | Interaction | Head share % | MLP share % |
 |---|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 7.611 | 11.429 | 11.857 | -2.365 | 22.9 [22.0, 23.7] | 77.1 [76.3, 78.0] |
+| [31M](31/components.csv) | 7.490 | 10.946 | 11.662 | -2.258 | 25.8 [24.9, 26.8] | 74.2 [73.2, 75.1] |
+| [70M](70/components.csv) | 8.645 | 16.359 | 18.255 | -2.455 | 22.4 [20.8, 23.8] | 77.6 [76.2, 79.2] |
+| [160M](160/components.csv) | 7.388 | 22.421 | 28.851 | 2.996 | 19.8 [18.2, 21.3] | 80.2 [78.7, 81.8] |
 
 Full census. Nats, then two-group Shapley shares of the combined loss increase, splitting the interaction evenly. Negative shares are possible. The shared output biases remain.
 
@@ -141,24 +202,27 @@ Full census. Nats, then two-group Shapley shares of the combined loss increase, 
 | Size | Site | Repeated pairs | Block continuation | Block match | Continuation on repeats | Difference on repeats |
 |---|---:|---:|---:|---:|---:|---:|
 | [14M](14/components.csv) | 3.3 | 966 | 0.1187 [0.1012, 0.1366] | 0.0076 [0.0035, 0.0119] | 0.5200 [0.4398, 0.5966] | 0.4371 [0.3628, 0.5092] |
+| [31M](31/components.csv) | 4.7 | 445 | 0.0249 [0.0184, 0.0314] | 0.0011 [-0.0013, 0.0035] | 0.1569 [0.1279, 0.1901] | 0.1076 [0.0803, 0.1384] |
+| [70M](70/components.csv) | 3.6 | 445 | 0.0004 [-0.0028, 0.0037] | -0.0006 [-0.0022, 0.0011] | 0.0544 [0.0408, 0.0673] | 0.0380 [0.0233, 0.0530] |
+| [160M](160/components.csv) | 10.10 | 198 | -0.0010 [-0.0023, 0.0001] | 0.0000 [-0.0003, 0.0004] | -0.0018 [-0.0095, 0.0048] | -0.0020 [-0.0095, 0.0046] |
 
 CE increases in nats. Select by excess induction attention on fit. Compare blocking the earlier continuation with blocking the matching token itself. Difference = continuation minus match. Repeats are defined using labels only at evaluation.
 
 ## Dominant routing term on fit traces
 
-| Kernel | [14M](14/components.csv) |
-|---|---:|
-| self | 1 (0) |
-| previous | 1 (0) |
-| two_back | 0 (0) |
-| first | 0 (0) |
-| uniform | 9 (0) |
-| recent | 2 (0) |
-| long_tail | 11 (0) |
-| duplicate | 0 (0) |
-| induction | 0 (0) |
-| newline | 0 (0) |
-| after_newline | 0 (0) |
+| Kernel | [14M](14/components.csv) | [31M](31/components.csv) | [70M](70/components.csv) | [160M](160/components.csv) |
+|---|---:|---:|---:|---:|
+| self | 1 (0) | 1 (0) | 0 (0) | 4 (0) |
+| previous | 1 (0) | 1 (0) | 1 (0) | 2 (0) |
+| two_back | 0 (0) | 0 (0) | 0 (0) | 0 (0) |
+| first | 0 (0) | 0 (0) | 0 (0) | 2 (0) |
+| uniform | 9 (0) | 18 (0) | 15 (0) | 42 (0) |
+| recent | 2 (0) | 6 (0) | 2 (0) | 2 (0) |
+| long_tail | 11 (0) | 19 (0) | 21 (0) | 35 (0) |
+| duplicate | 0 (0) | 0 (0) | 0 (0) | 0 (0) |
+| induction | 0 (0) | 0 (0) | 0 (0) | 0 (0) |
+| newline | 0 (0) | 3 (0) | 9 (0) | 57 (0) |
+| after_newline | 0 (0) | 0 (0) | 0 (0) | 0 (0) |
 
 All heads, including those outside the replacement samples. Parentheses count unmixed rules. Trace matches alone do not establish a causal role.
 

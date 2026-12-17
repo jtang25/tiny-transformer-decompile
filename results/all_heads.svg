@@ -2,35 +2,71 @@
 <rect width="100%" height="100%" fill="#fafbf9"/>
 <text x="32" y="38" font-size="24" fill="#14293c" text-anchor="start" font-weight="bold">Fraction of development-mean ablation loss recovered</text>
 <text x="32" y="65" font-size="15" fill="#14293c" text-anchor="start" font-weight="normal">All heads together. Common 2,048 targets. Paired 95% window intervals.</text>
-<text x="82" y="429.08600511349454" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100%</text>
-<line x1="95" y1="424.08600511349454" x2="957" y2="424.08600511349454" stroke="#d7dfe2" stroke-width="1"/>
-<text x="82" y="373.0949843885802" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50%</text>
-<line x1="95" y1="368.0949843885802" x2="957" y2="368.0949843885802" stroke="#d7dfe2" stroke-width="1"/>
-<text x="82" y="285.32626341273374" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0%</text>
-<line x1="95" y1="280.32626341273374" x2="957" y2="280.32626341273374" stroke="#748799" stroke-width="1"/>
-<text x="82" y="197.5575424368872" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50%</text>
-<line x1="95" y1="192.5575424368872" x2="957" y2="192.5575424368872" stroke="#d7dfe2" stroke-width="1"/>
-<text x="82" y="141.56652171197288" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100%</text>
-<line x1="95" y1="136.56652171197288" x2="957" y2="136.56652171197288" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="394.96119354375423" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-200%</text>
+<line x1="95" y1="389.96119354375423" x2="957" y2="389.96119354375423" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="347.9028678971779" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100%</text>
+<line x1="95" y1="342.9028678971779" x2="957" y2="342.9028678971779" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="307.2638956983328" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50%</text>
+<line x1="95" y1="302.2638956983328" x2="957" y2="302.2638956983328" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="243.56027741300858" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0%</text>
+<line x1="95" y1="238.56027741300858" x2="957" y2="238.56027741300858" stroke="#748799" stroke-width="1"/>
+<text x="82" y="179.85665912768434" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50%</text>
+<line x1="95" y1="174.85665912768434" x2="957" y2="174.85665912768434" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="139.21768692883927" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100%</text>
+<line x1="95" y1="134.21768692883927" x2="957" y2="134.21768692883927" stroke="#d7dfe2" stroke-width="1"/>
 <circle cx="42.00" cy="97.00" r="6" fill="#174884" opacity=".8"><title>Full write</title></circle>
 <text x="56" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Full write</text>
-<line x1="142.0" y1="442.2944835472292" x2="142.0" y2="429.2795499872619" stroke="#174884" stroke-width="2"/>
-<line x1="137.0" y1="442.2944835472292" x2="147.0" y2="442.2944835472292" stroke="#174884" stroke-width="2"/>
-<line x1="137.0" y1="429.2795499872619" x2="147.0" y2="429.2795499872619" stroke="#174884" stroke-width="2"/>
-<circle cx="142.00" cy="435.36" r="5" fill="#174884" opacity=".8"><title>Full write -113.3%</title></circle>
+<line x1="142.0" y1="356.118805725626" x2="142.0" y2="346.67240670904255" stroke="#174884" stroke-width="2"/>
+<line x1="137.0" y1="356.118805725626" x2="147.0" y2="356.118805725626" stroke="#174884" stroke-width="2"/>
+<line x1="137.0" y1="346.67240670904255" x2="147.0" y2="346.67240670904255" stroke="#174884" stroke-width="2"/>
+<circle cx="142.00" cy="351.09" r="5" fill="#174884" opacity=".8"><title>Full write -113.3%</title></circle>
+<line x1="142.0" y1="351.08922070899314" x2="510.0" y2="360.1261982563519" stroke="#174884" stroke-width="2"/>
+<line x1="510.0" y1="367.6196276617068" x2="510.0" y2="351.7584934031678" stroke="#174884" stroke-width="2"/>
+<line x1="505.0" y1="367.6196276617068" x2="515.0" y2="367.6196276617068" stroke="#174884" stroke-width="2"/>
+<line x1="505.0" y1="351.7584934031678" x2="515.0" y2="351.7584934031678" stroke="#174884" stroke-width="2"/>
+<circle cx="510.00" cy="360.13" r="5" fill="#174884" opacity=".8"><title>Full write -129.7%</title></circle>
+<line x1="510.0" y1="360.1261982563519" x2="878.0" y2="433.6199867542705" stroke="#174884" stroke-width="2"/>
+<line x1="878.0" y1="445.17842341570764" x2="878.0" y2="420.63499362901155" stroke="#174884" stroke-width="2"/>
+<line x1="873.0" y1="445.17842341570764" x2="883.0" y2="445.17842341570764" stroke="#174884" stroke-width="2"/>
+<line x1="873.0" y1="420.63499362901155" x2="883.0" y2="420.63499362901155" stroke="#174884" stroke-width="2"/>
+<circle cx="878.00" cy="433.62" r="5" fill="#174884" opacity=".8"><title>Full write -369.8%</title></circle>
 <circle cx="252.00" cy="97.00" r="6" fill="#008678" opacity=".8"><title>Routing only</title></circle>
 <text x="266" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Routing only</text>
 <text x="159.0" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">14M</text>
 <text x="159.0" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">24 heads</text>
-<line x1="159.0" y1="382.28217936100054" x2="159.0" y2="363.1965514403741" stroke="#008678" stroke-width="2"/>
-<line x1="154.0" y1="382.28217936100054" x2="164.0" y2="382.28217936100054" stroke="#008678" stroke-width="2"/>
-<line x1="154.0" y1="363.1965514403741" x2="164.0" y2="363.1965514403741" stroke="#008678" stroke-width="2"/>
-<circle cx="159.00" cy="372.95" r="5" fill="#008678" opacity=".8"><title>Routing only -53.5%</title></circle>
+<line x1="159.0" y1="312.5611364808577" x2="159.0" y2="298.70855275543346" stroke="#008678" stroke-width="2"/>
+<line x1="154.0" y1="312.5611364808577" x2="164.0" y2="312.5611364808577" stroke="#008678" stroke-width="2"/>
+<line x1="154.0" y1="298.70855275543346" x2="164.0" y2="298.70855275543346" stroke="#008678" stroke-width="2"/>
+<circle cx="159.00" cy="305.79" r="5" fill="#008678" opacity=".8"><title>Routing only -53.5%</title></circle>
+<text x="527.0" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">31M</text>
+<text x="527.0" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">48 heads</text>
+<line x1="159.0" y1="305.7857826256695" x2="527.0" y2="199.8795954321151" stroke="#008678" stroke-width="2"/>
+<line x1="527.0" y1="205.26032352759913" x2="527.0" y2="194.0912011076785" stroke="#008678" stroke-width="2"/>
+<line x1="522.0" y1="205.26032352759913" x2="532.0" y2="205.26032352759913" stroke="#008678" stroke-width="2"/>
+<line x1="522.0" y1="194.0912011076785" x2="532.0" y2="194.0912011076785" stroke="#008678" stroke-width="2"/>
+<circle cx="527.00" cy="199.88" r="5" fill="#008678" opacity=".8"><title>Routing only 28.1%</title></circle>
+<text x="895.0" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">70M</text>
+<text x="895.0" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">48 heads</text>
+<line x1="527.0" y1="199.8795954321151" x2="895.0" y2="223.2906085578872" stroke="#008678" stroke-width="2"/>
+<line x1="895.0" y1="234.71925429302087" x2="895.0" y2="212.3790073425141" stroke="#008678" stroke-width="2"/>
+<line x1="890.0" y1="234.71925429302087" x2="900.0" y2="234.71925429302087" stroke="#008678" stroke-width="2"/>
+<line x1="890.0" y1="212.3790073425141" x2="900.0" y2="212.3790073425141" stroke="#008678" stroke-width="2"/>
+<circle cx="895.00" cy="223.29" r="5" fill="#008678" opacity=".8"><title>Routing only 10.6%</title></circle>
 <circle cx="462.00" cy="97.00" r="6" fill="#a45302" opacity=".8"><title>Uniform routing</title></circle>
 <text x="476" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Uniform routing</text>
-<line x1="176.0" y1="389.0213193853586" x2="176.0" y2="373.16440556180936" stroke="#a45302" stroke-width="2"/>
-<line x1="171.0" y1="389.0213193853586" x2="181.0" y2="389.0213193853586" stroke="#a45302" stroke-width="2"/>
-<line x1="171.0" y1="373.16440556180936" x2="181.0" y2="373.16440556180936" stroke="#a45302" stroke-width="2"/>
-<circle cx="176.00" cy="381.48" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -60.0%</title></circle>
+<line x1="176.0" y1="317.4524872822576" x2="176.0" y2="305.9433440001464" stroke="#a45302" stroke-width="2"/>
+<line x1="171.0" y1="317.4524872822576" x2="181.0" y2="317.4524872822576" stroke="#a45302" stroke-width="2"/>
+<line x1="171.0" y1="305.9433440001464" x2="181.0" y2="305.9433440001464" stroke="#a45302" stroke-width="2"/>
+<circle cx="176.00" cy="311.98" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -60.0%</title></circle>
+<line x1="176.0" y1="311.98023374660545" x2="544.0" y2="258.2150613549636" stroke="#a45302" stroke-width="2"/>
+<line x1="544.0" y1="265.1622028368027" x2="544.0" y2="250.68382112076767" stroke="#a45302" stroke-width="2"/>
+<line x1="539.0" y1="265.1622028368027" x2="549.0" y2="265.1622028368027" stroke="#a45302" stroke-width="2"/>
+<line x1="539.0" y1="250.68382112076767" x2="549.0" y2="250.68382112076767" stroke="#a45302" stroke-width="2"/>
+<circle cx="544.00" cy="258.22" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -13.8%</title></circle>
+<line x1="544.0" y1="258.2150613549636" x2="912.0" y2="297.21866885180737" stroke="#a45302" stroke-width="2"/>
+<line x1="912.0" y1="309.45955508325994" x2="912.0" y2="282.8154899423656" stroke="#a45302" stroke-width="2"/>
+<line x1="907.0" y1="309.45955508325994" x2="917.0" y2="309.45955508325994" stroke="#a45302" stroke-width="2"/>
+<line x1="907.0" y1="282.8154899423656" x2="917.0" y2="282.8154899423656" stroke="#a45302" stroke-width="2"/>
+<circle cx="912.00" cy="297.22" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -45.2%</title></circle>
 <text x="32" y="531" font-size="13" fill="#14293c" text-anchor="start" font-weight="normal">Vertical axis uses asinh(percent / 50). Missing interval means an unstable denominator. No head-sampling uncertainty included.</text>
 </svg>

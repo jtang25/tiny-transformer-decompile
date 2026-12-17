@@ -2,35 +2,86 @@
 <rect width="100%" height="100%" fill="#fafbf9"/>
 <text x="32" y="38" font-size="24" fill="#14293c" text-anchor="start" font-weight="bold">Fraction of development-mean ablation loss recovered</text>
 <text x="32" y="65" font-size="15" fill="#14293c" text-anchor="start" font-weight="normal">Matched samples of 12 heads. Common 2,048 targets. Paired 95% window intervals.</text>
-<text x="82" y="433.1554602128257" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100%</text>
-<line x1="95" y1="428.1554602128257" x2="957" y2="428.1554602128257" stroke="#d7dfe2" stroke-width="1"/>
-<text x="82" y="376.3948896244573" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50%</text>
-<line x1="95" y1="371.3948896244573" x2="957" y2="371.3948896244573" stroke="#d7dfe2" stroke-width="1"/>
-<text x="82" y="287.41986080910306" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0%</text>
-<line x1="95" y1="282.41986080910306" x2="957" y2="282.41986080910306" stroke="#748799" stroke-width="1"/>
-<text x="82" y="198.44483199374883" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50%</text>
-<line x1="95" y1="193.44483199374883" x2="957" y2="193.44483199374883" stroke="#d7dfe2" stroke-width="1"/>
-<text x="82" y="141.68426140538037" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100%</text>
-<line x1="95" y1="136.68426140538037" x2="957" y2="136.68426140538037" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="397.82910850848987" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100%</text>
+<line x1="95" y1="392.82910850848987" x2="957" y2="392.82910850848987" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="347.74888908921804" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50%</text>
+<line x1="95" y1="342.74888908921804" x2="957" y2="342.74888908921804" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="269.2456443240555" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0%</text>
+<line x1="95" y1="264.2456443240555" x2="957" y2="264.2456443240555" stroke="#748799" stroke-width="1"/>
+<text x="82" y="190.742399558893" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50%</text>
+<line x1="95" y1="185.742399558893" x2="957" y2="185.742399558893" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="140.6621801396211" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100%</text>
+<line x1="95" y1="135.6621801396211" x2="957" y2="135.6621801396211" stroke="#d7dfe2" stroke-width="1"/>
 <circle cx="42.00" cy="97.00" r="6" fill="#174884" opacity=".8"><title>Full write</title></circle>
 <text x="56" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Full write</text>
-<line x1="142.0" y1="378.9212964065181" x2="142.0" y2="349.7034477697383" stroke="#174884" stroke-width="2"/>
-<line x1="137.0" y1="378.9212964065181" x2="147.0" y2="378.9212964065181" stroke="#174884" stroke-width="2"/>
-<line x1="137.0" y1="349.7034477697383" x2="147.0" y2="349.7034477697383" stroke="#174884" stroke-width="2"/>
-<circle cx="142.00" cy="364.96" r="5" fill="#174884" opacity=".8"><title>Full write -45.6%</title></circle>
+<line x1="142.0" y1="349.3894865881012" x2="142.0" y2="323.610389311217" stroke="#174884" stroke-width="2"/>
+<line x1="137.0" y1="349.3894865881012" x2="147.0" y2="349.3894865881012" stroke="#174884" stroke-width="2"/>
+<line x1="137.0" y1="323.610389311217" x2="147.0" y2="323.610389311217" stroke="#174884" stroke-width="2"/>
+<circle cx="142.00" cy="337.07" r="5" fill="#174884" opacity=".8"><title>Full write -45.6%</title></circle>
+<line x1="142.0" y1="337.07314526317316" x2="387.33333333333337" y2="393.8864548098519" stroke="#174884" stroke-width="2"/>
+<line x1="387.33333333333337" y1="407.23472549851846" x2="387.33333333333337" y2="381.1638828105047" stroke="#174884" stroke-width="2"/>
+<line x1="382.33333333333337" y1="407.23472549851846" x2="392.33333333333337" y2="407.23472549851846" stroke="#174884" stroke-width="2"/>
+<line x1="382.33333333333337" y1="381.1638828105047" x2="392.33333333333337" y2="381.1638828105047" stroke="#174884" stroke-width="2"/>
+<circle cx="387.33" cy="393.89" r="5" fill="#174884" opacity=".8"><title>Full write -101.3%</title></circle>
+<line x1="387.33333333333337" y1="393.8864548098519" x2="632.6666666666667" y2="346.56815726990516" stroke="#174884" stroke-width="2"/>
+<line x1="632.6666666666667" y1="367.5090866206579" x2="632.6666666666667" y2="330.83267863517915" stroke="#174884" stroke-width="2"/>
+<line x1="627.6666666666667" y1="367.5090866206579" x2="637.6666666666667" y2="367.5090866206579" stroke="#174884" stroke-width="2"/>
+<line x1="627.6666666666667" y1="330.83267863517915" x2="637.6666666666667" y2="330.83267863517915" stroke="#174884" stroke-width="2"/>
+<circle cx="632.67" cy="346.57" r="5" fill="#174884" opacity=".8"><title>Full write -53.1%</title></circle>
+<line x1="632.6666666666667" y1="346.56815726990516" x2="878.0" y2="326.33252676008806" stroke="#174884" stroke-width="2"/>
+<line x1="878.0" y1="363.82152173298266" x2="878.0" y2="299.40271326593313" stroke="#174884" stroke-width="2"/>
+<line x1="873.0" y1="363.82152173298266" x2="883.0" y2="363.82152173298266" stroke="#174884" stroke-width="2"/>
+<line x1="873.0" y1="299.40271326593313" x2="883.0" y2="299.40271326593313" stroke="#174884" stroke-width="2"/>
+<circle cx="878.00" cy="326.33" r="5" fill="#174884" opacity=".8"><title>Full write -37.7%</title></circle>
 <circle cx="252.00" cy="97.00" r="6" fill="#008678" opacity=".8"><title>Routing only</title></circle>
 <text x="266" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Routing only</text>
 <text x="159.0" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">14M</text>
 <text x="159.0" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">12 heads</text>
-<line x1="159.0" y1="436.0922079291734" x2="159.0" y2="399.586624440377" stroke="#008678" stroke-width="2"/>
-<line x1="154.0" y1="436.0922079291734" x2="164.0" y2="436.0922079291734" stroke="#008678" stroke-width="2"/>
-<line x1="154.0" y1="399.586624440377" x2="164.0" y2="399.586624440377" stroke="#008678" stroke-width="2"/>
-<circle cx="159.00" cy="418.54" r="5" fill="#008678" opacity=".8"><title>Routing only -89.8%</title></circle>
+<line x1="159.0" y1="399.83175247400965" x2="159.0" y2="367.622639489474" stroke="#008678" stroke-width="2"/>
+<line x1="154.0" y1="399.83175247400965" x2="164.0" y2="399.83175247400965" stroke="#008678" stroke-width="2"/>
+<line x1="154.0" y1="367.622639489474" x2="164.0" y2="367.622639489474" stroke="#008678" stroke-width="2"/>
+<circle cx="159.00" cy="384.35" r="5" fill="#008678" opacity=".8"><title>Routing only -89.8%</title></circle>
+<text x="404.33333333333337" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">31M</text>
+<text x="404.33333333333337" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">12 heads</text>
+<line x1="159.0" y1="384.3495797248182" x2="404.33333333333337" y2="209.76766063642563" stroke="#008678" stroke-width="2"/>
+<line x1="404.33333333333337" y1="221.92703828177997" x2="404.33333333333337" y2="200.1003962581525" stroke="#008678" stroke-width="2"/>
+<line x1="399.33333333333337" y1="221.92703828177997" x2="409.33333333333337" y2="221.92703828177997" stroke="#008678" stroke-width="2"/>
+<line x1="399.33333333333337" y1="200.1003962581525" x2="409.33333333333337" y2="200.1003962581525" stroke="#008678" stroke-width="2"/>
+<circle cx="404.33" cy="209.77" r="5" fill="#008678" opacity=".8"><title>Routing only 32.5%</title></circle>
+<text x="649.6666666666667" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">70M</text>
+<text x="649.6666666666667" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">12 heads</text>
+<line x1="404.33333333333337" y1="209.76766063642563" x2="649.6666666666667" y2="162.28341751160582" stroke="#008678" stroke-width="2"/>
+<line x1="649.6666666666667" y1="168.7464127451953" x2="649.6666666666667" y2="156.70487303216203" stroke="#008678" stroke-width="2"/>
+<line x1="644.6666666666667" y1="168.7464127451953" x2="654.6666666666667" y2="168.7464127451953" stroke="#008678" stroke-width="2"/>
+<line x1="644.6666666666667" y1="156.70487303216203" x2="654.6666666666667" y2="156.70487303216203" stroke="#008678" stroke-width="2"/>
+<circle cx="649.67" cy="162.28" r="5" fill="#008678" opacity=".8"><title>Routing only 70.6%</title></circle>
+<text x="895.0" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">160M</text>
+<text x="895.0" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">12 heads</text>
+<line x1="649.6666666666667" y1="162.28341751160582" x2="895.0" y2="307.8713643122121" stroke="#008678" stroke-width="2"/>
+<line x1="895.0" y1="358.7486879916251" x2="895.0" y2="264.93236209955853" stroke="#008678" stroke-width="2"/>
+<line x1="890.0" y1="358.7486879916251" x2="900.0" y2="358.7486879916251" stroke="#008678" stroke-width="2"/>
+<line x1="890.0" y1="264.93236209955853" x2="900.0" y2="264.93236209955853" stroke="#008678" stroke-width="2"/>
+<circle cx="895.00" cy="307.87" r="5" fill="#008678" opacity=".8"><title>Routing only -25.5%</title></circle>
 <circle cx="462.00" cy="97.00" r="6" fill="#a45302" opacity=".8"><title>Uniform routing</title></circle>
 <text x="476" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Uniform routing</text>
-<line x1="176.0" y1="442.0872747977275" x2="176.0" y2="406.6525264166482" stroke="#a45302" stroke-width="2"/>
-<line x1="171.0" y1="442.0872747977275" x2="181.0" y2="442.0872747977275" stroke="#a45302" stroke-width="2"/>
-<line x1="171.0" y1="406.6525264166482" x2="181.0" y2="406.6525264166482" stroke="#a45302" stroke-width="2"/>
-<circle cx="176.00" cy="425.23" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -96.8%</title></circle>
+<line x1="176.0" y1="405.12123883924926" x2="176.0" y2="373.8569306126721" stroke="#a45302" stroke-width="2"/>
+<line x1="171.0" y1="405.12123883924926" x2="181.0" y2="405.12123883924926" stroke="#a45302" stroke-width="2"/>
+<line x1="171.0" y1="373.8569306126721" x2="181.0" y2="373.8569306126721" stroke="#a45302" stroke-width="2"/>
+<circle cx="176.00" cy="390.25" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -96.8%</title></circle>
+<line x1="176.0" y1="390.2494929422231" x2="421.33333333333337" y2="306.567251123243" stroke="#a45302" stroke-width="2"/>
+<line x1="421.33333333333337" y1="324.34989945160964" x2="421.33333333333337" y2="292.5111255798863" stroke="#a45302" stroke-width="2"/>
+<line x1="416.33333333333337" y1="324.34989945160964" x2="426.33333333333337" y2="324.34989945160964" stroke="#a45302" stroke-width="2"/>
+<line x1="416.33333333333337" y1="292.5111255798863" x2="426.33333333333337" y2="292.5111255798863" stroke="#a45302" stroke-width="2"/>
+<circle cx="421.33" cy="306.57" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -24.7%</title></circle>
+<line x1="421.33333333333337" y1="306.567251123243" x2="666.6666666666667" y2="212.58953570946485" stroke="#a45302" stroke-width="2"/>
+<line x1="666.6666666666667" y1="239.08302639091508" x2="666.6666666666667" y2="196.6351100549999" stroke="#a45302" stroke-width="2"/>
+<line x1="661.6666666666667" y1="239.08302639091508" x2="671.6666666666667" y2="239.08302639091508" stroke="#a45302" stroke-width="2"/>
+<line x1="661.6666666666667" y1="196.6351100549999" x2="671.6666666666667" y2="196.6351100549999" stroke="#a45302" stroke-width="2"/>
+<circle cx="666.67" cy="212.59" r="5" fill="#a45302" opacity=".8"><title>Uniform routing 30.7%</title></circle>
+<line x1="666.6666666666667" y1="212.58953570946485" x2="912.0" y2="403.3133439570827" stroke="#a45302" stroke-width="2"/>
+<line x1="912.0" y1="443.6949347876004" x2="912.0" y2="368.06852827889014" stroke="#a45302" stroke-width="2"/>
+<line x1="907.0" y1="443.6949347876004" x2="917.0" y2="443.6949347876004" stroke="#a45302" stroke-width="2"/>
+<line x1="907.0" y1="368.06852827889014" x2="917.0" y2="368.06852827889014" stroke="#a45302" stroke-width="2"/>
+<circle cx="912.00" cy="403.31" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -113.9%</title></circle>
 <text x="32" y="531" font-size="13" fill="#14293c" text-anchor="start" font-weight="normal">Vertical axis uses asinh(percent / 50). Missing interval means an unstable denominator. No head-sampling uncertainty included.</text>
 </svg>

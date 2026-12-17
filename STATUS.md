@@ -352,3 +352,12 @@ strict uninterrupted wins 0/12, all-head contribution 0.00%.
 route uninterrupted wins 10/12, all-head contribution 0.68%.
 
 Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
+
+## Conditional forecast frozen
+
+14M through 160M complete. See results/RESULTS.md. Before any 410M
+inference PREDICTION.md forecasts 0 and 10 cumulative wins, restoring
+0.00% and 0.68% of all-head loss, and −49.3% and +3.5% joint recovery
+against mean for strict and routing. Next `python neox.py 410` for resource
+and exact-logit checks before committing to the final run. Then baseline,
+census, fit, test, supplement, order and prefix, with Git freezes as above.
