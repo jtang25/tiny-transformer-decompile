@@ -3,7 +3,7 @@ import argparse
 import csv
 from pathlib import Path
 
-from figures import complexity, curve
+from figures import complexity, curve, composition_curve
 from report import ROOT, TEST_ROWS, fmt, read
 
 MODES = ('strict', 'route', 'gray')
@@ -49,8 +49,8 @@ def build(folder, sizes):
         curve(folder, summaries, 'matched')
         curve(folder, [s for s in summaries if s['size'] < 160], 'common')
     lines = ['# Pythia results', '',
-             '**Fraction of joint development-mean ablation loss recovered** in percent. Brackets give paired 95% window bootstrap intervals. '
-             'The denominator is the loss increase when all designated heads write their fixed development means. '
+             '**Fraction of all-head development-mean ablation loss recovered** in percent for cumulative composition. Brackets give paired 95% window bootstrap intervals. '
+             'Other joint and local results use the corresponding designated or individual mean lesion. '
              'Values outside 0–100 are retained. A dash indicates an unstable or nonpositive denominator.',
              '']
 
@@ -76,6 +76,21 @@ def build(folder, sizes):
           [[size(s),val(s['whole']['dev_mean']),val(s['groups']['H']),val(s['whole']['uniform']),
             fmt(s['whole']['uniform_vs_mean']),fmt(s['whole']['uniform_vs_zero'])] for s in summaries],
           'Every head together, including those outside the 12-head samples.')
+    if all('composition' in s for s in summaries):
+        composition_curve(folder, summaries)
+        lines.extend(['## Main composition curve', '', '![Cumulative recovery](composition.svg)', ''])
+        for mode, label in [('strict','Full writes'), ('route','Routing only')]:
+            rows = []
+            for s in summaries:
+                c = s['composition'][mode]
+                rows.append([f"[{s['size']}M]({s['size']}/prefixes.csv)", fmt(c['all_head_gap'],1,3),
+                             str(c['count'])+'/12', fmt(c['fraction'],100,2), pct(c['same_site']) if c['count'] else '—',
+                             pct(c['vs_zero']) if c['count'] else '—', c['dev_count'],fmt(c['dev_fraction'],100,2)])
+            table(label, ['Size','All-head gap','Test run','All-head share %','Local %','vs zero %','Dev k','Dev k share %'],
+                  rows, 'All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. '
+                  'Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. '
+                  'Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. '
+                  'Ordering is by single development gain. Routing also has to beat uniform.')
     if complete:
         for section, title, filename in [('matched','Matched 12-head samples','curve'),
                                          ('common','All heads through 70M','all_heads')]:

@@ -1,6 +1,6 @@
 # Pythia results
 
-**Fraction of joint development-mean ablation loss recovered** in percent. Brackets give paired 95% window bootstrap intervals. The denominator is the loss increase when all designated heads write their fixed development means. Values outside 0–100 are retained. A dash indicates an unstable or nonpositive denominator.
+**Fraction of all-head development-mean ablation loss recovered** in percent for cumulative composition. Brackets give paired 95% window bootstrap intervals. Other joint and local results use the corresponding designated or individual mean lesion. Values outside 0–100 are retained. A dash indicates an unstable or nonpositive denominator.
 
 ## Uniform routing across every head
 
@@ -9,6 +9,46 @@
 | [14M](14/components.csv) | 6.170 | 7.611 | 6.961 | -58.5 [-63.3, -54.1] | 23.3 [21.5, 25.1] |
 
 Every head together, including those outside the 12-head samples.
+
+## Main composition curve
+
+![Cumulative recovery](composition.svg)
+
+## Full writes
+
+| Size | All-head gap | Test run | All-head share % | Local % | vs zero % | Dev k | Dev k share % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 1/12 | 0.86 [0.04, 2.82] | 4.3 | 0.2 | 1 | 0.86 [0.45, 1.40] |
+
+All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
+
+## Routing only
+
+| Size | All-head gap | Test run | All-head share % | Local % | vs zero % | Dev k | Dev k share % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 11/12 | 35.48 [30.80, 41.56] | 53.3 | 70.0 | 11 | 35.48 [30.80, 41.56] |
+
+All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
+
+## Matched 12-head samples
+
+| Size | Mean gap | Strict % | vs zero % | Routing % | vs zero % | Routing less strict (pp) | Above uniform % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [14M](14/components.csv) | 1.0058 [0.9015, 1.1510] | -45.6 [-55.4, -35.8] | 0.2 [-0.8, 1.0] | -89.8 [-109.1, -72.0] | -30.2 [-37.6, -22.6] | -44.2 [-56.9, -32.3] | 3.6 [0.6, 7.0] |
+
+Common 2,048 targets. The two series have different joint lesions.
+
+![Matched 12-head samples](curve.svg)
+
+## All heads through 70M
+
+| Size | Mean gap | Strict % | vs zero % | Routing % | vs zero % | Routing less strict (pp) | Above uniform % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [14M](14/components.csv) | 1.3399 [1.2420, 1.4424] | -113.3 [-122.2, -106.0] | -4.0 [-5.1, -2.9] | -53.5 [-60.6, -46.6] | 25.2 [21.9, 28.2] | 59.8 [52.2, 67.9] | 4.1 [2.0, 5.9] |
+
+Common 2,048 targets. The two series have different joint lesions.
+
+![All heads through 70M](all_heads.svg)
 
 ## Designated heads at each full text budget
 
@@ -79,6 +119,14 @@ Individual wins in CE. Parentheses give counts where the paired gain interval ex
 | [14M](14/components.csv) | 24/24 | 19 | 0/24 (0.0%) | 9/24 (37.5%) | 0 | 6 |
 
 Pass = individual development-mean gap ≥0.01 nat and ≥50% recovered, plus R < U for routing. The final columns require a pass and a recovery interval lying above 50%. No multiplicity correction.
+
+## Complete group lesions with development means
+
+| Size | All heads | All MLPs | Both | Interaction | Head share % | MLP share % |
+|---|---:|---:|---:|---:|---:|---:|
+| [14M](14/components.csv) | 6.170 | 10.271 | 8.145 | -3.478 | -11.6 [-13.7, -9.6] | 111.6 [109.6, 113.7] |
+
+Full census. Nats, then two-group Shapley shares of the combined loss increase, splitting the interaction evenly. Negative shares are possible. The shared output biases remain.
 
 ## Complete group lesions with zero
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" font-family="Arial,sans-serif" fill="#14293c">
+<rect width="100%" height="100%" fill="#fafbf9"/>
+<text x="32" y="38" font-size="24" fill="#14293c" text-anchor="start" font-weight="bold">Fraction of development-mean ablation loss recovered</text>
+<text x="32" y="65" font-size="15" fill="#14293c" text-anchor="start" font-weight="normal">All heads together. Common 2,048 targets. Paired 95% window intervals.</text>
+<text x="82" y="429.08600511349454" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-100%</text>
+<line x1="95" y1="424.08600511349454" x2="957" y2="424.08600511349454" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="373.0949843885802" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-50%</text>
+<line x1="95" y1="368.0949843885802" x2="957" y2="368.0949843885802" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="285.32626341273374" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0%</text>
+<line x1="95" y1="280.32626341273374" x2="957" y2="280.32626341273374" stroke="#748799" stroke-width="1"/>
+<text x="82" y="197.5575424368872" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">50%</text>
+<line x1="95" y1="192.5575424368872" x2="957" y2="192.5575424368872" stroke="#d7dfe2" stroke-width="1"/>
+<text x="82" y="141.56652171197288" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">100%</text>
+<line x1="95" y1="136.56652171197288" x2="957" y2="136.56652171197288" stroke="#d7dfe2" stroke-width="1"/>
+<circle cx="42.00" cy="97.00" r="6" fill="#174884" opacity=".8"><title>Full write</title></circle>
+<text x="56" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Full write</text>
+<line x1="142.0" y1="442.2944835472292" x2="142.0" y2="429.2795499872619" stroke="#174884" stroke-width="2"/>
+<line x1="137.0" y1="442.2944835472292" x2="147.0" y2="442.2944835472292" stroke="#174884" stroke-width="2"/>
+<line x1="137.0" y1="429.2795499872619" x2="147.0" y2="429.2795499872619" stroke="#174884" stroke-width="2"/>
+<circle cx="142.00" cy="435.36" r="5" fill="#174884" opacity=".8"><title>Full write -113.3%</title></circle>
+<circle cx="252.00" cy="97.00" r="6" fill="#008678" opacity=".8"><title>Routing only</title></circle>
+<text x="266" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Routing only</text>
+<text x="159.0" y="479" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">14M</text>
+<text x="159.0" y="500" font-size="13" fill="#14293c" text-anchor="middle" font-weight="normal">24 heads</text>
+<line x1="159.0" y1="382.28217936100054" x2="159.0" y2="363.1965514403741" stroke="#008678" stroke-width="2"/>
+<line x1="154.0" y1="382.28217936100054" x2="164.0" y2="382.28217936100054" stroke="#008678" stroke-width="2"/>
+<line x1="154.0" y1="363.1965514403741" x2="164.0" y2="363.1965514403741" stroke="#008678" stroke-width="2"/>
+<circle cx="159.00" cy="372.95" r="5" fill="#008678" opacity=".8"><title>Routing only -53.5%</title></circle>
+<circle cx="462.00" cy="97.00" r="6" fill="#a45302" opacity=".8"><title>Uniform routing</title></circle>
+<text x="476" y="102" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Uniform routing</text>
+<line x1="176.0" y1="389.0213193853586" x2="176.0" y2="373.16440556180936" stroke="#a45302" stroke-width="2"/>
+<line x1="171.0" y1="389.0213193853586" x2="181.0" y2="389.0213193853586" stroke="#a45302" stroke-width="2"/>
+<line x1="171.0" y1="373.16440556180936" x2="181.0" y2="373.16440556180936" stroke="#a45302" stroke-width="2"/>
+<circle cx="176.00" cy="381.48" r="5" fill="#a45302" opacity=".8"><title>Uniform routing -60.0%</title></circle>
+<text x="32" y="531" font-size="13" fill="#14293c" text-anchor="start" font-weight="normal">Vertical axis uses asinh(percent / 50). Missing interval means an unstable denominator. No head-sampling uncertainty included.</text>
+</svg>

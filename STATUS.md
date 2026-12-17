@@ -221,3 +221,9 @@ strict uninterrupted wins 1/12, all-head contribution 0.86%.
 route uninterrupted wins 11/12, all-head contribution 35.48%.
 
 Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
+
+14M cumulative plot and per-prefix table are available. The locked dev
+cutoffs agree with the test runs. Fixed-cutoff all-head contribution
+strict 0.86% [0.45, 1.40], routing 35.48% [30.80, 41.56]. 70M test in
+progress. Next 31M and 160M, then supplemental and cumulative comparisons
+on those three, then forecast. 410M remains untouched.

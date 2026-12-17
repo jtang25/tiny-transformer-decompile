@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Arial,sans-serif" fill="#14293c">
+<rect width="100%" height="100%" fill="#fafbf9"/>
+<text x="32" y="38" font-size="24" fill="#14293c" text-anchor="start" font-weight="bold">Cumulative replacement in development order</text>
+<text x="32" y="65" font-size="15" fill="#14293c" text-anchor="start" font-weight="normal">Share of all-head mean-ablation loss restored before the first miss. Same 12-head design and 2,048 targets.</text>
+<text x="90" y="427.0" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">0%</text>
+<line x1="100" y1="423.0" x2="959" y2="423.0" stroke="#dae0e4" stroke-width="1"/>
+<text x="90" y="366.6" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">9%</text>
+<line x1="100" y1="362.6" x2="959" y2="362.6" stroke="#dae0e4" stroke-width="1"/>
+<text x="90" y="306.20000000000005" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">18%</text>
+<line x1="100" y1="302.20000000000005" x2="959" y2="302.20000000000005" stroke="#dae0e4" stroke-width="1"/>
+<text x="90" y="245.79999999999998" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">27%</text>
+<line x1="100" y1="241.79999999999998" x2="959" y2="241.79999999999998" stroke="#dae0e4" stroke-width="1"/>
+<text x="90" y="185.40000000000003" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">36%</text>
+<line x1="100" y1="181.40000000000003" x2="959" y2="181.40000000000003" stroke="#dae0e4" stroke-width="1"/>
+<text x="90" y="125.0" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">45%</text>
+<line x1="100" y1="121.0" x2="959" y2="121.0" stroke="#dae0e4" stroke-width="1"/>
+<circle cx="42.00" cy="95.00" r="6" fill="#174884" opacity=".8"><title>Full write</title></circle>
+<text x="56" y="100" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Full write</text>
+<text x="28" y="512" font-size="14" fill="#174884" text-anchor="start" font-weight="bold">Full write</text>
+<text x="195.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">14M</text>
+<text x="195.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">1 / 12</text>
+<line x1="183.0" y1="422.7017975324182" x2="183.0" y2="404.02874196783296" stroke="#174884" stroke-width="2"/>
+<line x1="178.0" y1="422.7017975324182" x2="188.0" y2="422.7017975324182" stroke="#174884" stroke-width="2"/>
+<line x1="178.0" y1="404.02874196783296" x2="188.0" y2="404.02874196783296" stroke="#174884" stroke-width="2"/>
+<circle cx="183.00" cy="417.22" r="6" fill="#174884" opacity=".8"><title>Full write 0.86%</title></circle>
+<circle cx="252.00" cy="95.00" r="6" fill="#008678" opacity=".8"><title>Routing only</title></circle>
+<text x="266" y="100" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Routing only</text>
+<text x="28" y="540" font-size="14" fill="#008678" text-anchor="start" font-weight="bold">Routing only</text>
+<text x="195.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">11 / 12</text>
+<line x1="207.0" y1="215.76552756973777" x2="207.0" y2="143.37037037037032" stroke="#008678" stroke-width="2"/>
+<line x1="202.0" y1="215.76552756973777" x2="212.0" y2="215.76552756973777" stroke="#008678" stroke-width="2"/>
+<line x1="202.0" y1="143.37037037037032" x2="212.0" y2="143.37037037037032" stroke="#008678" stroke-width="2"/>
+<circle cx="207.00" cy="184.24" r="6" fill="#008678" opacity=".8"><title>Routing only 35.48%</title></circle>
+<text x="28" y="482" font-size="14" fill="#14293c" text-anchor="start" font-weight="bold">Consecutive winning prefixes</text>
+<text x="28" y="584" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">Descriptive stopping on test. Whiskers repeat the stopping rule in each window bootstrap sample.</text>
+<text x="28" y="607" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">The fixed development cutoff and its test result are reported alongside this curve. Routing must also beat uniform.</text>
+</svg>

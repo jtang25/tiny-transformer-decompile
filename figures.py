@@ -124,3 +124,47 @@ def curve(folder, summaries, section):
             last = x, y(100*point)
     fig.text(32, 531, 'Vertical axis uses asinh(percent / 50). Missing interval means an unstable denominator. No head-sampling uncertainty included.', 13)
     fig.save(folder/('curve.svg' if sampled else 'all_heads.svg'))
+
+
+def composition_curve(folder, summaries):
+    """Scale percentages by the same all-head loss gap on the same text."""
+    fig = Plot(1000, 640, 'Cumulative replacement in development order',
+               'Share of all-head mean-ablation loss restored before the first miss. Same 12-head design and 2,048 targets.')
+    modes = [('strict', 'Full write', '#174884'), ('route', 'Routing only', '#008678')]
+    values = [v*100 for s in summaries for m,_,_ in modes
+              for v in s['composition'][m]['fraction'] if v is not None]
+    top = max([1]+values)*1.08
+    def y(v):
+        return 423-302*v/top
+    for j in range(6):
+        v = j*top/5
+        fig.text(90, y(v)+4, f'{v:.2g}%', align='end')
+        fig.line(100, y(v), 959, y(v))
+    for j, (mode, label, color) in enumerate(modes):
+        fig.dot(42+j*210, 95, color, label, 6)
+        fig.text(56+j*210, 100, label, 15, bold=True)
+        fig.text(28, 512+j*28, label, 14, bold=True, color=color)
+        last = None
+        for i, s in enumerate(summaries):
+            center = 195+i*690/max(len(summaries)-1, 1)
+            x = center+12*(2*j-1)
+            info = s['composition'][mode]
+            point, lo, hi = info['fraction']
+            if j == 0:
+                fig.text(center, 454, f"{s['size']}M", 17, 'middle', True)
+            fig.text(center, 512+j*28, f"{info['count']} / 12", 15, 'middle', True, color)
+            if point is None:
+                last = None
+                continue
+            if last:
+                fig.line(*last, x, y(100*point), color, 2)
+            if lo is not None:
+                fig.line(x, y(100*lo), x, y(100*hi), color, 2)
+                for bound in (lo, hi):
+                    fig.line(x-5, y(100*bound), x+5, y(100*bound), color, 2)
+            fig.dot(x, y(100*point), color, f'{label} {point*100:.2f}%', 6)
+            last = x, y(100*point)
+    fig.text(28, 482, 'Consecutive winning prefixes', bold=True)
+    fig.text(28, 584, 'Descriptive stopping on test. Whiskers repeat the stopping rule in each window bootstrap sample.', 14)
+    fig.text(28, 607, 'The fixed development cutoff and its test result are reported alongside this curve. Routing must also beat uniform.', 14)
+    fig.save(folder/'composition.svg')
