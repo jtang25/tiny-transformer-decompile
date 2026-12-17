@@ -1,0 +1,80 @@
+{
+  "copy": {
+    "train": {
+      "shape": [
+        8192,
+        2,
+        24
+      ],
+      "sha256": "57442a53688f18e65506b91a7a250c70e11e56d95ed70da9f2c81e2b8eef00b8"
+    },
+    "dev": {
+      "shape": [
+        1024,
+        2,
+        24
+      ],
+      "sha256": "2899310bb673ce80726f3253bcec7d72bee92ff6d8246501491caf3292ccae7d"
+    },
+    "test": {
+      "shape": [
+        4096,
+        2,
+        24
+      ],
+      "sha256": "2b42c0d8ac503fd53f30c1ec9d8c025ea92e74f07fbad51f9f19ab6af500c6d6"
+    }
+  },
+  "xor": {
+    "train": {
+      "shape": [
+        8192,
+        2,
+        24
+      ],
+      "sha256": "c89f7543f0107003bed7562588dd08bba8082053b774c1862f7a839fb42b1852"
+    },
+    "dev": {
+      "shape": [
+        1024,
+        2,
+        24
+      ],
+      "sha256": "249b05f024df37cfa44090f7fedaa6d6c0b81f92d0dab76443ff5e2a739e7954"
+    },
+    "test": {
+      "shape": [
+        4096,
+        2,
+        24
+      ],
+      "sha256": "8b9460f9db107faf5525cc936a9473239f96ab23274e8257fdc4194671eb81ef"
+    }
+  },
+  "text": {
+    "train": {
+      "shape": [
+        14600,
+        2,
+        64
+      ],
+      "sha256": "a2e92c7a28d856b05b4971f33a9a70d389f4f2fe5810a7b887b903767eaa88fa"
+    },
+    "dev": {
+      "shape": [
+        1024,
+        2,
+        64
+      ],
+      "sha256": "26fe07d6a96c314ca82c8c9fcf544980f1f53cfb331874f389cb293bb92cd07e"
+    },
+    "test": {
+      "shape": [
+        1500,
+        2,
+        64
+      ],
+      "sha256": "c8c4562b4c4135a7aeb387381c545b948fef3c566e820e77b40c16b1568a2178"
+    }
+  }
+}
