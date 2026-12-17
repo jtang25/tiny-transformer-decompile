@@ -184,3 +184,11 @@ positive lower bound on individual strict gain. Dev-selected MLP 0 strict
 continuations added 0.520 nats on repeats versus 0.083 blocking matches.
 70M test in progress, then 31M and 160M. Next finish these, run the
 supplements for matched/group results, rebuild tables and forecast 410M.
+
+## Cumulative composition requested
+
+After 14M joint results and during 70M scoring, froze a cumulative metric
+in PYTHIA.md. Use the matched 12-head sample and common first 16 windows.
+Next implement dev ordering and freeze its files before new prefix scores.
+Keep the individual and joint tables. 70M test, then 31M and 160M, are
+still queued. No 410M inference until committed conditional forecast.

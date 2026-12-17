@@ -194,3 +194,30 @@ The same deterministic lesion definitions and existing frozen coefficients
 apply without any refitting or reranking. Compute the additional joint
 baselines before scoring these interventions. This is a secondary design
 change, not a pre-fit five-size preregistration.
+
+## Cumulative composition amendment
+
+Requested after the 14M joint result. This is a post hoc extension with
+frozen programs. The main composition curve uses the same 12 stratified
+heads and first 2,048 targets at every size. For each arm (strict full
+writes primary, routing for comparison), rank by single dev loss gain
+over the same head's development-mean lesion, descending, ties in layer/head
+order. For each prefix k = 1…12, recompute the whole downstream network
+replacing those k heads jointly. Its baseline replaces exactly those k
+heads by their development means. Keep every other head intact.
+
+Freeze the order and longest **uninterrupted** positive-gain dev prefix
+before new test-prefix scoring. On test report that fixed prefix, plus
+the descriptive number of consecutive wins from k = 1 up to the first
+nonpositive test gain. Later recoveries do not reset the count. Do not
+change order based on test. For routing require improvement over both
+mean and uniform to count a win, also give the mean-only run. No 50%
+cutoff for the cumulative question. Individual pass criteria are unchanged.
+
+The fraction of head-attributable loss restored is (M_k − P_k)/(M_all − T)
+where all means **all heads in the network**, on these same windows. Also
+show same-prefix (M_k − P_k)/(M_k − T) and the zero comparison. At k=0
+the contribution is zero, local recovery undefined. Window bootstraps keep
+order fixed. For the descriptive stopping rule repeat stopping within each
+resample, and report the interval for the fixed dev cutoff separately.
+Neither procedure removes post hoc design or head-sampling uncertainty.
