@@ -444,3 +444,9 @@ Joint recovery strict -2.91%, routing 38.37%, above uniform 76.22%.
 Passes strict 0/12, routing 1/12. See results/410/summary.json and components.csv.
 
 Next verify reports and forecast errors and write final synthesis.
+
+## Record 410M additional matched and group interventions
+
+Used the frozen rules and development means. Matched data ready for paired scoring.
+
+Next run `python composition.py 410 order` then freeze order before prefix scoring.
