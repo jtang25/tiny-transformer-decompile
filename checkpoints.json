@@ -1,0 +1,27 @@
+{
+  "14": {
+    "revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+    "config": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17",
+    "weights": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1"
+  },
+  "31": {
+    "revision": "e556ace21b489575e94e9d50b6dad2fcc7419679",
+    "config": "ce09b4fa1e222251cda8f5cf0c279b6e45ceb28979ffa1465bd081d045ca3b4b",
+    "weights": "02ddadd516061264cd44b47c84ae49c6641f869e6d3f06c7d0e4855f31e34059"
+  },
+  "70": {
+    "revision": "a39f36b100fe8a5377810d56c3f4789b9c53ac42",
+    "config": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43",
+    "weights": "ebfa4e2f18696ebd83716a0d39fe2c025f2ff8483f72a83ca59c475692fc9d15"
+  },
+  "160": {
+    "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "config": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f",
+    "weights": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+  },
+  "410": {
+    "revision": "9879c9b5f8bea9051dcb0e68dff21493d67e9d4f",
+    "config": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6",
+    "weights": "3e09001631bb18ec8a6f4522f8e6ab26a53099e69228f9822adc91bfbe27511b"
+  }
+}
