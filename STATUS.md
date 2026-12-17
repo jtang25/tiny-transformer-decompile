@@ -289,3 +289,9 @@ all previously committed raw records differ only in KL. From now on the
 replay computes matching reductions directly. No score or rule changes.
 Next supplemental/cumulative runs queued for 31M, 70M and 160M. Forecast
 410M before any of its measurements.
+
+## Record 31M additional matched and group interventions
+
+Used the frozen rules and development means. Matched data ready for paired scoring.
+
+Next run `python composition.py 31 order` then freeze order before prefix scoring.
