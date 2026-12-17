@@ -361,3 +361,11 @@ inference PREDICTION.md forecasts 0 and 10 cumulative wins, restoring
 against mean for strict and routing. Next `python neox.py 410` for resource
 and exact-logit checks before committing to the final run. Then baseline,
 census, fit, test, supplement, order and prefix, with Git freezes as above.
+
+## 410M preflight passed
+
+The forecast is commit 60f0522. Fresh 2 × 128 synthetic evaluation
+3.0307 s / 2568 MiB. Exact logit difference 0 vs Hugging Face eager.
+Proceed with 410M. Next `python experiment.py 410 baseline` and push,
+then census with periodic partial snapshots, fit, test, supplement,
+order and prefix. See README. The under-hour target is already missed.
