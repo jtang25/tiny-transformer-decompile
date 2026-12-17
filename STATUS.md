@@ -343,3 +343,12 @@ Next run `python composition.py 160 order` then freeze order before prefix scori
 Strict dev cutoff 5/12, routing 10/12.
 
 Next run `python composition.py 160 prefix && python report.py 160`.
+
+## Verify 160M cumulative replacement and group results
+
+Matched 12-head recovery strict -37.75%, routing -25.48%.
+All heads uniform vs mean -32.84%. Mean group head share 17.14%.
+strict uninterrupted wins 0/12, all-head contribution 0.00%.
+route uninterrupted wins 10/12, all-head contribution 0.68%.
+
+Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
