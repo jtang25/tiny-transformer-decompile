@@ -490,3 +490,9 @@ strict uninterrupted wins 11/12, all-head contribution 0.05%.
 route uninterrupted wins 12/12, all-head contribution 0.73%.
 
 Next generate tables, check claims and finish the write-up.
+
+## Check fixed previous plus recent rule on new 14M text
+
+Exploratory site 2.2, strict -15.07%, routing 96.20% vs mean.
+
+Next run `python transfer.py 31`.
