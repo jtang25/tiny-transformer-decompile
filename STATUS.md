@@ -426,3 +426,8 @@ All heads zero 7.079261, all MLPs zero 13.146689, both 13.816802.
 Head share of combined loss increase 20.50% (two-group Shapley).
 
 Next run `python experiment.py 410 fit`, commit programs, then test.
+
+## Finalize 410M census checkpoint
+
+The final census.json supersedes the partial snapshot.
+Next finish the 410M rule fit, freeze, then score replacements.
