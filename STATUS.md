@@ -28,3 +28,12 @@ checkpoints each arm. Currently running the four smaller baselines,
 reuse optimization. The gate checks that both paths match exactly.
 Next commit each results/<size>/baseline.json, then fit using only fit
 and dev. Do not inspect intervention rankings for program design.
+
+## Expectations frozen before fit
+
+PREDICTIONS.md records prior expectations. Headline is joint fraction
+of ablation loss recovered. User added a complete individual zero census,
+two-group loss accounting and one exploratory dev-selected 14M MLP.
+14M baseline running, no fitted scores. Next implement the supplemental
+census and run it before each fit. Preserve the 12-head program samples.
+PREDICTION.md is still due after smaller sizes and before 410M.

@@ -93,3 +93,19 @@ Report a common first-16-window sensitivity analysis alongside the larger
 samples. Bootstrap by resampling the same windows across all arms. Individual
 intervals are descriptive, with no multiplicity correction. Use mean per-window
 CE (equal lengths), and aggregate sums over resampled hits for subgroups.
+
+## Coverage amendment before fitting
+
+Primary outcome everywhere is **fraction of joint ablation loss recovered**
+by strict writes. Routing uses the same ablation. Head pass counts are
+secondary. All sizes now get a census of individual zero ablations, including
+unsampled heads and MLPs. Only the designated heads receive program tests.
+MLP replacement is exploratory at 14M only. Choose the MLP with greatest
+single zero-ablation CE on dev (lowest layer breaks ties), fit a pointwise
+rule and report its held-out recovery. No lookup tables.
+
+For a group decomposition run all heads zero (H), all MLPs zero (M),
+and both zero (D), leaving shared attention output biases intact. Report
+the raw losses, interaction D−H−M+T and two-group Shapley contributions
+½[(H−T)+(D−M)] and ½[(M−T)+(D−H)] as shares of D−T. Individual losses
+do not add. This allocation splits the interaction evenly by convention.
