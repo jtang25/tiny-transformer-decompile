@@ -395,3 +395,9 @@ commit census.json and fit. Programs for 410M are not fitted yet.
 All dev mean reference interventions computed. Individual zeros 128/384.
 Resume via `python experiment.py 410 census` if interrupted, then
 commit census.json and fit. Programs for 410M are not fitted yet.
+
+## Save 410M zero census through 192 of 384 heads
+
+All dev mean reference interventions computed. Individual zeros 192/384.
+Resume via `python experiment.py 410 census` if interrupted, then
+commit census.json and fit. Programs for 410M are not fitted yet.
