@@ -322,3 +322,12 @@ Next run `python composition.py 70 order` then freeze order before prefix scorin
 Strict dev cutoff 0/12, routing 12/12.
 
 Next run `python composition.py 70 prefix && python report.py 70`.
+
+## Verify 70M cumulative replacement and group results
+
+Matched 12-head recovery strict -53.08%, routing 70.58%.
+All heads uniform vs mean -46.35%. Mean group head share 11.11%.
+strict uninterrupted wins 0/12, all-head contribution 0.00%.
+route uninterrupted wins 12/12, all-head contribution 45.82%.
+
+Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
