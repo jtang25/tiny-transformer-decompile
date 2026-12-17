@@ -369,3 +369,10 @@ The forecast is commit 60f0522. Fresh 2 × 128 synthetic evaluation
 Proceed with 410M. Next `python experiment.py 410 baseline` and push,
 then census with periodic partial snapshots, fit, test, supplement,
 order and prefix. See README. The under-hour target is already missed.
+
+## Freeze 410M designated baselines
+
+Teacher 3.532720, joint zero 3.577023, uniform routing 3.642873 nats.
+Exact HF gate passed on 2 × 128.
+
+Next run `python experiment.py 410 census`.
