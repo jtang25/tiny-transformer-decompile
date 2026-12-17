@@ -6,10 +6,8 @@ Direct precedent found and reported before experiments. See PRIOR.md.
 No models, runs or scores yet. Next step is to commit the evaluation contract
 and exact split hashes before training or examining any model.
 
-No target URL was provided. GitHub reads work but the integration denied private
-repo creation. No push has occurred. Until a writable URL arrives, every milestone
-goes to a private Drive Git bundle named transformer-decompilation.bundle.
-On a new machine download it and run
-`git clone transformer-decompilation.bundle transformer-decompilation`.
-That clone's origin is the bundle. Inspect remotes and use a separate remote
-for GitHub. Never force-push over an existing branch.
+Target https://github.com/jtang25/tiny-transformer-decompile is configured.
+Initial Git and connector reads returned 404. Full prompt included for first push.
+Until GitHub access works use the [private Git bundle](https://drive.google.com/file/d/15CkEL99NpZ2EYuwsx4CuVUP3h2p19c32/view?usp=drivesdk).
+To resume elsewhere run `git clone transformer-decompilation.bundle tiny-transformer-decompile`,
+then set origin to the GitHub URL and inspect remote refs before pushing. Never force push.

@@ -37,3 +37,15 @@ predeclared lesion, up to ordinary next-character modeling. We separate
 routing, residual writes, composition and behavioral imitation. Even a
 perfect loss score would not identify a unique algorithm. This targeted
 literature check is not an exhaustive priority search.
+
+Two especially close precedents found in the follow-up search, also before modeling
+
+* Hayes, Li & Andreas, [Explaining Attention with Program Synthesis](https://arxiv.org/abs/2606.19317),
+  synthesize Python approximating attention matrices in pretrained LMs and
+  test perplexity, including a zero-ablation comparison. Our routing-only
+  experiment is closely related. Replacing a whole head also removes the
+  learned value and output transformations.
+* Paulo & Belrose, [Partially Rewriting a Transformer in Natural Language](https://arxiv.org/abs/2501.18838),
+  use an LLM to simulate explained features and find little gain over zeroing.
+  This is close in spirit to our loss test. Here, programs must run without
+  another model.
