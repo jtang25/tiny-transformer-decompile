@@ -234,3 +234,10 @@ Joint recovery strict -364.20%, routing 11.51%, above uniform 39.54%.
 Passes strict 0/48, routing 6/48. See results/70/summary.json and components.csv.
 
 Next run `python experiment.py 31 census`, commit it then fit.
+
+## Lock complete 31M zero census before fitting
+
+All heads zero 7.489896, all MLPs zero 10.946497, both 11.662046.
+Head share of combined loss increase 25.81% (two-group Shapley).
+
+Next run `python experiment.py 31 fit`, commit programs, then test.
