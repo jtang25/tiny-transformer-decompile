@@ -222,6 +222,9 @@ def analysis(size, folder, data):
             summary['matched'] = joint(size, dict(base, joint=ref), dict(joint=arms), 16)
         else:
             summary['matched'] = summary['common']
+    if (folder/'prefix.json').exists():
+        from prefix_report import composition_summary
+        summary['composition'] = composition_summary(size, folder, base)
     all_sites = base['joint' if size < 160 else 'all']
     t, a, m, u = (loss(v) for v in (base['teacher'], all_sites['zero'],
                                     all_sites['dev_mean'], all_sites['uniform']))

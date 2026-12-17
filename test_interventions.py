@@ -37,6 +37,16 @@ class Synthetic(unittest.TestCase):
         self.rows = {part: np.random.default_rng(i).integers(0,32,(2,129))
                      for i, part in enumerate(['fit','dev','test'])}
 
+    def test_order_and_stopping(self):
+        from composition import consecutive, rank
+        from prefix_report import run_lengths
+        scores = {'0.0':{'strict':2, 'dev_mean':3}, '0.1':{'strict':3, 'dev_mean':3},
+                  '1.0':{'strict':2, 'dev_mean':3}}
+        self.assertEqual(rank(scores,[(0,1),(1,0),(0,0)],'strict'),[(0,0),(1,0),(0,1)])
+        wins = np.array([[True,False,True],[False,True,True],[True,True,True]])
+        self.assertEqual(run_lengths(wins).tolist(), [1,0,3])
+        self.assertEqual(consecutive(wins[0]),1)
+
     def test_accounting(self):
         model = self.model
         ids = torch.from_numpy(self.rows['test'][:, :-1])

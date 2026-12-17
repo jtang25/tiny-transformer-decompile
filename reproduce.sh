@@ -18,6 +18,8 @@ echo "Replay directory $out. Set RUN_DIR=$out to resume."
 for m in "${sizes[@]}"; do
     python experiment.py "$m" all --root "$out"
     python supplement.py "$m" --root "$out"
+    python composition.py "$m" order --root "$out"
+    python composition.py "$m" prefix --root "$out"
     if [[ -f results/$m/summary.json ]]; then
         python verify.py "$m" --root "$out"
     else

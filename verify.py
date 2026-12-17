@@ -27,7 +27,7 @@ def verify(folder, size, data):
     for gate in [*path.glob('gate_*.json'), ref/'preflight.json']:
         assert read(gate)['max_abs_logit_error'] == 0, gate
     assert list(path.glob('gate_*.json')), 'Missing exact-logit gate'
-    for name in ('baseline', 'census', 'programs', 'test', 'supplement'):
+    for name in ('baseline', 'census', 'programs', 'test', 'supplement', 'order', 'prefix'):
         file = name+'.json'
         compare(read(ref/file), read(path/file), file)
     before = read(ref/'summary.json')

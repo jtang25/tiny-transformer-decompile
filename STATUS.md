@@ -192,3 +192,11 @@ in PYTHIA.md. Use the matched 12-head sample and common first 16 windows.
 Next implement dev ordering and freeze its files before new prefix scores.
 Keep the individual and joint tables. 70M test, then 31M and 160M, are
 still queued. No 410M inference until committed conditional forecast.
+
+## Cumulative implementation
+
+composition.py order and prefix score the locked 12 matched heads, caching
+singleton and full-set losses. prefix_report.py includes the fixed dev
+cutoff, full prefix table, descriptive test stop and resampled stopping
+intervals. 14M supplement in progress, then order, push, prefix and verify.
+70M tests ongoing. Reapply this sequence at every size after supplement.

@@ -92,3 +92,8 @@ fit and programs before test. Then `python supplement.py 14` runs the matched an
 and summary.json. To see one specialized function run
 `python export.py 14 0.0 strict` (or route or gray). Layer and head IDs are
 zero based. `python verify.py 14` checks saved results without rerunning inference.
+
+For the cumulative comparison, after the original stages and supplement
+run `python composition.py 14 order` and freeze order.json before
+`python composition.py 14 prefix`. Rerun `python report.py 14` for the
+prefix table. The replay script includes these stages.
