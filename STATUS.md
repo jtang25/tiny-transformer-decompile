@@ -84,3 +84,10 @@ downstream recomputation, reports and valid SVG. No real program fits yet.
 smaller-model census/fit/test stages. For a new session follow the newest
 entry below. Use `python tables.py 14` after a completed report, adding
 sizes as they finish. Keep each first-time fit committed before its test.
+
+## Freeze 70M designated baselines
+
+Teacher 4.294117, joint zero 8.645344, uniform routing 5.968667 nats.
+Exact HF gate passed on 2 × 128.
+
+Next finish the running 31M baseline.
