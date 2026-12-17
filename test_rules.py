@@ -2,7 +2,7 @@ import unittest
 
 import torch
 
-from rules import ROUTES, route, full, sparse
+from rules import directions, residual_only, without_tokens, ROUTES, route, full, sparse
 from programs import replace, induction_edges, best_routes, basis
 from standalone import probability, VOCAB
 
@@ -25,6 +25,19 @@ class Programs(unittest.TestCase):
         recovered = best_routes(route('previous', ids)[:, None], basis(ids))
         self.assertEqual(recovered[0][0], 'previous')
 
+    def test_residual_interface(self):
+        from unittest.mock import patch
+        import torch.nn.functional as F
+        x = torch.randn(2, 5, 16)
+        spec = dict(route=['duplicate', 'first', .25], write=['local', 1., .25])
+        with patch.object(F, 'layer_norm', wraps=F.layer_norm) as fn:
+            z = directions(x)['local']
+            fn.assert_called_once_with(x, (16,), weight=None, bias=None)
+        manual = (x - x.mean(-1, keepdim=True)) / (x.var(-1, unbiased=False, keepdim=True) + 1e-5).sqrt()
+        torch.testing.assert_close(z, manual)
+        torch.testing.assert_close(residual_only(spec, x), 1.25*z)
+        torch.testing.assert_close(without_tokens(spec, x), z + .25*z[:, :1])
+
     def test_selective_lesion(self):
         ids = torch.tensor([[1, 2, 1, 4]])
         class Trace:
@@ -33,6 +46,14 @@ class Programs(unittest.TestCase):
             _, p = replace(mode, {}, ids, None, Trace, 0)
             self.assertEqual(p[0, 2, column].item(), 0.)
             torch.testing.assert_close(p.sum(-1), torch.ones_like(ids).float())
+
+    def test_exports(self):
+        from export import validate
+        for name in ROUTES:
+            spec = dict(route=[name, 'first', .25], write=['outliers', .2, -.1],
+                        offsets=[[i, .1] for i in range(4)])
+            for mode, n in [('route', 1), ('strict', 3), ('gray', 11)]:
+                self.assertEqual(validate(spec, mode, 16)[0], n)
 
     def test_normalized(self):
         for prefix in ([], [1, 2, 1], [187]):

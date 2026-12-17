@@ -121,6 +121,10 @@ def joint(size, base, test, n):
         results[k + '_relative'] = estimate(p-t, t)
     r = loss(test['joint']['route'], n)
     p = loss(test['joint']['strict'], n)
+    local = loss(test['joint']['residual_only'], n)
+    positional = loss(test['joint']['without_tokens'], n)
+    results['position_increment'] = estimate(local-positional, a-t, recovery=True)
+    results['token_increment'] = estimate(positional-p, a-t, recovery=True)
     results['route_minus_strict'] = estimate(p-r, a-t, recovery=True)
     results['vs_uniform'] = recovery(u, r, t)
     results['uniform_recovery'] = recovery(a, u, t)
@@ -148,6 +152,13 @@ def analysis(size, folder, data):
              for h in range(cfg['num_attention_heads'])]
     mlps = [f'{i}.mlp' for i in range(cfg['num_hidden_layers'])]
     rows = [component(k, base, test, specs) for k in names + mlps + ['joint']]
+    from export import validate
+    for row in rows[:-1]:
+        for mode in ('strict', 'route', 'gray'):
+            if mode in row:
+                counts = validate(specs[row['site']], mode, cfg['hidden_size'])
+                for k, v in zip(('constants', 'choices', 'loc'), counts):
+                    row[mode + '_' + k] = v
     assert sum('strict' in r for r in rows[:len(names)]) == len(heads(size))
     assert len(base['teacher']['loss']) == TEST_ROWS[size]
     assert sum(base['teacher']['counts']) == read(ROOT/'pythia_splits.json')['repeats'][str(TEST_ROWS[size])]['bigrams']

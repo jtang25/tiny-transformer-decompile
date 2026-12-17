@@ -63,3 +63,13 @@ also beat uniform. report.py now computes both denominators, paired intervals
 and per-site tables. PYTHIA.md spells out every residual access. 14M uniform
 recovers 23.25% of zero gap. 70M baseline still running. Next complete the
 baseline queue, then census, fit, freeze, test, and run `python report.py 14`.
+
+## Input and readability checks
+
+Before any fit, added two strict joint controls (self-only residual reads,
+then history with content matches disabled), explicit gain-free normalization
+and a parameter-access test. export.py emits specialized readable functions
+and checks exact equivalence on example inputs. report.py includes numeric
+constant, discrete choice and LOC counts. Five tests pass. No change to
+the frozen 14M baseline. Next finish 70M, 31M and 160M designated baselines,
+then census/fit/test for each. Add the complexity plot and verify reports.

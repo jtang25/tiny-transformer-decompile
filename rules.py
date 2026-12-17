@@ -50,7 +50,7 @@ def routing(rule, ids):
 
 
 def directions(residual):
-    z = F.layer_norm(residual, (residual.shape[-1],))  # no learned gain or bias
+    z = F.layer_norm(residual, (residual.shape[-1],), weight=None, bias=None)  # no learned gain or bias
     return {'local': z, 'sign': z.sign(), 'outliers': z * (z.abs() >= 3),
             'raw': residual}
 
@@ -71,3 +71,16 @@ def sparse(spec, ids, residual):
     for channel, bias in spec['offsets']:
         result[..., channel] += bias
     return result
+
+
+def residual_only(spec, residual):
+    """Force every pool to read the current row, independent of ID and position."""
+    local, gain, pooled_gain = spec['write']
+    bases = directions(residual)
+    return gain * bases[local] + pooled_gain * bases['local']
+
+
+def without_tokens(spec, residual):
+    """Unique, non-newline IDs turn off all content matches."""
+    blank = torch.arange(residual.shape[1]).expand(*residual.shape[:2]) + 1000
+    return full(spec, blank, residual)

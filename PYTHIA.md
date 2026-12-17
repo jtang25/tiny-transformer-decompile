@@ -133,3 +133,24 @@ during fitting only. Routing sees IDs and positions only, with no residual
 access. The gray offset arm adds a fitted four-sparse constant vector.
 The dense mean control is also learned and never counted. No fitted
 projection arm is used.
+
+## Strict input ablation and complexity before fitting
+
+For all designated heads jointly, keep strict coefficients fixed. Begin at
+zero, add current-residual access (collapse every pool to self), permit
+position and history (replace IDs with unique non-newline IDs so content
+rules take their fallback), finally restore true IDs. Report successive
+changes divided by the same A−T, with paired intervals. Without any
+residual, this strict family produces exactly zero, even given IDs and
+positions. This order assigns interactions to later steps. It cannot
+disentangle token information already encoded upstream.
+
+Count numeric fitted constants in **active** branches of each exported rule:
+one local gain, a pooled gain if used, one mixture fraction for a nontrivial
+active pair, and for gray another four channel numbers and four offsets.
+Count fitted categorical choices (active kernel names and local transform)
+separately. Fixed thresholds, token syntax and architecture constants are
+shared design choices. LOC is nonblank noncomment Python source in the
+specialized function including its signature and excluding imports. Compare
+recovery against both counts in the per-rule tables. These are descriptive
+complexity measures, not a randomized budget sweep.

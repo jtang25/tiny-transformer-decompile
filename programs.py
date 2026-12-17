@@ -5,7 +5,7 @@ import torch
 import torch.nn.functional as F
 
 from inputs import heads
-from rules import ROUTES, directions, full, route, routing, sparse
+from rules import residual_only, without_tokens, ROUTES, directions, full, route, routing, sparse
 
 
 def induction_edges(ids):
@@ -14,6 +14,10 @@ def induction_edges(ids):
 
 
 def replace(mode, spec, ids, x, trace, h):
+    if mode == 'residual_only':
+        return residual_only(spec, x)
+    if mode == 'without_tokens':
+        return without_tokens(spec, x)
     if mode == 'strict':
         return full(spec, ids, x)
     if mode == 'gray':
@@ -34,7 +38,8 @@ def trials(size, specs):
     sites = heads(size)
     for l, h in sites:
         yield f'{l}.{h}', [(l, h)], ['strict', 'route', 'gray', 'mean']
-    yield 'joint', sites, ['strict', 'route', 'gray', 'mean']
+    yield 'joint', sites, ['strict', 'route', 'gray', 'mean',
+                           'residual_only', 'without_tokens']
     l, h = max(sites, key=lambda pair: specs['%d.%d' % pair]['induction_excess'])
     yield f'{l}.{h}', [(l, h)], ['block_next', 'block_match']
     if size == 14:
