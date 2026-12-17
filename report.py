@@ -47,11 +47,11 @@ def passes(gap, score):
     return bool(gap >= .01 and score is not None and score >= .5)
 
 
-def group_effects(size, base):
+def group_effects(size, base, reference="zero"):
     t = loss(base['teacher'])
-    h = loss(base['joint' if size < 160 else 'all']['zero'])
-    m = loss(base['all_mlp']['zero'])
-    d = loss(base['both']['zero'])
+    h = loss(base['joint' if size < 160 else 'all'][reference])
+    m = loss(base['all_mlp'][reference])
+    d = loss(base['both'][reference])
     head = (h-t+d-m) / 2
     mlp = (m-t+d-h) / 2
     return {**{k: estimate(v) for k, v in dict(H=h, M=m, D=d, interaction=d-h-m+t,
@@ -66,9 +66,13 @@ def flatten(row, name, values):
 
 def component(name, base, test, specs):
     t, a = loss(base['teacher']), loss(base[name]['zero'])
-    gap = (a-t).mean()
-    row = dict(site=name, teacher=t.mean(), zero=a.mean(), weak=bool(gap < .01))
-    flatten(row, 'gap', estimate(a-t))
+    has_mean = 'dev_mean' in base[name]
+    m = loss(base[name]['dev_mean']) if has_mean else a
+    gap = (m-t).mean()
+    row = dict(site=name, teacher=t.mean(), zero=a.mean(), weak=bool(gap < .01) if has_mean else None)
+    flatten(row, 'zero_gap', estimate(a-t))
+    if has_mean:
+        flatten(row, 'gap', estimate(m-t))
     spec = specs.get(name, {})
     for k in ['route', 'write', 'dev_route_explained', 'dev_write_explained', 'induction_excess']:
         row['fit_' + k] = spec.get(k)
@@ -77,14 +81,12 @@ def component(name, base, test, specs):
         row[kind] = p.mean()
         row[kind + '_kl'] = arm['kl']
         row[kind + '_agreement'] = arm['agreement']
-        if kind != 'zero':
-            flatten(row, kind + '_recovery', recovery(a, p, t))
-        if 'dev_mean' in base[name] and kind not in ('zero', 'dev_mean'):
-            flatten(row, kind + '_vs_mean', recovery(loss(base[name]['dev_mean']), p, t))
+        if kind not in ('zero', 'dev_mean'):
+            flatten(row, kind + '_recovery', recovery(m, p, t))
+            flatten(row, kind + '_vs_zero', recovery(a, p, t))
         if kind == 'route':
             u = loss(base[name]['uniform'])
             flatten(row, 'vs_uniform', recovery(u, p, t))
-            flatten(row, 'uniform_recovery', recovery(a, u, t))
             flatten(row, 'uniform_gain_nats', estimate(u-p))
             row['beats_uniform'] = bool(p.mean() < u.mean())
     if 'strict' not in row:
@@ -93,8 +95,10 @@ def component(name, base, test, specs):
         for k in ('strict', 'route'):
             if k in row:
                 row[k + '_pass'] = passes(gap, row[k + '_recovery'])
+                row[k + '_zero_pass'] = passes(row['zero_gap'], row[k + '_vs_zero'])
         if 'route_pass' in row:
             row['route_pass'] &= row['beats_uniform']
+            row['route_zero_pass'] &= row['beats_uniform']
         if gap < .01:
             row['outcome'] = 'weak or nonpositive lesion'
         elif row['strict_pass']:
@@ -114,28 +118,27 @@ def joint(size, base, test, n):
     t = loss(base['teacher'], n)
     a = loss(base['joint']['zero'], n)
     u = loss(base['joint']['uniform'], n)
-    results = dict(teacher=estimate(t), zero=estimate(a), uniform=estimate(u), gap=estimate(a-t))
+    m = loss(base['joint']['dev_mean'], n)
+    results = dict(teacher=estimate(t), zero=estimate(a), uniform=estimate(u),
+                   gap=estimate(m-t), zero_gap=estimate(a-t), dev_mean_nll=estimate(m),
+                   uniform_recovery=recovery(m, u, t), uniform_vs_zero=recovery(a, u, t))
     for k, arm in test['joint'].items():
         p = loss(arm, n)
         results[k + '_nll'] = estimate(p)
-        results[k] = recovery(a, p, t)
-        results[k + '_total'] = estimate(a-p, base['teacher']['uniform_logits']-t)
+        results[k] = recovery(m, p, t)
+        results[k + '_vs_zero'] = recovery(a, p, t)
+        results[k + '_total'] = estimate(m-p, base['teacher']['uniform_logits']-t)
         results[k + '_relative'] = estimate(p-t, t)
     r = loss(test['joint']['route'], n)
     p = loss(test['joint']['strict'], n)
     local = loss(test['joint']['residual_only'], n)
     positional = loss(test['joint']['without_tokens'], n)
-    results['position_increment'] = estimate(local-positional, a-t, recovery=True)
-    results['token_increment'] = estimate(positional-p, a-t, recovery=True)
-    results['route_minus_strict'] = estimate(p-r, a-t, recovery=True)
+    results['position_increment'] = estimate(local-positional, m-t, recovery=True)
+    results['token_increment'] = estimate(positional-p, m-t, recovery=True)
+    results['route_minus_strict'] = estimate(p-r, m-t, recovery=True)
+    results['gap_vs_zero'] = estimate(p-r, a-t, recovery=True)
     results['vs_uniform'] = recovery(u, r, t)
-    results['uniform_recovery'] = recovery(a, u, t)
     results['uniform_gain_nats'] = estimate(u-r)
-    m = loss(base['joint']['dev_mean'], n)
-    results['dev_mean_nll'] = estimate(m)
-    results['dev_mean_gap'] = estimate(m-t)
-    for k, arm in {'uniform': base['joint']['uniform'], **test['joint']}.items():
-        results[k+'_vs_mean'] = recovery(m, loss(arm, n), t)
     return results
 
 
@@ -186,6 +189,18 @@ def analysis(size, folder, data):
                    groups=group_effects(size, base), induction=induction(base, test),
                    dominant=dict(Counter(specs[k]['route'][0] for k in names)),
                    exact_rules=dict(Counter(specs[k]['route'][0] for k in names if specs[k]['route'][2] == 0)))
+    if (folder/'supplement.json').exists():
+        extra = read(folder/'supplement.json')
+        for k in ('all_mlp', 'both'):
+            base[k].update(extra[k])
+        summary['mean_groups'] = group_effects(size, base, 'dev_mean')
+        if size < 160:
+            matched = extra['matched']
+            ref = {k:matched[k] for k in ('zero','dev_mean','uniform')}
+            arms = {k:v for k,v in matched.items() if k not in ref}
+            summary['matched'] = joint(size, dict(base, joint=ref), dict(joint=arms), 16)
+        else:
+            summary['matched'] = summary['common']
     all_sites = base['joint' if size < 160 else 'all']
     t, a, m, u = (loss(v) for v in (base['teacher'], all_sites['zero'],
                                     all_sites['dev_mean'], all_sites['uniform']))
@@ -198,6 +213,7 @@ def analysis(size, folder, data):
     summary['strong'] = sum(not r['weak'] for r in chosen)
     for mode in ('strict', 'route'):
         summary[mode + '_pass'] = sum(r[mode + '_pass'] for r in chosen)
+        summary[mode + '_zero_pass'] = sum(r[mode + '_zero_pass'] for r in chosen)
         summary[mode + '_robust'] = sum(r[mode + '_pass'] and (r[mode + '_recovery_lo'] or 0) > .5
                                         for r in chosen)
     if size == 14:
@@ -210,8 +226,8 @@ def analysis(size, folder, data):
         a = loss(base[name]['zero'])
         m = loss(base[name]['dev_mean'])
         summary['mlp'] = dict(site=name, zero=estimate(a), dev_mean=estimate(m),
-                              strict_vs_mean=recovery(m,loss(test[name]['strict']),t), **{
-            k: recovery(a, loss(v), t) for k, v in test[name].items()})
+                              strict_vs_zero=recovery(a,loss(test[name]['strict']),t), **{
+            k: recovery(m, loss(v), t) for k, v in test[name].items()})
     (folder/'summary.json').write_text(json.dumps(summary, indent=2, allow_nan=False)+'\n')
     return summary
 
@@ -231,5 +247,5 @@ if __name__ == '__main__':
     data = locked()
     for size in args.sizes or TEST_ROWS:
         s = analysis(size, args.root / str(size), data)
-        print(size, 'joint recovery %, strict', fmt(s['joint']['strict']),
+        print(size, 'joint vs dev mean %, strict', fmt(s['joint']['strict']),
               'routing', fmt(s['joint']['route']), 'passes', s['strict_pass'], '/', s['sample'])

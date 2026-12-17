@@ -87,7 +87,8 @@ against completed reference records. A fresh run does not reuse scores.
 
 For staged research runs, use `python experiment.py 14 baseline`, then
 `census`, `fit` and `test` as separate stages. Commit the lesions before
-fit and programs before test. Then `python report.py 14` builds components.csv
+fit and programs before test. Then `python supplement.py 14` runs the matched and group comparisons.
+`python report.py 14` builds components.csv
 and summary.json. To see one specialized function run
 `python export.py 14 0.0 strict` (or route or gray). Layer and head IDs are
 zero based. `python verify.py 14` checks saved results without rerunning inference.

@@ -77,6 +77,10 @@ class Synthetic(unittest.TestCase):
                 self.assertEqual(result['sample'], 4)
                 from tables import build
                 from xml.etree import ElementTree
+                from experiment import read as read_result, save as save_result
+                report = read_result(path/'summary.json')
+                report['matched'] = report['common']
+                save_result(path/'summary.json', report)
                 build(path.parent, [14])
                 for file in ('complexity.svg','curve.svg'):
                     ElementTree.parse(path.parent/file)

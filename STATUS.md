@@ -141,3 +141,15 @@ sampling.py verifies the same 12-stratum rule exactly recovers the locked
 sizes. Next finish the 14M test, switch reporting to mean-primary with zero
 secondary and run separate matched comparisons on 16 common windows.
 The original PREDICTIONS.md numeric priors remain on their zero scale.
+
+## Updated analysis ready
+
+Primary ratios, pass counts, input contributions, and complexity plots
+now use development-mean ablation, with zero secondary. Separate plots
+for all heads through 70M and 12-head matched samples use common windows.
+Seven tests pass. 14M program test is running. Initial summaries from
+the active queue use the designated sets, with mean primary and zero
+group lesions. For each size also run `python supplement.py 14 && python
+report.py 14` (replace 14 with size) for matched interventions and mean
+group accounting. Rebuild tables after all supplements. No inference yet
+on 410M. The second forecast must be committed before it.

@@ -57,7 +57,7 @@ def complexity(folder, sizes):
                         points.append((arm, int(row[arm+'_constants']), i, row['site'],
                                        100*float(row[arm+'_recovery'])))
     fig = Plot(1060, 640, 'Recovery by fitted numeric constant count',
-               'Individual zero lesions of at least 0.01 nat. Dots show tested rules and black bars show medians.')
+               'Individual development-mean lesions of at least 0.01 nat. Dots show tested rules and black bars show medians.')
     for i, size in enumerate(sizes):
         fig.dot(42+i*90, 94, COLORS[i], str(size), 5)
         fig.text(54+i*90, 99, f'{size}M')
@@ -87,12 +87,16 @@ def complexity(folder, sizes):
     fig.save(folder/'complexity.svg')
 
 
-def curve(folder, summaries):
-    fig = Plot(1000, 548, 'Fraction of joint ablation loss recovered',
-               'Paired 95% window intervals. All heads through 70M, then 12 designated heads per model.')
+def curve(folder, summaries, section):
+    if not summaries:
+        return
+    sampled = section == 'matched'
+    fig = Plot(1000, 548, 'Fraction of development-mean ablation loss recovered',
+               ('Matched samples of 12 heads.' if sampled else 'All heads together.') +
+               ' Common 2,048 targets. Paired 95% window intervals.')
     modes = [('strict', 'Full write', '#174884'), ('route', 'Routing only', '#008678'),
              ('uniform_recovery', 'Uniform routing', '#a45302')]
-    nums = [x*100 for s in summaries for k, _, _ in modes for x in s['joint'][k] if x is not None]
+    nums = [x*100 for s in summaries for k, _, _ in modes for x in s[section][k] if x is not None]
     y, ticks = scale(min([-30]+nums)-5, max([100]+nums)+10, 128, 446, TICKS)
     for t in ticks:
         fig.text(82, y(t)+5, f'{t}%', align='end')
@@ -102,15 +106,15 @@ def curve(folder, summaries):
         fig.text(56+j*210, 102, name, 15, bold=True)
         last = None
         for i, s in enumerate(summaries):
-            x = 159+i*184+(j-1)*17
-            point, lo, hi = s['joint'][mode]
+            x = 159+i*736/max(len(summaries)-1, 1)+(j-1)*17
+            point, lo, hi = s[section][mode]
             if j == 1:
                 fig.text(x, 479, f"{s['size']}M", 17, 'middle', True)
-                fig.text(x, 500, f"{s['tokens']:,} targets", 13, 'middle')
+                fig.text(x, 500, f"{12 if sampled else s['heads']} heads", 13, 'middle')
             if point is None:
                 last = None
                 continue
-            if last and i != 3:
+            if last:
                 fig.line(*last, x, y(100*point), color, 2)
             if lo is not None:
                 fig.line(x, y(100*lo), x, y(100*hi), color, 2)
@@ -119,4 +123,4 @@ def curve(folder, summaries):
             fig.dot(x, y(100*point), color, f'{name} {point*100:.1f}%', 5)
             last = x, y(100*point)
     fig.text(32, 531, 'Vertical axis uses asinh(percent / 50). Missing interval means an unstable denominator. No head-sampling uncertainty included.', 13)
-    fig.save(folder/'curve.svg')
+    fig.save(folder/('curve.svg' if sampled else 'all_heads.svg'))
