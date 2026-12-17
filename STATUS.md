@@ -331,3 +331,9 @@ strict uninterrupted wins 0/12, all-head contribution 0.00%.
 route uninterrupted wins 12/12, all-head contribution 45.82%.
 
 Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
+
+## Record 160M additional matched and group interventions
+
+Used the frozen rules and development means. Matched data ready for paired scoring.
+
+Next run `python composition.py 160 order` then freeze order before prefix scoring.
