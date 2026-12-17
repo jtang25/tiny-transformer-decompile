@@ -247,3 +247,12 @@ Next run `python experiment.py 31 fit`, commit programs, then test.
 48 routing fits, 48 designated heads. No test scoring of programs yet.
 
 Next run `python experiment.py 31 test && python report.py 31`.
+
+## Required uniform check before size interpretation
+
+Joint all-head uniform against development mean for 14M, 31M and 70M
+is −58.5% [−63.3, −54.1], −14.4% [−18.4, −10.3] and −46.4%
+[−54.4, −37.8]. Against zero it is +23.3%, +46.5% and +61.5%.
+The direction across sizes depends on the baseline. 31M rules frozen
+at 36a4b57 and its tests in progress. Next 160M census, then the remaining
+matched and cumulative scores through 160M. No 410M forecast yet.
