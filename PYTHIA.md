@@ -109,3 +109,27 @@ and both zero (D), leaving shared attention output biases intact. Report
 the raw losses, interaction D−H−M+T and two-group Shapley contributions
 ½[(H−T)+(D−M)] and ½[(M−T)+(D−H)] as shares of D−T. Individual losses
 do not add. This allocation splits the interaction evenly by convention.
+
+## Routing floor and residual interface
+
+After 14M baselines and before any fit, add the user's routing requirement.
+A routing pass must satisfy the original zero-lesion threshold **and**
+R < U. Report the gain U−R with a paired interval, the uniform floor
+(A−U)/(A−T) and recovery above uniform (U−R)/(U−T). A lower point loss
+alone is not statistical evidence. Use the same gap guard for U−T.
+The prior routing count is judged using this stricter rule.
+
+The only neural input to rules.py is the entire incoming block residual
+x[t,c], before either learned layer norm. It includes earlier layers and
+the embedding. The strict rule outputs, for each coordinate c,
+
+    a f(x[t])[c] + b sum_{j≤t} route[t,j] z[j,c]
+
+where z = (x−mean_c x)/sqrt(var_c x + 1e−5), with population variance,
+and f is x, z, sign(z) or z times the indicator |z|≥3. The MLP uses b=0.
+No trainable normalization, learned projection or fitted direction.
+Both gains are shared by all channels. Least squares uses inner products
+during fitting only. Routing sees IDs and positions only, with no residual
+access. The gray offset arm adds a fitted four-sparse constant vector.
+The dense mean control is also learned and never counted. No fitted
+projection arm is used.

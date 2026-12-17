@@ -55,3 +55,11 @@ before 410M.
 On 8192 targets, teacher 4.817861 nats, all 24 heads zero 7.610637,
 uniform routes 6.961228. Designated baselines progressing on 70M then
 31M and 160M. Next supplemental 14M census, then fit and commit.
+
+## Reporting and uniform floor
+
+User tightened routing before fitting. A passing routing replacement must
+also beat uniform. report.py now computes both denominators, paired intervals
+and per-site tables. PYTHIA.md spells out every residual access. 14M uniform
+recovers 23.25% of zero gap. 70M baseline still running. Next complete the
+baseline queue, then census, fit, freeze, test, and run `python report.py 14`.
