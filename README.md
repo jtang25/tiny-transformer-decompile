@@ -72,3 +72,22 @@ I may run out of usage mid-run and resume hours later in a fresh session, possib
 \- Keep training runs short and checkpointed, and push artifacts small enough for git (or note how to regenerate them).\
 \- Never leave anything important only on this machine.
 ```
+
+## Working instructions
+
+The active evaluation contract is [PYTHIA.md](PYTHIA.md). See the
+[pre-fit predictions](PREDICTIONS.md) and [resume log](STATUS.md).
+Run `./reproduce.sh 14` for one size or `./reproduce.sh` for the suite on
+Linux x86-64 with Python 3.12 and two CPU cores. The first run needs
+network access and disk space for PyTorch and the pinned model files.
+Replays have a separate directory under work/. Set RUN_DIR to that same
+directory to resume interrupted evaluations with unchanged code. The
+exact-logit test uses HF eager attention. Replays check per-window losses
+against completed reference records. A fresh run does not reuse scores.
+
+For staged research runs, use `python experiment.py 14 baseline`, then
+`census`, `fit` and `test` as separate stages. Commit the lesions before
+fit and programs before test. Then `python report.py 14` builds components.csv
+and summary.json. To see one specialized function run
+`python export.py 14 0.0 strict` (or route or gray). Layer and head IDs are
+zero based. `python verify.py 14` checks saved results without rerunning inference.

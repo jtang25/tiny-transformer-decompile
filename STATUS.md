@@ -73,3 +73,14 @@ and checks exact equivalence on example inputs. report.py includes numeric
 constant, discrete choice and LOC counts. Five tests pass. No change to
 the frozen 14M baseline. Next finish 70M, 31M and 160M designated baselines,
 then census/fit/test for each. Add the complexity plot and verify reports.
+
+## Reproduction harness
+
+Use `./reproduce.sh 14` (or a list of sizes) for a separate replay. Full
+suite still awaits the conditional forecast before 410M. Seven tests
+passed, including synthetic end-to-end lesion arithmetic, cached vs full
+downstream recomputation, reports and valid SVG. No real program fits yet.
+70M is finishing designated baselines. 31M and 160M run next, then the
+smaller-model census/fit/test stages. For a new session follow the newest
+entry below. Use `python tables.py 14` after a completed report, adding
+sizes as they finish. Keep each first-time fit committed before its test.
