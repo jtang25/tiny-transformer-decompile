@@ -553,6 +553,125 @@
       -0.5413899592993631
     ]
   },
+  "single": {
+    "strict": {
+      "vs_mean": [
+        -0.388209403571534,
+        -0.4310675821639216,
+        -0.3516708116057238
+      ],
+      "vs_zero": [
+        0.003660035785984013,
+        0.0016930295257593074,
+        0.00550481323715661
+      ],
+      "types": {
+        "long_tail": {
+          "n": 11,
+          "wins": 2,
+          "positive_ci": 0
+        },
+        "uniform": {
+          "n": 9,
+          "wins": 1,
+          "positive_ci": 1
+        },
+        "self": {
+          "n": 1,
+          "wins": 0,
+          "positive_ci": 0
+        },
+        "recent": {
+          "n": 2,
+          "wins": 0,
+          "positive_ci": 0
+        },
+        "previous": {
+          "n": 1,
+          "wins": 0,
+          "positive_ci": 0
+        }
+      }
+    },
+    "route": {
+      "vs_mean": [
+        0.13865267592895006,
+        0.07890870864157,
+        0.1926045286596177
+      ],
+      "vs_zero": [
+        0.3817973283909067,
+        0.34977212705579463,
+        0.4126196710474417
+      ],
+      "types": {
+        "long_tail": {
+          "n": 11,
+          "wins": 9,
+          "positive_ci": 8
+        },
+        "uniform": {
+          "n": 9,
+          "wins": 0,
+          "positive_ci": 0
+        },
+        "self": {
+          "n": 1,
+          "wins": 1,
+          "positive_ci": 1
+        },
+        "recent": {
+          "n": 2,
+          "wins": 2,
+          "positive_ci": 2
+        },
+        "previous": {
+          "n": 1,
+          "wins": 1,
+          "positive_ci": 1
+        }
+      }
+    },
+    "gray": {
+      "vs_mean": [
+        -0.30073253577468667,
+        -0.3348876395950075,
+        -0.2706954615024131
+      ],
+      "vs_zero": [
+        0.06644357485871433,
+        0.058743580394288966,
+        0.07435449434258334
+      ],
+      "types": {
+        "long_tail": {
+          "n": 11,
+          "wins": 2,
+          "positive_ci": 0
+        },
+        "uniform": {
+          "n": 9,
+          "wins": 1,
+          "positive_ci": 1
+        },
+        "self": {
+          "n": 1,
+          "wins": 0,
+          "positive_ci": 0
+        },
+        "recent": {
+          "n": 2,
+          "wins": 0,
+          "positive_ci": 0
+        },
+        "previous": {
+          "n": 1,
+          "wins": 0,
+          "positive_ci": 0
+        }
+      }
+    }
+  },
   "sample": 24,
   "beats_uniform": 22,
   "beats_uniform_ci": 20,

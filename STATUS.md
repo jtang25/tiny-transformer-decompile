@@ -173,3 +173,14 @@ Next run `python experiment.py 70 fit`, commit programs, then test.
 48 routing fits, 48 designated heads. No test scoring of programs yet.
 
 Next run `python experiment.py 70 test && python report.py 70`.
+
+## 14M held-out details
+
+Now in results/RESULTS.md, rules.csv and complexity.svg. Single-head
+recovery (ratio after averaging CE, vs dev mean) strict −38.8%, routing
+13.9%, gray −30.1%. Joint −114.3%, −51.1%, −80.7%. Only L0H2 had a
+positive lower bound on individual strict gain. Dev-selected MLP 0 strict
+−42.1%. Standalone 7.489 nats, 55.4% over teacher. L3H3 blocking earlier
+continuations added 0.520 nats on repeats versus 0.083 blocking matches.
+70M test in progress, then 31M and 160M. Next finish these, run the
+supplements for matched/group results, rebuild tables and forecast 410M.

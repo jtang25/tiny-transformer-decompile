@@ -114,6 +114,18 @@ def build(folder, sizes):
           [[size(s),fmt(s['joint']['gray']),count(s,'gray'),fmt(s['joint']['gray_vs_zero']),fmt(s['joint']['mean']),fmt(s['joint']['mean_vs_zero']),
             val(s['joint']['gray_nll']),val(s['joint']['mean_nll'])] for s in summaries],
           'Gray adds four fitted coordinate offsets per head. Mean stores a dense vector per head. Neither enters the strict count.')
+    table('One head at a time', ['Size','Arm','Mean recovery %','Zero recovery %','Joint mean %','Joint zero %'],
+          [[size(s),k,fmt(s['single'][k]['vs_mean']),fmt(s['single'][k]['vs_zero']),
+            fmt(s['joint'][k]),fmt(s['joint'][k+'_vs_zero'])] for s in summaries for k in MODES],
+          'For the single-site diagnostic, first average the CE of separate interventions over the designated heads, then form the ratio. '
+          'This describes one uniformly drawn head. Joint replaces the whole set in a single forward pass.')
+    table('Which types beat the development mean?',
+          ['Size','Dominant term','Tested','Strict','Routing','Gray'],
+          [[size(s),name,info['n'],*[str(s['single'][k]['types'][name]['wins'])+' ('+
+            str(s['single'][k]['types'][name]['positive_ci'])+')' for k in MODES]]
+           for s in summaries for name,info in sorted(s['single']['strict']['types'].items())],
+          'Individual wins in CE. Parentheses give counts where the paired gain interval excludes zero. '
+          'These are descriptive, without multiplicity correction. The ≥50% pass criterion below is stricter.')
     table('Secondary head counts', ['Size','Tested / total','Strong','Strict passes','Routing passes',
                                   'Strict lower >50%','Routing lower >50%'],
           [[size(s),f"{s['sample']}/{s['heads']}",s['strong'],

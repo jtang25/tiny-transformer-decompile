@@ -154,6 +154,27 @@ def induction(base, test):
     return result
 
 
+def singles(base, test, specs, keys):
+    """Mean loss of a uniformly chosen single lesion, before taking the ratio."""
+    t = loss(base['teacher'])
+    def average(source, arm):
+        return np.mean([loss(source[k][arm]) for k in keys], axis=0)
+    m, a = average(base, 'dev_mean'), average(base, 'zero')
+    result = {}
+    for mode in ['strict', 'route', 'gray']:
+        p = average(test, mode)
+        types = {}
+        for k in keys:
+            name = specs[k]['route'][0]
+            group = types.setdefault(name, dict(n=0, wins=0, positive_ci=0))
+            gain = estimate(loss(base[k]['dev_mean']) - loss(test[k][mode]))
+            group['n'] += 1
+            group['wins'] += int(gain[0] > 0)
+            group['positive_ci'] += int(gain[1] > 0)
+        result[mode] = dict(vs_mean=recovery(m,p,t), vs_zero=recovery(a,p,t), types=types)
+    return result
+
+
 def analysis(size, folder, data):
     base = read(folder/'baseline.json')
     for site, arms in read(folder/'census.json').items():
@@ -207,6 +228,7 @@ def analysis(size, folder, data):
     summary['whole'] = dict(dev_mean=estimate(m), uniform=estimate(u),
                             uniform_vs_zero=recovery(a,u,t), uniform_vs_mean=recovery(m,u,t))
     chosen = [r for r in rows[:len(names)] if 'strict' in r]
+    summary['single'] = singles(base, test, specs, [r['site'] for r in chosen])
     summary['sample'] = len(chosen)
     summary['beats_uniform'] = sum(r['beats_uniform'] for r in chosen)
     summary['beats_uniform_ci'] = sum(r['uniform_gain_nats_lo'] > 0 for r in chosen)
