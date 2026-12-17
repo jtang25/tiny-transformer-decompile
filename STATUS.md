@@ -496,3 +496,9 @@ Next generate tables, check claims and finish the write-up.
 Exploratory site 2.2, strict -15.07%, routing 96.20% vs mean.
 
 Next run `python transfer.py 31`.
+
+## Check fixed previous plus recent rule on new 31M text
+
+Exploratory site 3.0, strict -6.13%, routing 98.02% vs mean.
+
+Next run `python transfer.py 70`.
