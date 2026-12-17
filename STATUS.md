@@ -114,3 +114,10 @@ Teacher 3.953603, joint zero 4.092361, uniform routing 4.160344 nats.
 Exact HF gate passed on 2 × 128.
 
 Next run `python experiment.py 14 census`.
+
+## Lock complete 14M zero census before fitting
+
+All heads zero 7.610637, all MLPs zero 11.429045, both 11.857228.
+Head share of combined loss increase 22.88% (two-group Shapley).
+
+Next run `python experiment.py 14 fit`, commit programs, then test.
