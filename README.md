@@ -77,7 +77,10 @@ I may run out of usage mid-run and resume hours later in a fresh session, possib
 
 The active evaluation contract is [PYTHIA.md](PYTHIA.md). See the
 [pre-fit predictions](PREDICTIONS.md) and [resume log](STATUS.md).
-Run `./reproduce.sh 14` for one size or `./reproduce.sh` for the suite on
+Run `./reproduce.sh --analysis` to rebuild tables, verify program exports
+and check reported claims against the saved intervention records in a
+disposable directory. This mode skips inference. To rerun inference,
+use `./reproduce.sh 14` for one size or `./reproduce.sh` for the suite on
 Linux x86-64 with Python 3.12 and two CPU cores. The first run needs
 network access and disk space for PyTorch and the pinned model files.
 Replays have a separate directory under work/. Set RUN_DIR to that same

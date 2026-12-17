@@ -1,5 +1,15 @@
 # Pythia evaluation lock
 
+## Reading this log
+
+The dated order is in Git. The amendments below preserve the earlier
+definitions and explain what changed. Later user requests supersede earlier
+ones. In the final analysis development-mean ablation is primary and zero
+is secondary. The main scaling curve uses the 12-head cumulative comparison
+on the common first 16 windows. Full-budget individual and joint results,
+the all-head series, and a fresh exploratory transfer test are separate.
+Read [the results](results/RESULTS.md) for the active denominators.
+
 This replaces the earlier toy-task plan for this study. No model training.
 Use the final, non-deduped EleutherAI Pythias pinned by SHA-256 in
 checkpoints.json. CPU float32, eval mode. Require exact elementwise agreement with Hugging Face eager logits on a

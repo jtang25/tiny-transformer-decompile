@@ -473,3 +473,11 @@ fresh transfer runs, then check the complete suite and write the synthesis.
 Strict dev cutoff 12/12, routing 12/12.
 
 Next run `python composition.py 410 prefix && python report.py 410`.
+
+## Audit replay entry point
+
+`./reproduce.sh --analysis` rebuilds tables in scratch space from recorded
+losses. Full invocation still reruns inference. Final audit validation is
+pending the last 410M prefixes, fresh transfer tests and full tables.
+Both 410M development cutoffs were 12/12. Prefix run in progress, followed
+by the five transfer tests.

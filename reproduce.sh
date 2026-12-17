@@ -10,6 +10,11 @@ export PATH="$PWD/.venv/bin:$PATH"
 python -m pip install -q -r requirements.txt
 python -m unittest test_rules test_interventions
 python inputs.py | diff - pythia_splits.json
+if [[ "${1:-}" == --analysis ]]; then
+    python audit.py
+    echo "Analysis replay finished in ${SECONDS}s"
+    exit 0
+fi
 sizes=("$@")
 if [[ $# == 0 ]]; then sizes=(14 31 70 160 410); fi
 mkdir -p work
