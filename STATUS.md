@@ -200,3 +200,9 @@ singleton and full-set losses. prefix_report.py includes the fixed dev
 cutoff, full prefix table, descriptive test stop and resampled stopping
 intervals. 14M supplement in progress, then order, push, prefix and verify.
 70M tests ongoing. Reapply this sequence at every size after supplement.
+
+## Record 14M additional matched and group interventions
+
+Used the frozen rules and development means. Matched data ready for paired scoring.
+
+Next run `python composition.py 14 order` then freeze order before prefix scoring.
