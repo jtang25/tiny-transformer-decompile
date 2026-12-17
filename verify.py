@@ -30,18 +30,28 @@ def verify(folder, size, data):
     for name in ('baseline', 'census', 'programs', 'test', 'supplement', 'order', 'prefix'):
         file = name+'.json'
         compare(read(ref/file), read(path/file), file)
+    if (ref/'transfer.json').exists():
+        from transfer import HEAD, SPEC, summary as transfer_scores
+        record = read(path/'transfer.json')
+        assert record['max_abs_logit_error'] == 0
+        assert record['spec'] == SPEC and record['site'] == '%d.%d' % HEAD[size]
+        compare(transfer_scores(record), record['scores'], 'transfer scores')
+        compare(read(ref/'transfer.json'),record,'transfer')
     before = read(ref/'summary.json')
     table = (ref/'components.csv').read_text()
+    prefixes = (ref/'prefixes.csv').read_text()
     summary = analysis(size, path, data)
     compare(before, summary, 'summary')
     if path.resolve() == ref.resolve():
         assert table == (path/'components.csv').read_text(), 'Component table is stale'
-    for section in ['joint', 'common']:
+        assert prefixes == (path/'prefixes.csv').read_text(), 'Prefix table is stale'
+    for section in ['joint', 'common', 'matched']:
         j = summary[section]
         if j['strict'][0] is not None:
             parts = [j[k][0] for k in ('residual_only', 'position_increment', 'token_increment')]
             assert abs(sum(parts)-j['strict'][0]) < 1e-8
-    assert abs(sum(summary['groups'][k][0] for k in ('head_share','mlp_share')) - 1) < 1e-8
+    for key in ('groups','mean_groups'):
+        assert abs(sum(summary[key][k][0] for k in ('head_share','mlp_share')) - 1) < 1e-8
     print(size, 'checked', summary['heads'], 'heads and', summary['mlps'], 'MLPs')
 
 

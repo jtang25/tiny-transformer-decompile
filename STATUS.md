@@ -460,3 +460,10 @@ size. New 2048-target lock and unchanged rules in transfer.py for a
 separate post hoc study, excluded from main counts. Next finish 410M
 prefix, then run `for m in 14 31 70 160 410; do python transfer.py "$m";
 done`. Build final tables, verify checks and write the synthesis.
+
+## Quantitative checks
+
+claims.py now checks pass counts, controls, induction contrasts and
+forecast errors after a full replay. tables.py and verify.py include
+transfer results once available. Next finish 410M order/prefix and the
+fresh transfer runs, then check the complete suite and write the synthesis.

@@ -28,4 +28,5 @@ for m in "${sizes[@]}"; do
     fi
 done
 python tables.py "${sizes[@]}" --root "$out"
+if [[ "${sizes[*]}" == "14 31 70 160 410" ]]; then python claims.py --root "$out"; fi
 echo "Replay finished in ${SECONDS}s"

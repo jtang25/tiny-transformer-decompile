@@ -180,6 +180,24 @@ def build(folder, sizes):
           [[name,*[f"{s['dominant'].get(name,0)} ({s['exact_rules'].get(name,0)})" for s in summaries]] for name in ROUTES],
           'All heads, including those outside the replacement samples. Parentheses count unmixed rules. '
           'Trace matches alone do not establish a causal role.')
+    if all((folder/str(m)/'transfer.json').exists() for m in sizes):
+        from export import validate
+        from inputs import config
+        rows = []
+        for m in sizes:
+            rec = read(folder/str(m)/'transfer.json')
+            s = rec['scores']
+            counts = [validate(rec['spec'],mode,config(m)['hidden_size']) for mode in ('strict','route')]
+            rows.append([f"{m}M",rec['site'],fmt(s['gap'],1,3),fmt(s['strict']),
+                         f'{counts[0][0]} / {counts[0][2]}',fmt(s['strict_zero']),
+                         fmt(s['route']),f'{counts[1][0]} / {counts[1][2]}',
+                         fmt(s['route_zero']),fmt(s['gain'],1,4)])
+        table('Exploratory transfer on 2,048 fresh targets',
+              ['Size','Site','Mean gap','Strict %','Constants / LOC','vs zero %','Routing %',
+               'Constants / LOC','vs zero %','U−R nats'], rows,
+              'Same 75% previous, 25% geometric recency mixture at every size. The full write uses 0.01 times the '
+              'local normalized residual minus 0.005 times its routed average. Chosen after the main results, '
+              'evaluated on new windows and excluded from the main samples. See transfer.json for raw losses.')
     if sizes == list(TEST_ROWS):
         from forecast import forecasts
         table('410M prediction errors', ['Measure','Forecast','Measured','Signed error'],
