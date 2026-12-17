@@ -256,3 +256,10 @@ is −58.5% [−63.3, −54.1], −14.4% [−18.4, −10.3] and −46.4%
 The direction across sizes depends on the baseline. 31M rules frozen
 at 36a4b57 and its tests in progress. Next 160M census, then the remaining
 matched and cumulative scores through 160M. No 410M forecast yet.
+
+## Record held-out 31M interventions and paired intervals
+
+Joint recovery strict -126.98%, routing 30.09%, above uniform 38.87%.
+Passes strict 0/48, routing 14/48. See results/31/summary.json and components.csv.
+
+Next run `python experiment.py 160 census`, commit it then fit.
