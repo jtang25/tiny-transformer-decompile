@@ -1,24 +1,18 @@
 # Resume here
 
-Work on main. The Pythia brief in README supersedes the toy project.
-Read PRIOR.md. Old PROTOCOL.md and splits.json remain historical.
-Verified the original data.py split hashes, 2 CPU quota and 8 GiB limit.
-No fitting or model evaluations yet. Preparing Python 3.12 .venv and checking
-availability of public checkpoints. work/ is disposable.
+Work on main. README has the current brief. PRIOR.md was read. PYTHIA.md
+replaces the historical toy protocol. Python 3.12, `python -m pip install
+-r requirements.txt`. work/ is disposable. Check the split lock with
+`python inputs.py | diff - pythia_splits.json`. 1024 fit, 512 dev and
+1536 test targets. 24, 48, 48, 12/144 and 12/384 heads. All runs CPU only.
 
-Next step is to lock Pythia token windows, ablations, sampling and metrics
-before any fit. Benchmark each checkpoint before the experiment. Commit
-a forecast based on smaller sizes before even benchmarking 410M.
+Preflight complete through 160M. Median seconds and process peak MiB per
+256-token benchmark were 14M 0.1328/473, 31M 0.2156/549, 70M 0.4164/708,
+160M 0.7687/1165. All four matched HF eager logits exactly on that batch
+after matching the order of operations in attention scaling. Recreate with
+`for m in 14 31 70 160; do python neox.py $m; done`. No fitting or held-out
+scores yet. 410M checkpoint metadata only, no forward pass.
 
-## Split and design frozen
-
-PYTHIA.md governs the study. Pinned the five checkpoint hashes and configs,
-corpus, tokenizer, 1024 fit / 512 dev / 1536 test targets and all sample
-indices. All 24 + 48 + 48 small heads, 12/144 and 12/384 large heads.
-The 14M and 70M tokenizers gave identical IDs on the corpus. Installed
-requirements and downloaded 14–160M. No forward passes or fitted numbers yet.
-
-Next implement and check CPU NeoX inference against Hugging Face, benchmark
-14–160M, freeze baseline outputs before fitting. To recreate the split run
-`python -m pip install -r requirements.txt && python inputs.py | diff - pythia_splits.json`.
-Do not run 410M before a committed forecast.
+Next implement and run teacher and intervention baselines for 14–160M,
+freeze them in Git before fitting. Keep test data out of program selection.
+Commit programs before testing and a written forecast before running 410M.
