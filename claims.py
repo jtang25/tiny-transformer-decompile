@@ -43,6 +43,36 @@ def check(root):
     for k in ['strict','routing']:
         assert abs(errors[k+' vs mean %'])>30
         assert abs(errors[k+' vs zero %'])<1
+    assert sum(r['strong'] for r in rows) == 73
+    assert sum(r['route_pass'] for r in rows) == 30
+    assert [r['composition']['strict']['count'] for r in rows] == [1,0,0,0,11]
+    assert [r['composition']['route']['count'] for r in rows] == [11,12,12,10,12]
+    for arm, peak in [('strict',.86),('route',45.82)]:
+        assert round(max(r['composition'][arm]['fraction'][0] for r in rows)*100,2) == peak
+    large = s[410]['composition']['strict']
+    assert large['dev_count'] == 12 and large['count_interval']==[0,12]
+    assert round(large['fraction'][0]*100,2)==.05
+    assert [round(v*100,2) for v in large['dev_fraction']]==[-.06,-.56,.46]
+    assert s[410]['mean_groups']['head_share'][2]<0
+    assert s[410]['mean_groups']['M'][0] > s[410]['mean_groups']['D'][0]
+    assert [round(s[14]['joint'][k][0]*100,1) for k in
+            ('residual_only','position_increment','token_increment','gray')]==[-118.1,3.7,.1,-80.7]
+    assert [round(v,3) for v in s[14]['induction']['contrast_hits']]==[.437,.363,.509]
+    assert round(s[14]['mlp']['strict'][0]*100,1)==-42.1
+    assert round(s[14]['standalone']['nll'][0],3)==7.489
+    assert round(s[14]['standalone']['relative'][0]*100,1)==55.4
+    assert round(s[14]['joint']['teacher'][0],3)==4.818
+    assert errors['Strict consecutive heads']==11
+    assert errors['strict vs mean %']==46.39 and errors['routing vs mean %']==34.87
+    assert errors['Strict cumulative share %']==errors['Routing cumulative share %']==.05
+    assert '410 census done 3809 s' in (ROOT/'results/410/census.log').read_text()
+    transfer = [read(root/str(n)/'transfer.json') for n in s]
+    assert all(r['spec']==transfer[0]['spec'] for r in transfer)
+    scores = [r['scores'] for r in transfer]
+    assert all(v['gap'][0]>=.01 and v['route'][1]>.5 and v['gain'][1]>0 for v in scores)
+    assert all(v['strict'][2]<0 for v in scores)
+    ratios = [100*v['route'][0] for v in scores]
+    assert (round(min(ratios),1),round(max(ratios),1)) == (87.4,98.0)
     print('Verified pass counts, baselines, intervention contrasts and forecast comparisons.')
 
 

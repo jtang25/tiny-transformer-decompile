@@ -532,3 +532,12 @@ tables/figures in 42 s with the environment and downloads cached. A new
 14M inference replay is running via `./reproduce.sh 14` in
 work/replay.cMNUkp41 (machine-local). Next finish the write-up, extend
 claim checks and verify the 14M replay. Everything needed is tracked.
+
+## Report and executable findings
+
+REPORT.md and README now lead with the matched cumulative result.
+claims.py checks the numerical conclusions, including both forecast
+baselines, the unchanged transfer rule, raw induction contrast, cumulative
+counts and the 410M uncertainty example. It passes against the recorded
+data. The recorded 410M census stage took 3,809 seconds, peak 4,453 MiB.
+Next check the clean 14M replay output and rerun the complete fast audit.

@@ -1,6 +1,21 @@
 # Tiny transformer decompilation
 
-See [the research log](STATUS.md) and [prior work](PRIOR.md).
+**Full writes restored at most 0.86% of the all-head development-mean
+loss gap on the cumulative curve.** Routing alone reached 45.82%. On
+separate fresh text, a [fixed routing rule](transfer_rules.py) recovered
+87.4–98.0% at one selected site per model. Its full-write analogue lost
+to the mean at all five.
+
+[Short report](REPORT.md) · [Result tables](results/RESULTS.md) ·
+[Every tested rule](results/rules.csv) · [Protocol](PYTHIA.md) ·
+[Predictions](PREDICTION.md) · [Research log](STATUS.md) · [Prior work](PRIOR.md)
+
+![Cumulative recovery by model size](results/composition.svg)
+
+Run `./reproduce.sh` for the entire CPU experiment or
+`./reproduce.sh --analysis` for the fast audit from recorded losses.
+See [working instructions](#working-instructions) for requirements,
+single-size runs and resuming.
 
 ## Current research brief
 
