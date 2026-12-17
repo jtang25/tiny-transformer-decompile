@@ -301,3 +301,12 @@ Next run `python composition.py 31 order` then freeze order before prefix scorin
 Strict dev cutoff 3/12, routing 12/12.
 
 Next run `python composition.py 31 prefix && python report.py 31`.
+
+## Verify 31M cumulative replacement and group results
+
+Matched 12-head recovery strict -101.33%, routing 32.52%.
+All heads uniform vs mean -14.35%. Mean group head share 7.93%.
+strict uninterrupted wins 0/12, all-head contribution 0.00%.
+route uninterrupted wins 12/12, all-head contribution 10.06%.
+
+Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
