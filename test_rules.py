@@ -55,6 +55,17 @@ class Programs(unittest.TestCase):
             for mode, n in [('route', 1), ('strict', 3), ('gray', 11)]:
                 self.assertEqual(validate(spec, mode, 16)[0], n)
 
+    def test_transfer_programs(self):
+        from rules import routing
+        from transfer import SPEC
+        from transfer_rules import previous_and_recent, full_write
+        for width in (128, 256, 512, 768, 1024):
+            ids = torch.arange(128).expand(2, -1)
+            x = torch.randn(2, 128, width)
+            torch.testing.assert_close(previous_and_recent(ids), routing(SPEC['route'], ids),
+                                       atol=0, rtol=0)
+            torch.testing.assert_close(full_write(ids, x), full(SPEC, ids, x), atol=0, rtol=0)
+
     def test_normalized(self):
         for prefix in ([], [1, 2, 1], [187]):
             self.assertAlmostEqual(sum(probability(prefix, i) for i in range(VOCAB)), 1)

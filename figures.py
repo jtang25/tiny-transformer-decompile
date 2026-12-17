@@ -152,7 +152,8 @@ def composition_curve(folder, summaries):
             point, lo, hi = info['fraction']
             if j == 0:
                 fig.text(center, 454, f"{s['size']}M", 17, 'middle', True)
-            fig.text(center, 512+j*28, f"{info['count']} / 12", 15, 'middle', True, color)
+            percent = '—' if point is None else f'{100*point:.2f}%'
+            fig.text(center, 512+j*28, f"{percent} ({info['count']}/12)", 15, 'middle', True, color)
             if point is None:
                 last = None
                 continue
@@ -164,7 +165,7 @@ def composition_curve(folder, summaries):
                     fig.line(x-5, y(100*bound), x+5, y(100*bound), color, 2)
             fig.dot(x, y(100*point), color, f'{label} {point*100:.2f}%', 6)
             last = x, y(100*point)
-    fig.text(28, 482, 'Consecutive winning prefixes', bold=True)
+    fig.text(28, 482, 'Restored share (consecutive winning prefixes)', bold=True)
     fig.text(28, 584, 'Descriptive stopping on test. Whiskers repeat the stopping rule in each window bootstrap sample.', 14)
     fig.text(28, 607, 'The fixed development cutoff and its test result are reported alongside this curve. Routing must also beat uniform.', 14)
     fig.save(folder/'composition.svg')

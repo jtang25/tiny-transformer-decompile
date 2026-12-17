@@ -18,59 +18,72 @@
 <text x="56" y="100" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Full write</text>
 <text x="28" y="512" font-size="14" fill="#174884" text-anchor="start" font-weight="bold">Full write</text>
 <text x="195.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">14M</text>
-<text x="195.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">1 / 12</text>
+<text x="195.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0.86% (1/12)</text>
 <line x1="183.0" y1="422.7917307117204" x2="183.0" y2="409.75017534171127" stroke="#174884" stroke-width="2"/>
 <line x1="178.0" y1="422.7917307117204" x2="188.0" y2="422.7917307117204" stroke="#174884" stroke-width="2"/>
 <line x1="178.0" y1="409.75017534171127" x2="188.0" y2="409.75017534171127" stroke="#174884" stroke-width="2"/>
 <circle cx="183.00" cy="418.97" r="6" fill="#174884" opacity=".8"><title>Full write 0.86%</title></circle>
-<text x="425.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">31M</text>
-<text x="425.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0 / 12</text>
-<line x1="183.0" y1="418.96586624716684" x2="413.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="413.0" y1="423.0" x2="413.0" y2="418.83658168095707" stroke="#174884" stroke-width="2"/>
-<line x1="408.0" y1="423.0" x2="418.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="408.0" y1="418.83658168095707" x2="418.0" y2="418.83658168095707" stroke="#174884" stroke-width="2"/>
-<circle cx="413.00" cy="423.00" r="6" fill="#174884" opacity=".8"><title>Full write 0.00%</title></circle>
-<text x="655.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">70M</text>
-<text x="655.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0 / 12</text>
-<line x1="413.0" y1="423.0" x2="643.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="643.0" y1="423.0" x2="643.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="638.0" y1="423.0" x2="648.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="638.0" y1="423.0" x2="648.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<circle cx="643.00" cy="423.00" r="6" fill="#174884" opacity=".8"><title>Full write 0.00%</title></circle>
-<text x="885.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">160M</text>
-<text x="885.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0 / 12</text>
-<line x1="643.0" y1="423.0" x2="873.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="873.0" y1="423.0" x2="873.0" y2="422.1808342621044" stroke="#174884" stroke-width="2"/>
+<text x="367.5" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">31M</text>
+<text x="367.5" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0.00% (0/12)</text>
+<line x1="183.0" y1="418.96586624716684" x2="355.5" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="355.5" y1="423.0" x2="355.5" y2="418.83658168095707" stroke="#174884" stroke-width="2"/>
+<line x1="350.5" y1="423.0" x2="360.5" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="350.5" y1="418.83658168095707" x2="360.5" y2="418.83658168095707" stroke="#174884" stroke-width="2"/>
+<circle cx="355.50" cy="423.00" r="6" fill="#174884" opacity=".8"><title>Full write 0.00%</title></circle>
+<text x="540.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">70M</text>
+<text x="540.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0.00% (0/12)</text>
+<line x1="355.5" y1="423.0" x2="528.0" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="528.0" y1="423.0" x2="528.0" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="523.0" y1="423.0" x2="533.0" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="523.0" y1="423.0" x2="533.0" y2="423.0" stroke="#174884" stroke-width="2"/>
+<circle cx="528.00" cy="423.00" r="6" fill="#174884" opacity=".8"><title>Full write 0.00%</title></circle>
+<text x="712.5" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">160M</text>
+<text x="712.5" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0.00% (0/12)</text>
+<line x1="528.0" y1="423.0" x2="700.5" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="700.5" y1="423.0" x2="700.5" y2="422.1808342621044" stroke="#174884" stroke-width="2"/>
+<line x1="695.5" y1="423.0" x2="705.5" y2="423.0" stroke="#174884" stroke-width="2"/>
+<line x1="695.5" y1="422.1808342621044" x2="705.5" y2="422.1808342621044" stroke="#174884" stroke-width="2"/>
+<circle cx="700.50" cy="423.00" r="6" fill="#174884" opacity=".8"><title>Full write 0.00%</title></circle>
+<text x="885.0" y="454" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">410M</text>
+<text x="885.0" y="512" font-size="15" fill="#174884" text-anchor="middle" font-weight="bold">0.05% (11/12)</text>
+<line x1="700.5" y1="423.0" x2="873.0" y2="422.7514773319869" stroke="#174884" stroke-width="2"/>
+<line x1="873.0" y1="423.0" x2="873.0" y2="420.8358945663451" stroke="#174884" stroke-width="2"/>
 <line x1="868.0" y1="423.0" x2="878.0" y2="423.0" stroke="#174884" stroke-width="2"/>
-<line x1="868.0" y1="422.1808342621044" x2="878.0" y2="422.1808342621044" stroke="#174884" stroke-width="2"/>
-<circle cx="873.00" cy="423.00" r="6" fill="#174884" opacity=".8"><title>Full write 0.00%</title></circle>
+<line x1="868.0" y1="420.8358945663451" x2="878.0" y2="420.8358945663451" stroke="#174884" stroke-width="2"/>
+<circle cx="873.00" cy="422.75" r="6" fill="#174884" opacity=".8"><title>Full write 0.05%</title></circle>
 <circle cx="252.00" cy="95.00" r="6" fill="#008678" opacity=".8"><title>Routing only</title></circle>
 <text x="266" y="100" font-size="15" fill="#14293c" text-anchor="start" font-weight="bold">Routing only</text>
 <text x="28" y="540" font-size="14" fill="#008678" text-anchor="start" font-weight="bold">Routing only</text>
-<text x="195.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">11 / 12</text>
+<text x="195.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">35.48% (11/12)</text>
 <line x1="207.0" y1="278.26418869016356" x2="207.0" y2="227.70227353543626" stroke="#008678" stroke-width="2"/>
 <line x1="202.0" y1="278.26418869016356" x2="212.0" y2="278.26418869016356" stroke="#008678" stroke-width="2"/>
 <line x1="202.0" y1="227.70227353543626" x2="212.0" y2="227.70227353543626" stroke="#008678" stroke-width="2"/>
 <circle cx="207.00" cy="256.24" r="6" fill="#008678" opacity=".8"><title>Routing only 35.48%</title></circle>
-<text x="425.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">12 / 12</text>
-<line x1="207.0" y1="256.2448394667198" x2="437.0" y2="375.717747901469" stroke="#008678" stroke-width="2"/>
-<line x1="437.0" y1="389.62615022432215" x2="437.0" y2="362.40585609014727" stroke="#008678" stroke-width="2"/>
-<line x1="432.0" y1="389.62615022432215" x2="442.0" y2="389.62615022432215" stroke="#008678" stroke-width="2"/>
-<line x1="432.0" y1="362.40585609014727" x2="442.0" y2="362.40585609014727" stroke="#008678" stroke-width="2"/>
-<circle cx="437.00" cy="375.72" r="6" fill="#008678" opacity=".8"><title>Routing only 10.06%</title></circle>
-<text x="655.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">12 / 12</text>
-<line x1="437.0" y1="375.717747901469" x2="667.0" y2="207.64800680853133" stroke="#008678" stroke-width="2"/>
-<line x1="667.0" y1="269.64548954834186" x2="667.0" y2="143.37037037037038" stroke="#008678" stroke-width="2"/>
-<line x1="662.0" y1="269.64548954834186" x2="672.0" y2="269.64548954834186" stroke="#008678" stroke-width="2"/>
-<line x1="662.0" y1="143.37037037037038" x2="672.0" y2="143.37037037037038" stroke="#008678" stroke-width="2"/>
-<circle cx="667.00" cy="207.65" r="6" fill="#008678" opacity=".8"><title>Routing only 45.82%</title></circle>
-<text x="885.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">10 / 12</text>
-<line x1="667.0" y1="207.64800680853133" x2="897.0" y2="419.80255558560197" stroke="#008678" stroke-width="2"/>
-<line x1="897.0" y1="423.0" x2="897.0" y2="415.42549515270196" stroke="#008678" stroke-width="2"/>
-<line x1="892.0" y1="423.0" x2="902.0" y2="423.0" stroke="#008678" stroke-width="2"/>
-<line x1="892.0" y1="415.42549515270196" x2="902.0" y2="415.42549515270196" stroke="#008678" stroke-width="2"/>
-<circle cx="897.00" cy="419.80" r="6" fill="#008678" opacity=".8"><title>Routing only 0.68%</title></circle>
-<text x="28" y="482" font-size="14" fill="#14293c" text-anchor="start" font-weight="bold">Consecutive winning prefixes</text>
+<text x="367.5" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">10.06% (12/12)</text>
+<line x1="207.0" y1="256.2448394667198" x2="379.5" y2="375.717747901469" stroke="#008678" stroke-width="2"/>
+<line x1="379.5" y1="389.62615022432215" x2="379.5" y2="362.40585609014727" stroke="#008678" stroke-width="2"/>
+<line x1="374.5" y1="389.62615022432215" x2="384.5" y2="389.62615022432215" stroke="#008678" stroke-width="2"/>
+<line x1="374.5" y1="362.40585609014727" x2="384.5" y2="362.40585609014727" stroke="#008678" stroke-width="2"/>
+<circle cx="379.50" cy="375.72" r="6" fill="#008678" opacity=".8"><title>Routing only 10.06%</title></circle>
+<text x="540.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">45.82% (12/12)</text>
+<line x1="379.5" y1="375.717747901469" x2="552.0" y2="207.64800680853133" stroke="#008678" stroke-width="2"/>
+<line x1="552.0" y1="269.64548954834186" x2="552.0" y2="143.37037037037038" stroke="#008678" stroke-width="2"/>
+<line x1="547.0" y1="269.64548954834186" x2="557.0" y2="269.64548954834186" stroke="#008678" stroke-width="2"/>
+<line x1="547.0" y1="143.37037037037038" x2="557.0" y2="143.37037037037038" stroke="#008678" stroke-width="2"/>
+<circle cx="552.00" cy="207.65" r="6" fill="#008678" opacity=".8"><title>Routing only 45.82%</title></circle>
+<text x="712.5" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">0.68% (10/12)</text>
+<line x1="552.0" y1="207.64800680853133" x2="724.5" y2="419.80255558560197" stroke="#008678" stroke-width="2"/>
+<line x1="724.5" y1="423.0" x2="724.5" y2="415.42549515270196" stroke="#008678" stroke-width="2"/>
+<line x1="719.5" y1="423.0" x2="729.5" y2="423.0" stroke="#008678" stroke-width="2"/>
+<line x1="719.5" y1="415.42549515270196" x2="729.5" y2="415.42549515270196" stroke="#008678" stroke-width="2"/>
+<circle cx="724.50" cy="419.80" r="6" fill="#008678" opacity=".8"><title>Routing only 0.68%</title></circle>
+<text x="885.0" y="540" font-size="15" fill="#008678" text-anchor="middle" font-weight="bold">0.73% (12/12)</text>
+<line x1="724.5" y1="419.80255558560197" x2="897.0" y2="419.5509148929502" stroke="#008678" stroke-width="2"/>
+<line x1="897.0" y1="422.44518727866523" x2="897.0" y2="416.1059604580778" stroke="#008678" stroke-width="2"/>
+<line x1="892.0" y1="422.44518727866523" x2="902.0" y2="422.44518727866523" stroke="#008678" stroke-width="2"/>
+<line x1="892.0" y1="416.1059604580778" x2="902.0" y2="416.1059604580778" stroke="#008678" stroke-width="2"/>
+<circle cx="897.00" cy="419.55" r="6" fill="#008678" opacity=".8"><title>Routing only 0.73%</title></circle>
+<text x="28" y="482" font-size="14" fill="#14293c" text-anchor="start" font-weight="bold">Restored share (consecutive winning prefixes)</text>
 <text x="28" y="584" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">Descriptive stopping on test. Whiskers repeat the stopping rule in each window bootstrap sample.</text>
 <text x="28" y="607" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">The fixed development cutoff and its test result are reported alongside this curve. Routing must also beat uniform.</text>
 </svg>

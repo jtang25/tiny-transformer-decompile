@@ -520,3 +520,15 @@ Next run `python transfer.py 410`.
 Exploratory site 5.2, strict -12.97%, routing 95.14% vs mean.
 
 Next finish tables, checks and report.
+
+## All measurement stages complete
+
+results/RESULTS.md includes all five sizes, paired intervals, forecast
+errors, readability, transfer and group controls. Fresh fixed routing
+recovered 87.4–98.0% on the five exploratory sites. Full writes missed
+mean on all five. transfer_rules.py is a compact, equivalence-tested copy.
+`./reproduce.sh --analysis` passed all ten unit tests and regenerated all
+tables/figures in 42 s with the environment and downloads cached. A new
+14M inference replay is running via `./reproduce.sh 14` in
+work/replay.cMNUkp41 (machine-local). Next finish the write-up, extend
+claim checks and verify the 14M replay. Everything needed is tracked.

@@ -202,7 +202,7 @@ def analysis(size, folder, data):
             if k.endswith('_kl'):
                 assert v >= -1e-4, (r['site'], k, v)
     with (folder/'components.csv').open('w') as f:
-        writer = csv.DictWriter(f, fieldnames=list(dict.fromkeys(k for row in rows for k in row)))
+        writer = csv.DictWriter(f, lineterminator='\n', fieldnames=list(dict.fromkeys(k for row in rows for k in row)))
         writer.writeheader()
         writer.writerows(rows)
     summary = dict(size=size, tokens=128 * TEST_ROWS[size], heads=len(names), mlps=len(mlps),

@@ -10,6 +10,8 @@
 <text x="234" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">70M</text>
 <circle cx="312.00" cy="94.00" r="5" fill="#a3396b" opacity=".8"><title>160</title></circle>
 <text x="324" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">160M</text>
+<circle cx="402.00" cy="94.00" r="5" fill="#663db0" opacity=".8"><title>410</title></circle>
+<text x="414" y="99" font-size="14" fill="#14293c" text-anchor="start" font-weight="normal">410M</text>
 <text x="1025" y="99" font-size="14" fill="#14293c" text-anchor="end" font-weight="bold">Percent of ablation loss recovered</text>
 <text x="70" y="494.9895785639795" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-1000</text>
 <text x="70" y="451.0941082579533" font-size="14" fill="#14293c" text-anchor="end" font-weight="normal">-500</text>
@@ -40,7 +42,7 @@
 <text x="231.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">2</text>
 <text x="231.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 0</text>
 <text x="328.33333333333337" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">3</text>
-<text x="328.33333333333337" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 67</text>
+<text x="328.33333333333337" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 68</text>
 <circle cx="297.53" cy="333.88" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · -78.31%</title></circle>
 <circle cx="330.09" cy="265.31" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · -7.58%</title></circle>
 <circle cx="300.17" cy="248.97" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · 5.31%</title></circle>
@@ -108,7 +110,8 @@
 <circle cx="319.53" cy="369.52" r="4" fill="#a45302" opacity=".8"><title>70M 3.7 · -145.91%</title></circle>
 <circle cx="352.09" cy="278.12" r="4" fill="#a3396b" opacity=".8"><title>160M 0.2 · -18.01%</title></circle>
 <circle cx="322.17" cy="280.88" r="4" fill="#a3396b" opacity=".8"><title>160M 4.5 · -20.34%</title></circle>
-<line x1="296.33333333333337" y1="281.3345830622549" x2="360.33333333333337" y2="281.3345830622549" stroke="#0d1b27" stroke-width="3"/>
+<circle cx="354.73" cy="214.93" r="4" fill="#663db0" opacity=".8"><title>410M 14.8 · 34.37%</title></circle>
+<line x1="296.33333333333337" y1="281.10608441476415" x2="360.33333333333337" y2="281.10608441476415" stroke="#0d1b27" stroke-width="3"/>
 <text x="552" y="136" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">Routing only</text>
 <line x1="406" y1="489.9895785639795" x2="698" y2="489.9895785639795" stroke="#d7dfe2" stroke-width="1"/>
 <line x1="406" y1="446.0941082579533" x2="698" y2="446.0941082579533" stroke="#d7dfe2" stroke-width="1"/>
@@ -121,7 +124,7 @@
 <text x="479.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">0</text>
 <text x="479.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 0</text>
 <text x="625.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">1</text>
-<text x="625.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 72</text>
+<text x="625.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 73</text>
 <circle cx="594.20" cy="190.84" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · 60.44%</title></circle>
 <circle cx="626.76" cy="195.09" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · 55.32%</title></circle>
 <circle cx="596.84" cy="336.56" r="4" fill="#2455a6" opacity=".8"><title>14M 0.2 · -82.32%</title></circle>
@@ -194,7 +197,8 @@
 <circle cx="654.04" cy="239.53" r="4" fill="#a3396b" opacity=".8"><title>160M 0.2 · 12.88%</title></circle>
 <circle cx="624.12" cy="232.92" r="4" fill="#a3396b" opacity=".8"><title>160M 4.5 · 18.33%</title></circle>
 <circle cx="594.20" cy="207.53" r="4" fill="#a3396b" opacity=".8"><title>160M 5.1 · 41.69%</title></circle>
-<line x1="593.0" y1="207.3081697812757" x2="657.0" y2="207.3081697812757" stroke="#0d1b27" stroke-width="3"/>
+<circle cx="626.76" cy="178.42" r="4" fill="#663db0" opacity=".8"><title>410M 14.8 · 77.04%</title></circle>
+<line x1="593.0" y1="207.09167954106374" x2="657.0" y2="207.09167954106374" stroke="#0d1b27" stroke-width="3"/>
 <text x="873" y="136" font-size="17" fill="#14293c" text-anchor="middle" font-weight="bold">Write + gray offsets</text>
 <line x1="727" y1="489.9895785639795" x2="1019" y2="489.9895785639795" stroke="#d7dfe2" stroke-width="1"/>
 <line x1="727" y1="446.0941082579533" x2="1019" y2="446.0941082579533" stroke="#d7dfe2" stroke-width="1"/>
@@ -216,7 +220,7 @@
 <text x="873.0" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">10</text>
 <text x="873.0" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 0</text>
 <text x="970.3333333333334" y="548" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">11</text>
-<text x="970.3333333333334" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 67</text>
+<text x="970.3333333333334" y="568" font-size="12" fill="#14293c" text-anchor="middle" font-weight="normal">n = 68</text>
 <circle cx="939.53" cy="321.22" r="4" fill="#2455a6" opacity=".8"><title>14M 0.0 · -61.23%</title></circle>
 <circle cx="972.09" cy="263.54" r="4" fill="#2455a6" opacity=".8"><title>14M 0.1 · -6.18%</title></circle>
 <circle cx="942.17" cy="252.96" r="4" fill="#2455a6" opacity=".8"><title>14M 0.3 · 2.17%</title></circle>
@@ -284,7 +288,8 @@
 <circle cx="961.53" cy="366.82" r="4" fill="#a45302" opacity=".8"><title>70M 3.7 · -139.48%</title></circle>
 <circle cx="994.09" cy="278.25" r="4" fill="#a3396b" opacity=".8"><title>160M 0.2 · -18.12%</title></circle>
 <circle cx="964.17" cy="280.76" r="4" fill="#a3396b" opacity=".8"><title>160M 4.5 · -20.24%</title></circle>
-<line x1="938.3333333333334" y1="281.27428445195983" x2="1002.3333333333334" y2="281.27428445195983" stroke="#0d1b27" stroke-width="3"/>
+<circle cx="996.73" cy="210.97" r="4" fill="#663db0" opacity=".8"><title>410M 14.8 · 38.21%</title></circle>
+<line x1="938.3333333333334" y1="281.0193846989524" x2="1002.3333333333334" y2="281.0193846989524" stroke="#0d1b27" stroke-width="3"/>
 <text x="535" y="596" font-size="16" fill="#14293c" text-anchor="middle" font-weight="bold">Fitted numeric constants per rule</text>
 <text x="32" y="623" font-size="13" fill="#14293c" text-anchor="start" font-weight="normal">Vertical axis uses asinh(percent / 50). Horizontal jitter separates points. Choices of rule type are counted separately.</text>
 </svg>

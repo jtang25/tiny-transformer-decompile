@@ -12,7 +12,7 @@ MODES = ('strict', 'route', 'gray')
 def long_table(folder, sizes):
     totals = {}
     with (folder/'rules.csv').open('w') as f:
-        out = csv.writer(f)
+        out = csv.writer(f, lineterminator='\n')
         out.writerow(['size_M', 'site', 'arm', 'recovery', 'numeric_constants', 'loc', 'recovery_vs_zero',
                       'discrete_choices', 'lo', 'hi', 'gap', 'vs_uniform', 'weak', 'outcome',
                       'local_rule', 'routing_rule'])

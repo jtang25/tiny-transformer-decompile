@@ -69,7 +69,7 @@ def composition_summary(size, folder, base):
                             dev_count=cutoff, dev_fraction=fixed(cutoff),
                             all_head_gap=estimate(denominator))
     with (folder/'prefixes.csv').open('w') as f:
-        csvout = csv.DictWriter(f,fieldnames=list(dict.fromkeys(k for row in table for k in row)))
+        csvout = csv.DictWriter(f,lineterminator='\n',fieldnames=list(dict.fromkeys(k for row in table for k in row)))
         csvout.writeheader()
         csvout.writerows(table)
     return result
