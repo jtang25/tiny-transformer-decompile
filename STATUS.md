@@ -107,3 +107,10 @@ and all-head joint get mean lesions. All sizes report uniform against zero
 and dev mean. Every rule also has both denominators. Seven tests passed.
 31M designated baseline committed. 160M in progress. Next run the updated
 census stage starting with 14M, freeze on main, then fit/test as above.
+
+## Freeze 160M designated baselines
+
+Teacher 3.953603, joint zero 4.092361, uniform routing 4.160344 nats.
+Exact HF gate passed on 2 × 128.
+
+Next run `python experiment.py 14 census`.
