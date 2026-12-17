@@ -383,3 +383,9 @@ forecast.py calculates signed errors from the original numeric priors
 and the conditional prediction. Tables include bootstrap count intervals,
 the MLP and standalone controls. 410M census running. Next complete it
 before fitting and committing the 410M rules. Four smaller sizes verified.
+
+## Save 410M zero census through 64 of 384 heads
+
+All dev mean reference interventions computed. Individual zeros 64/384.
+Resume via `python experiment.py 410 census` if interrupted, then
+commit census.json and fit. Programs for 410M are not fitted yet.
