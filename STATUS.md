@@ -153,3 +153,10 @@ group lesions. For each size also run `python supplement.py 14 && python
 report.py 14` (replace 14 with size) for matched interventions and mean
 group accounting. Rebuild tables after all supplements. No inference yet
 on 410M. The second forecast must be committed before it.
+
+## Record held-out 14M interventions and paired intervals
+
+Joint recovery strict -114.33%, routing -51.10%, above uniform 4.69%.
+Passes strict 0/24, routing 9/24. See results/14/summary.json and components.csv.
+
+Next run `python experiment.py 70 census`, commit it then fit.
