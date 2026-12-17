@@ -79,6 +79,8 @@ def component(name, base, test, specs):
         row[kind + '_agreement'] = arm['agreement']
         if kind != 'zero':
             flatten(row, kind + '_recovery', recovery(a, p, t))
+        if 'dev_mean' in base[name] and kind not in ('zero', 'dev_mean'):
+            flatten(row, kind + '_vs_mean', recovery(loss(base[name]['dev_mean']), p, t))
         if kind == 'route':
             u = loss(base[name]['uniform'])
             flatten(row, 'vs_uniform', recovery(u, p, t))
@@ -129,6 +131,11 @@ def joint(size, base, test, n):
     results['vs_uniform'] = recovery(u, r, t)
     results['uniform_recovery'] = recovery(a, u, t)
     results['uniform_gain_nats'] = estimate(u-r)
+    m = loss(base['joint']['dev_mean'], n)
+    results['dev_mean_nll'] = estimate(m)
+    results['dev_mean_gap'] = estimate(m-t)
+    for k, arm in {'uniform': base['joint']['uniform'], **test['joint']}.items():
+        results[k+'_vs_mean'] = recovery(m, loss(arm, n), t)
     return results
 
 
@@ -145,7 +152,9 @@ def induction(base, test):
 
 
 def analysis(size, folder, data):
-    base = read(folder/'baseline.json') | read(folder/'census.json')
+    base = read(folder/'baseline.json')
+    for site, arms in read(folder/'census.json').items():
+        base.setdefault(site, {}).update(arms)
     specs, test = read(folder/'programs.json'), read(folder/'test.json')
     cfg = config(size)
     names = [f'{i}.{h}' for i in range(cfg['num_hidden_layers'])
@@ -177,6 +186,11 @@ def analysis(size, folder, data):
                    groups=group_effects(size, base), induction=induction(base, test),
                    dominant=dict(Counter(specs[k]['route'][0] for k in names)),
                    exact_rules=dict(Counter(specs[k]['route'][0] for k in names if specs[k]['route'][2] == 0)))
+    all_sites = base['joint' if size < 160 else 'all']
+    t, a, m, u = (loss(v) for v in (base['teacher'], all_sites['zero'],
+                                    all_sites['dev_mean'], all_sites['uniform']))
+    summary['whole'] = dict(dev_mean=estimate(m), uniform=estimate(u),
+                            uniform_vs_zero=recovery(a,u,t), uniform_vs_mean=recovery(m,u,t))
     chosen = [r for r in rows[:len(names)] if 'strict' in r]
     summary['sample'] = len(chosen)
     summary['beats_uniform'] = sum(r['beats_uniform'] for r in chosen)
@@ -194,7 +208,9 @@ def analysis(size, folder, data):
                                      recovery=estimate(b-p, b-t))
         name = f"{specs['mlp_layer']}.mlp"
         a = loss(base[name]['zero'])
-        summary['mlp'] = dict(site=name, zero=estimate(a), **{
+        m = loss(base[name]['dev_mean'])
+        summary['mlp'] = dict(site=name, zero=estimate(a), dev_mean=estimate(m),
+                              strict_vs_mean=recovery(m,loss(test[name]['strict']),t), **{
             k: recovery(a, loss(v), t) for k, v in test[name].items()})
     (folder/'summary.json').write_text(json.dumps(summary, indent=2, allow_nan=False)+'\n')
     return summary

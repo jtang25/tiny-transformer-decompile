@@ -154,3 +154,17 @@ shared design choices. LOC is nonblank noncomment Python source in the
 specialized function including its signature and excluding imports. Compare
 recovery against both counts in the per-rule tables. These are descriptive
 complexity measures, not a randomized budget sweep.
+
+## Development-mean baseline
+
+Added after the user observed the 14M and 70M zero and uniform results,
+before any real program fit. On the 1,024 development inputs average
+each head's full additive write over windows and positions, independently
+by channel. Hold this vector fixed at all positions on test. For every
+rule-scored site, designated set and all-head group report absolute losses
+and (M−P)/(M−T), with M this development mean lesion. Use the same gap
+guard and intervals. Include uniform, strict, routing, gray and the original
+fit-mean control. Keep zero as the registered primary denominator. The
+unsampled-head individual census is zero-only. A dense mean is a diagnostic,
+never a readable rule. This tests sensitivity to baseline choice and does
+not determine whether activations are in distribution.

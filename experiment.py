@@ -54,6 +54,12 @@ def census(model, size):
     mlps = [(i, 'mlp') for i in range(model.layers)]
     yield 'all_mlp', mlps, ['zero']
     yield 'both', all_heads + mlps, ['zero']
+    # All sites with rule scoring receive their own dev mean lesion.
+    for name, sites in groups(size):
+        if sites[0][1] != 'mlp' or size == 14:
+            yield name, sites, ['dev_mean']
+    if size >= 160:
+        yield 'all', all_heads, ['dev_mean', 'uniform']
     for i, h in mlps:
         if i not in {l for l, _ in designated}:
             yield key(i, h), [(i, h)], ['zero']
@@ -94,7 +100,7 @@ def spend(model, batches, sites, mode, specs, means, scratch):
                     change[h] = 0 if h == 'mlp' else None
                 elif mode == 'uniform':
                     change[h] = ('route', uniform())
-                elif mode == 'mean':
+                elif mode in ('mean', 'dev_mean'):
                     change[h] = means[name]
                 else:
                     from programs import replace
@@ -122,6 +128,8 @@ def evaluate(model, size, rows, out, phase):
     if phase == 'baseline':
         plan = baselines(model, size)
     elif phase == 'census':
+        from programs import fit_means
+        means = fit_means(model, torch.from_numpy(rows['dev'][:, :-1]))
         plan = census(model, size)
     else:
         from programs import trials, fit_means

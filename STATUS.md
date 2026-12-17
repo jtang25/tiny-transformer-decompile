@@ -98,3 +98,12 @@ Teacher 4.516012, joint zero 7.489896, uniform routing 6.107714 nats.
 Exact HF gate passed on 2 × 128.
 
 Next finish the running 160M baseline.
+
+## Development-mean amendment
+
+Before any real rule fit, added the requested mean baseline on dev, distinct
+from the fit-set mean diagnostic. All rule-scored sites, designated joint
+and all-head joint get mean lesions. All sizes report uniform against zero
+and dev mean. Every rule also has both denominators. Seven tests passed.
+31M designated baseline committed. 160M in progress. Next run the updated
+census stage starting with 14M, freeze on main, then fit/test as above.

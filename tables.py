@@ -13,7 +13,7 @@ def long_table(folder, sizes):
     totals = {}
     with (folder/'rules.csv').open('w') as f:
         out = csv.writer(f)
-        out.writerow(['size_M', 'site', 'arm', 'recovery', 'numeric_constants', 'loc',
+        out.writerow(['size_M', 'site', 'arm', 'recovery', 'numeric_constants', 'loc', 'recovery_vs_dev_mean',
                       'discrete_choices', 'lo', 'hi', 'gap', 'vs_uniform', 'weak', 'outcome',
                       'local_rule', 'routing_rule'])
         for m in sizes:
@@ -25,7 +25,7 @@ def long_table(folder, sizes):
                 totals[m,mode] = tuple(sum(int(r[k]) for r in fit if '.mlp' not in r['site'])
                                        for k in keys)
                 for r in fit:
-                    out.writerow([m, r['site'], mode, r[mode+'_recovery'], *(r[k] for k in keys),
+                    out.writerow([m, r['site'], mode, r[mode+'_recovery'], r[keys[0]], r[keys[1]], r[mode+'_vs_mean'], r[keys[2]],
                                   r[mode+'_recovery_lo'], r[mode+'_recovery_hi'], r['gap'],
                                   r['vs_uniform'] if mode=='route' else '', r['weak'], r['outcome'],
                                   r['fit_write'] if mode!='route' else '', r['fit_route']])
@@ -80,6 +80,18 @@ def build(folder, sizes):
           [[size(s),fmt(s['joint']['uniform_recovery']),fmt(s['joint']['vs_uniform']),
             fmt(s['joint']['uniform_gain_nats'],1,4), s['beats_uniform'],s['beats_uniform_ci']] for s in summaries],
           'The last two columns count individual sites. A lower loss than uniform is required for a routing pass.')
+    table('Recovery against development means',
+          ['Size','Dev mean CE','Mean gap','Uniform %','Strict %','Routing %','Gray %','Fit mean %'],
+          [[size(s),val(s['joint']['dev_mean_nll']),fmt(s['joint']['dev_mean_gap'],1,4),
+            *[fmt(s['joint'][k+'_vs_mean']) for k in ('uniform','strict','route','gray','mean')]]
+           for s in summaries],
+          'Same designated joint interventions, using the intact model’s per-head development means as the lesion. '
+          'The fit mean is a separate dense vector control. Small or negative gaps make this ratio unstable.')
+    table('Uniform routing across every head',
+          ['Size','Zero CE','Dev mean CE','Uniform CE','vs zero %','vs mean %'],
+          [[size(s),val(s['groups']['H']),val(s['whole']['dev_mean']),val(s['whole']['uniform']),
+            fmt(s['whole']['uniform_vs_zero']),fmt(s['whole']['uniform_vs_mean'])] for s in summaries],
+          'This diagnostic covers every head together, including those outside the 12-head samples.')
     table('Raw joint losses and total benefit', ['Size','Teacher','Zero','Strict','Uniform','Routing',
             'Strict excess over teacher %','Restored share of total benefit %'],
           [[size(s),*[val(s['joint'][k]) for k in ['teacher','zero','strict_nll','uniform','route_nll']],
