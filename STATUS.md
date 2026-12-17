@@ -316,3 +316,9 @@ Next finish remaining smaller sizes and commit PREDICTION.md before 410M.
 Used the frozen rules and development means. Matched data ready for paired scoring.
 
 Next run `python composition.py 70 order` then freeze order before prefix scoring.
+
+## Lock 70M dev prefix order and cutoffs before cumulative test
+
+Strict dev cutoff 0/12, routing 12/12.
+
+Next run `python composition.py 70 prefix && python report.py 70`.
