@@ -295,3 +295,9 @@ Next supplemental/cumulative runs queued for 31M, 70M and 160M. Forecast
 Used the frozen rules and development means. Matched data ready for paired scoring.
 
 Next run `python composition.py 31 order` then freeze order before prefix scoring.
+
+## Lock 31M dev prefix order and cutoffs before cumulative test
+
+Strict dev cutoff 3/12, routing 12/12.
+
+Next run `python composition.py 31 prefix && python report.py 31`.
