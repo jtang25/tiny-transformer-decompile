@@ -15,7 +15,8 @@ to the mean at all five.
 Run `./reproduce.sh` for the entire CPU experiment or
 `./reproduce.sh --analysis` for the fast audit from recorded losses.
 See [working instructions](#working-instructions) for requirements,
-single-size runs and resuming.
+single-size runs and resuming. A validated 14M replay took 20 min 37 s
+with cached downloads. The 410M census alone took 63 min 29 s.
 
 ## Current research brief
 
@@ -105,13 +106,16 @@ against completed reference records. A fresh run does not reuse scores.
 
 For staged research runs, use `python experiment.py 14 baseline`, then
 `census`, `fit` and `test` as separate stages. Commit the lesions before
-fit and programs before test. Then `python supplement.py 14` runs the matched and group comparisons.
+fit and programs before test. Then `python supplement.py 14` runs the
+matched and group comparisons.
 `python report.py 14` builds components.csv
 and summary.json. To see one specialized function run
 `python export.py 14 0.0 strict` (or route or gray). Layer and head IDs are
-zero based. `python verify.py 14` checks saved results without rerunning inference.
+zero based.
 
 For the cumulative comparison, after the original stages and supplement
 run `python composition.py 14 order` and freeze order.json before
 `python composition.py 14 prefix`. Rerun `python report.py 14` for the
-prefix table. The replay script includes these stages.
+prefix table. `python transfer.py 14` runs the separate transfer study.
+`python verify.py 14` checks the full set of saved results without
+rerunning inference. The replay script includes these stages.
