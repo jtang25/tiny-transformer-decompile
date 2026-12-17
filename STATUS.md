@@ -437,3 +437,10 @@ Next finish the 410M rule fit, freeze, then score replacements.
 384 routing fits, 12 designated heads. No test scoring of programs yet.
 
 Next run `python experiment.py 410 test && python report.py 410`.
+
+## Record held-out 410M interventions and paired intervals
+
+Joint recovery strict -2.91%, routing 38.37%, above uniform 76.22%.
+Passes strict 0/12, routing 1/12. See results/410/summary.json and components.csv.
+
+Next verify reports and forecast errors and write final synthesis.
