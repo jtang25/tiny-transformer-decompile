@@ -2,7 +2,8 @@
 
 This replaces the earlier toy-task plan for this study. No model training.
 Use the final, non-deduped EleutherAI Pythias pinned by SHA-256 in
-checkpoints.json. CPU float32, eval mode. Benchmark time and peak process
+checkpoints.json. CPU float32, eval mode. Require exact elementwise agreement with Hugging Face eager logits on a
+seeded 2 × 128 batch before scoring each model. Benchmark time and peak process
 RSS on synthetic inputs before admitting each size. Use a separate fit,
 freeze and test cycle per size. Commit a numerical forecast based on
 smaller sizes before any forward pass on 410M, including preflight.
@@ -10,9 +11,11 @@ smaller sizes before any forward pass on 410M, including preflight.
 ## Data and sampling
 
 Reuse data.py's Tiny Shakespeare file and hash. Encode once without BOS
-or EOS with the common Pythia tokenizer. Disjoint 33-token rows, dropping
-the tail. Shuffle indices with NumPy seed 8401. Take 32 rows for trace
-fitting, 16 for development and 48 for held-out testing. Score all 32
+or EOS with the common Pythia tokenizer. Disjoint 129-token rows, dropping
+the tail. Shuffle indices with NumPy seed 8401. Take 16 rows for trace
+fitting, 8 for development and the next 64 for held-out testing. Use
+nested prefixes of 64, 32, 32, 16, 16 test rows for 14, 31, 70, 160,
+410M respectively to spend more CPU on small models. Score all 128
 shifted targets per row, including the first prediction. See inputs.py
 and pythia_splits.json for hashes and actual sampled coordinates.
 This is held out from program selection. Pretraining overlap is unknown.
@@ -68,3 +71,25 @@ condition on remaining heads being intact. All-head zero measures a
 different lesion. None of these fractions is a fraction of FLOPs,
 a unique attribution, or a standalone model. A standalone weight-free
 14M attempt must take only prefix IDs and score within 10% of T.
+
+## Longer-context amendment before fitting
+
+The 32-token design at 8d7a64b is superseded before any fit or test.
+Count repeated next-token pairs and triples at each test budget. A bigram
+hit at t means an earlier occurrence of x[t] was followed by the true
+next ID. Also count hits at distance ≥32 and those whose target ID ≥256
+(a rough proxy for avoiding common single-byte punctuation). These
+diagnostics can use labels. Replacement rules never see them.
+
+Intervention check for induction. Among designated heads select the one
+with greatest mean excess attention over uniform to positions j < t
+where j > 0 and x[j−1] = x[t], on fit only. At test time remove **only**
+those edges and renormalize the remainder (fall back to self if empty).
+Compare to removing the preceding, matching-token edges for the same
+queries. Report paired CE changes overall and on repeated bigrams with
+window bootstrap intervals. This tests sensitivity, not a unique circuit.
+
+Report a common first-16-window sensitivity analysis alongside the larger
+samples. Bootstrap by resampling the same windows across all arms. Individual
+intervals are descriptive, with no multiplicity correction. Use mean per-window
+CE (equal lengths), and aggregate sums over resampled hits for subgroups.

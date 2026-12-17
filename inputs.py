@@ -10,7 +10,8 @@ from data import ROOT, WORK, URL, SHA, digest
 
 MODELS = json.loads((ROOT / 'checkpoints.json').read_text())
 TOKENIZER = 'c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624'
-LENGTH = 32
+LENGTH = 128
+TEST_ROWS = {14: 64, 31: 32, 70: 32, 160: 16, 410: 16}
 
 
 def fetch(path, urls, expected):
@@ -56,7 +57,7 @@ def windows():
     rows = np.asarray(ids[:n * (LENGTH + 1)], dtype='<i8').reshape(n, -1)
     perm = np.random.default_rng(8401).permutation(n)
     return {s: rows[i] for s, i in zip(('fit', 'dev', 'test'),
-                                      np.split(perm[:96], [32, 48]))}
+                                      np.split(perm[:88], [16, 24]))}
 
 
 def heads(size):
@@ -69,8 +70,37 @@ def heads(size):
             for group in np.array_split(np.arange(layers), 12)]
 
 
+def repeats(rows):
+    """Can the prefix supply the actual next token via a previous occurrence?"""
+    counts = dict(opportunities=0, bigrams=0, trigrams=0, lexical=0,
+                  distant=0, windows_with_bigrams=0, windows_with_trigrams=0)
+    for row in rows:
+        seen, pairs, triples = set(), {}, set()
+        hits = long_hits = 0
+        for i in range(len(row) - 1):
+            key = tuple(row[i:i+2])
+            triple = tuple(row[max(0, i-1):i+2])
+            counts['opportunities'] += int(row[i] in seen)
+            if key in pairs:
+                hits += 1
+                counts['lexical'] += int(row[i+1] >= 256)
+                counts['distant'] += int(i - pairs[key] >= 32)
+            long_hits += int(i > 0 and triple in triples)
+            seen.add(row[i])
+            pairs.setdefault(key, i)
+            if i > 0:
+                triples.add(triple)
+        counts['bigrams'] += hits
+        counts['trigrams'] += long_hits
+        counts['windows_with_bigrams'] += int(hits > 0)
+        counts['windows_with_trigrams'] += int(long_hits > 0)
+    return counts
+
+
 def manifest(data):
-    return dict(splits={k: dict(shape=list(v.shape), sha256=digest(v.tobytes()))
+    return dict(test_rows=TEST_ROWS, repeats={n: repeats(data['test'][:n])
+                                             for n in sorted(set(TEST_ROWS.values()))},
+                splits={k: dict(shape=list(v.shape), sha256=digest(v.tobytes()))
                         for k, v in data.items()},
                 samples={s: heads(int(s)) for s in MODELS if int(s) >= 160})
 

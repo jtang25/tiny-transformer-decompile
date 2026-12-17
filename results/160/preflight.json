@@ -1,6 +1,6 @@
 {
   "tokens": 256,
-  "seconds": 0.7687,
-  "peak_MiB": 1165,
+  "seconds": 1.1077,
+  "peak_MiB": 1164,
   "max_abs_logit_error": 0.0
 }

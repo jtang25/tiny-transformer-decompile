@@ -121,7 +121,7 @@ def rss():
 @torch.inference_mode()
 def preflight(size):
     model = NeoX(size)
-    ids = torch.randint(0, 50000, (8, LENGTH), generator=torch.Generator().manual_seed(71))
+    ids = torch.randint(0, 50000, (2, LENGTH), generator=torch.Generator().manual_seed(71))
     logits = model.run(ids)
     times = []
     for _ in range(3):
@@ -144,15 +144,15 @@ def preflight(size):
     expected = ref.eval()(ids, use_cache=False).logits
     result['max_abs_logit_error'] = float((logits - expected).abs().max())
     print('HF max abs error', result['max_abs_logit_error'], flush=True)
-    torch.testing.assert_close(logits, expected, atol=0.002, rtol=1e-4)
-    return result
+    torch.testing.assert_close(logits, expected, atol=0, rtol=0)
+    return model, result
 
 
 if __name__ == '__main__':
     size = int(sys.argv[1])
     if size == 410:
         assert (ROOT / 'PREDICTION.md').is_file()
-    result = preflight(size)
+    _, result = preflight(size)
     out = ROOT / 'results' / str(size)
     out.mkdir(exist_ok=True, parents=True)
     (out / 'preflight.json').write_text(json.dumps(result, indent=2) + '\n')
