@@ -20,6 +20,7 @@ for m in "${sizes[@]}"; do
     python supplement.py "$m" --root "$out"
     python composition.py "$m" order --root "$out"
     python composition.py "$m" prefix --root "$out"
+    python transfer.py "$m" --root "$out"
     if [[ -f results/$m/summary.json ]]; then
         python verify.py "$m" --root "$out"
     else

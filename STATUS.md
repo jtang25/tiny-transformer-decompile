@@ -450,3 +450,13 @@ Next verify reports and forecast errors and write final synthesis.
 Used the frozen rules and development means. Matched data ready for paired scoring.
 
 Next run `python composition.py 410 order` then freeze order before prefix scoring.
+
+## 410M joint results and secondary transfer lock
+
+410M joint strict −2.91%, routing +38.37% vs mean. The conditional
+forecast missed by +46.39 and +34.87 points. 410M order and prefix in
+progress. A previous + recent mixture appeared exactly once at every
+size. New 2048-target lock and unchanged rules in transfer.py for a
+separate post hoc study, excluded from main counts. Next finish 410M
+prefix, then run `for m in 14 31 70 160 410; do python transfer.py "$m";
+done`. Build final tables, verify checks and write the synthesis.

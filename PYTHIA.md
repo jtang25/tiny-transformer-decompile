@@ -221,3 +221,22 @@ the contribution is zero, local recovery undefined. Window bootstraps keep
 order fixed. For the descriptive stopping rule repeat stopping within each
 resample, and report the interval for the fixed dev cutoff separately.
 Neither procedure removes post hoc design or head-sampling uncertainty.
+
+## Separate exploratory transfer study
+
+After examining all original routing fits and primary joint outcomes,
+the previous + recent mixture appeared exactly once at each size, with a
+recent coefficient between .167 and .270. The 14M, 31M and 70M instances
+passed routing. The two larger instances were outside the primary sample.
+This motivates a separate check with a new lock, excluded from every
+primary result, forecast error and scaling curve.
+
+Use the next 16 disjoint rows of the original shuffled corpus (indices
+88 through 103, SHA-256 in transfer.py). No new fitting or adjustment.
+Freeze the five sites and one unchanged 75% previous-token, 25% geometric
+recency rule. Test both routing alone and a complete write
+0.01 z[t] − 0.005 pooled(z), a rounded version of the 31M/70M local and
+pooled gains. The coefficients are informed by the original data and
+count toward complexity. Use the original development means, zero and
+uniform controls, paired window intervals and same thresholds. A
+cross-size loss success requires the same rule passing at every size.

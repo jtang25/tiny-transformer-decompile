@@ -49,15 +49,19 @@ def weights(size):
     return artifact(size, 'model.safetensors', MODELS[str(size)]['weights'])
 
 
-def windows():
+def shuffled_rows():
     corpus = fetch(WORK / 'input.txt', [URL, URL], SHA)
     tok = Tokenizer.from_file(str(artifact(70, 'tokenizer.json', TOKENIZER)))
     ids = tok.encode(corpus.read_text('ascii'), add_special_tokens=False).ids
     n = len(ids) // (LENGTH + 1)
     rows = np.asarray(ids[:n * (LENGTH + 1)], dtype='<i8').reshape(n, -1)
     perm = np.random.default_rng(8401).permutation(n)
-    return {s: rows[i] for s, i in zip(('fit', 'dev', 'test'),
-                                      np.split(perm[:88], [16, 24]))}
+    return rows[perm]
+
+
+def windows():
+    rows = shuffled_rows()
+    return dict(fit=rows[:16], dev=rows[16:24], test=rows[24:88])
 
 
 def heads(size):
