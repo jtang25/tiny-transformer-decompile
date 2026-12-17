@@ -37,3 +37,15 @@ two-group loss accounting and one exploratory dev-selected 14M MLP.
 14M baseline running, no fitted scores. Next implement the supplemental
 census and run it before each fit. Preserve the 12-head program samples.
 PREDICTION.md is still due after smaller sizes and before 410M.
+
+## Replacement language
+
+rules.py, programs.py and standalone.py freeze one family before fitting.
+Causal, normalization, induction and lesion tests pass via `python -m unittest
+test_rules`. Strict uses scalar combinations of residual directions. Gray
+adds four channel offsets. Standalone uses a rank prior and online prefix
+counts, a behavioral comparator only. Supplemental census implemented.
+Next finish baselines and run `python experiment.py 14 census`, then
+`python experiment.py 14 fit` and push programs before test. No scores
+used to select rules. Repeat the stages for each other size, with forecast
+before 410M.

@@ -48,6 +48,20 @@ def baselines(model, size):
                       for h in range(model.heads)], ['zero']
 
 
+def census(model, size):
+    designated = set(heads(size))
+    all_heads = [(i, h) for i in range(model.layers) for h in range(model.heads)]
+    mlps = [(i, 'mlp') for i in range(model.layers)]
+    yield 'all_mlp', mlps, ['zero']
+    yield 'both', all_heads + mlps, ['zero']
+    for i, h in mlps:
+        if i not in {l for l, _ in designated}:
+            yield key(i, h), [(i, h)], ['zero']
+    for site in all_heads:
+        if site not in designated:
+            yield key(*site), [site], ['zero']
+
+
 def repeat_mask(rows):
     pairs = rows.unfold(1, 2, 1)
     return (pairs[:, :, None] == pairs[:, None, :]).all(-1).tril(-1).any(-1)
@@ -107,6 +121,8 @@ def evaluate(model, size, rows, out, phase):
     specs = means = None
     if phase == 'baseline':
         plan = baselines(model, size)
+    elif phase == 'census':
+        plan = census(model, size)
     else:
         from programs import trials, fit_means
         specs = read(out / 'programs.json')
@@ -141,7 +157,7 @@ def evaluate(model, size, rows, out, phase):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('size', type=int, choices=TEST_ROWS)
-    ap.add_argument('phase', choices=['baseline', 'fit', 'test', 'all'])
+    ap.add_argument('phase', choices=['baseline', 'census', 'fit', 'test', 'all'])
     ap.add_argument('--root', type=Path, default=ROOT / 'results')
     args = ap.parse_args()
     size = args.size
@@ -152,7 +168,7 @@ def main():
     model, timing = preflight(size)  # no scoring or fitting path bypasses the exact test
     save(out / ('gate_' + args.phase + '.json'), timing)
     rows = locked()
-    for stage in ('baseline', 'fit', 'test'):
+    for stage in ('baseline', 'census', 'fit', 'test'):
         if args.phase not in (stage, 'all'):
             continue
         file = out / (('programs' if stage == 'fit' else stage) + '.json')
@@ -161,9 +177,11 @@ def main():
             continue
         if stage != 'baseline' and not (out / 'baseline.json').exists():
             raise RuntimeError('Freeze baseline first')
+        if stage in ('fit', 'test') and not (out / 'census.json').exists():
+            raise RuntimeError('Freeze complete census first')
         if stage == 'fit':
             from programs import fit
-            save(file, fit(model, size, *[torch.from_numpy(rows[p][:, :-1]) for p in ('fit', 'dev')]))
+            save(file, fit(model, size, torch.from_numpy(rows['fit'][:, :-1]), torch.from_numpy(rows['dev'])))
         else:
             evaluate(model, size, rows, out, stage)
 
