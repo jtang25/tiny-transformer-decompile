@@ -21,23 +21,23 @@ Every head together, including those outside the 12-head samples.
 
 | Size | All-head gap | Test run | All-head share % | Local % | vs zero % | Dev k | Dev k share % |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 1/12 | 0.86 [0.04, 2.82] | 4.3 | 0.2 | 1 | 0.86 [0.45, 1.40] |
-| [31M](31/prefixes.csv) | 1.376 [1.264, 1.521] | 0/12 | 0.00 [0.00, 0.89] | — | — | 3 | -2.49 [-4.18, -0.79] |
-| [70M](70/prefixes.csv) | 1.134 [0.979, 1.335] | 0/12 | 0.00 [0.00, 0.00] | — | — | 0 | 0.00 [0.00, 0.00] |
-| [160M](160/prefixes.csv) | 1.690 [1.508, 1.928] | 0/12 | 0.00 [0.00, 0.17] | — | — | 5 | -0.02 [-0.30, 0.22] |
+| [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 1/12 [1, 8] | 0.86 [0.04, 2.82] | 4.3 | 0.2 | 1 | 0.86 [0.45, 1.40] |
+| [31M](31/prefixes.csv) | 1.376 [1.264, 1.521] | 0/12 [0, 2] | 0.00 [0.00, 0.89] | — | — | 3 | -2.49 [-4.18, -0.79] |
+| [70M](70/prefixes.csv) | 1.134 [0.979, 1.335] | 0/12 [0, 0] | 0.00 [0.00, 0.00] | — | — | 0 | 0.00 [0.00, 0.00] |
+| [160M](160/prefixes.csv) | 1.690 [1.508, 1.928] | 0/12 [0, 7] | 0.00 [0.00, 0.17] | — | — | 5 | -0.02 [-0.30, 0.22] |
 
-All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
+All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss. Count intervals repeat that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
 
 ## Routing only
 
 | Size | All-head gap | Test run | All-head share % | Local % | vs zero % | Dev k | Dev k share % |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 11/12 | 35.48 [30.80, 41.56] | 53.3 | 70.0 | 11 | 35.48 [30.80, 41.56] |
-| [31M](31/prefixes.csv) | 1.376 [1.264, 1.521] | 12/12 | 10.06 [7.10, 12.89] | 32.5 | 67.5 | 12 | 10.06 [7.10, 12.89] |
-| [70M](70/prefixes.csv) | 1.134 [0.979, 1.335] | 12/12 | 45.82 [32.63, 59.50] | 70.6 | 81.0 | 12 | 45.82 [32.98, 59.56] |
-| [160M](160/prefixes.csv) | 1.690 [1.508, 1.928] | 10/12 | 0.68 [0.00, 1.61] | 12.2 | 36.0 | 10 | 0.68 [-0.41, 1.88] |
+| [14M](14/prefixes.csv) | 1.340 [1.242, 1.442] | 11/12 [11, 11] | 35.48 [30.80, 41.56] | 53.3 | 70.0 | 11 | 35.48 [30.80, 41.56] |
+| [31M](31/prefixes.csv) | 1.376 [1.264, 1.521] | 12/12 [12, 12] | 10.06 [7.10, 12.89] | 32.5 | 67.5 | 12 | 10.06 [7.10, 12.89] |
+| [70M](70/prefixes.csv) | 1.134 [0.979, 1.335] | 12/12 [12, 12] | 45.82 [32.63, 59.50] | 70.6 | 81.0 | 12 | 45.82 [32.98, 59.56] |
+| [160M](160/prefixes.csv) | 1.690 [1.508, 1.928] | 10/12 [0, 11] | 0.68 [0.00, 1.61] | 12.2 | 36.0 | 10 | 0.68 [-0.41, 1.88] |
 
-All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
+All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. Local uses only same-prefix damage. Test run stops at the first miss. Count intervals repeat that rule in bootstrap samples. Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. Ordering is by single development gain. Routing also has to beat uniform.
 
 ## Matched 12-head samples
 
@@ -196,6 +196,14 @@ Full census. Nats, then two-group Shapley shares of the combined loss increase, 
 | [160M](160/components.csv) | 7.388 | 22.421 | 28.851 | 2.996 | 19.8 [18.2, 21.3] | 80.2 [78.7, 81.8] |
 
 Full census. Nats, then two-group Shapley shares of the combined loss increase, splitting the interaction evenly. Negative shares are possible. The shared output biases remain.
+
+## 14M exploratory controls
+
+| Selected site | Mean CE | Zero CE | Strict % | vs zero % | Gray % |
+|---|---:|---:|---:|---:|---:|
+| 0.mlp | 7.807 | 9.029 | -42.1 [-45.9, -38.9] | -0.8 [-1.0, -0.7] | -14.3 [-16.5, -12.4] |
+
+Highest zero-lesion CE on development text. Strict uses a pointwise rule. The weight-free prefix predictor scored 7.489 [7.360, 7.623] nats, 55.4 [53.4, 57.6]% above the teacher and recovered 55.5 [54.1, 56.9]% of the uniform-logits gap. This is a behavioral control.
 
 ## Induction intervention
 

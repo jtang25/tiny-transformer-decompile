@@ -83,12 +83,14 @@ def build(folder, sizes):
             rows = []
             for s in summaries:
                 c = s['composition'][mode]
+                bounds = c['count_interval']
+                run = f"{c['count']}/12 [{bounds[0]:.0f}, {bounds[1]:.0f}]"
                 rows.append([f"[{s['size']}M]({s['size']}/prefixes.csv)", fmt(c['all_head_gap'],1,3),
-                             str(c['count'])+'/12', fmt(c['fraction'],100,2), pct(c['same_site']) if c['count'] else '—',
+                             run, fmt(c['fraction'],100,2), pct(c['same_site']) if c['count'] else '—',
                              pct(c['vs_zero']) if c['count'] else '—', c['dev_count'],fmt(c['dev_fraction'],100,2)])
             table(label, ['Size','All-head gap','Test run','All-head share %','Local %','vs zero %','Dev k','Dev k share %'],
                   rows, 'All-head share = net gain over the same-prefix mean lesion divided by all-head mean damage. '
-                  'Local uses only same-prefix damage. Test run stops at the first miss, repeating that rule in bootstrap samples. '
+                  'Local uses only same-prefix damage. Test run stops at the first miss. Count intervals repeat that rule in bootstrap samples. '
                   'Dev k is locked before test-prefix scoring. Size links give every prefix with intervals. '
                   'Ordering is by single development gain. Routing also has to beat uniform.')
     if complete:
@@ -157,6 +159,16 @@ def build(folder, sizes):
                 fmt(s[k]['head_share']),fmt(s[k]['mlp_share'])] for s in summaries],
               'Full census. Nats, then two-group Shapley shares of the combined loss increase, splitting the interaction evenly. '
               'Negative shares are possible. The shared output biases remain.')
+    if 14 in sizes:
+        s = summaries[sizes.index(14)]
+        m = s['mlp']
+        alone = s['standalone']
+        table('14M exploratory controls', ['Selected site','Mean CE','Zero CE','Strict %','vs zero %','Gray %'],
+              [[m['site'],val(m['dev_mean']),val(m['zero']),fmt(m['strict']),fmt(m['strict_vs_zero']),fmt(m['gray'])]],
+              'Highest zero-lesion CE on development text. Strict uses a pointwise rule. '
+              f"The weight-free prefix predictor scored {fmt(alone['nll'],1,3)} nats, "
+              f"{fmt(alone['relative'])}% above the teacher and recovered {fmt(alone['recovery'])}% "
+              'of the uniform-logits gap. This is a behavioral control.')
     table('Induction intervention', ['Size','Site','Repeated pairs','Block continuation','Block match',
                                      'Continuation on repeats','Difference on repeats'],
           [[size(s),s['induction']['site'],s['induction']['hits'],
@@ -168,6 +180,13 @@ def build(folder, sizes):
           [[name,*[f"{s['dominant'].get(name,0)} ({s['exact_rules'].get(name,0)})" for s in summaries]] for name in ROUTES],
           'All heads, including those outside the replacement samples. Parentheses count unmixed rules. '
           'Trace matches alone do not establish a causal role.')
+    if sizes == list(TEST_ROWS):
+        from forecast import forecasts
+        table('410M prediction errors', ['Measure','Forecast','Measured','Signed error'],
+              forecasts(folder), 'Errors are measured minus forecast in points or heads. '
+              'The last four rows use the [pre-fit predictions](../PREDICTIONS.md) and zero baseline. '
+              'Other rows use the [conditional forecast](../PREDICTION.md). '
+              'Individual routing passes also require beating uniform.')
     lines.extend(['## Readability', '', '![Recovery by fitted constants](complexity.svg)', '',
                   'Dots include the selected MLP when its gap is strong. See [the evaluation definitions](../PYTHIA.md) for counts, intervals and interventions.'])
     (folder/'RESULTS.md').write_text('\n'.join(lines)+'\n')

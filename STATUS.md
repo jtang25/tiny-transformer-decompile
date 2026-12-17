@@ -376,3 +376,10 @@ Teacher 3.532720, joint zero 3.577023, uniform routing 3.642873 nats.
 Exact HF gate passed on 2 × 128.
 
 Next run `python experiment.py 410 census`.
+
+## Forecast comparison and cumulative tables
+
+forecast.py calculates signed errors from the original numeric priors
+and the conditional prediction. Tables include bootstrap count intervals,
+the MLP and standalone controls. 410M census running. Next complete it
+before fitting and committing the 410M rules. Four smaller sizes verified.
