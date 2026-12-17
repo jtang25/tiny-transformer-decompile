@@ -419,3 +419,10 @@ commit census.json and fit. Programs for 410M are not fitted yet.
 All dev mean reference interventions computed. Individual zeros 388/384.
 Resume via `python experiment.py 410 census` if interrupted, then
 commit census.json and fit. Programs for 410M are not fitted yet.
+
+## Lock complete 410M zero census before fitting
+
+All heads zero 7.079261, all MLPs zero 13.146689, both 13.816802.
+Head share of combined loss increase 20.50% (two-group Shapley).
+
+Next run `python experiment.py 410 fit`, commit programs, then test.
