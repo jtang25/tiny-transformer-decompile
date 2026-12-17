@@ -467,3 +467,9 @@ claims.py now checks pass counts, controls, induction contrasts and
 forecast errors after a full replay. tables.py and verify.py include
 transfer results once available. Next finish 410M order/prefix and the
 fresh transfer runs, then check the complete suite and write the synthesis.
+
+## Lock 410M dev prefix order and cutoffs before cumulative test
+
+Strict dev cutoff 12/12, routing 12/12.
+
+Next run `python composition.py 410 prefix && python report.py 410`.
